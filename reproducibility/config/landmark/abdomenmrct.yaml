@@ -1,0 +1,155 @@
+__output_dir__: "./outputs/landmark/abdomenmrct"
+
+__otherwise__:
+    dataset:
+        name: "abdomenmrct"
+        split: "test"
+    categories: [SC, DS, DM, G]
+    levels: [untransformed, moderate, strong]
+    statistics: [medmean, mean]
+    unit: "query_subject"
+    strata: "__none__"
+    bootstrap:
+        draws: 10000
+        seed: 20260917
+    device: "cuda"
+
+curia_rcca24:
+    descriptor:
+        name: "voxcor"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/abdomenmrct/curia_rcca24/projection.pt"
+
+dinov3_rcca24:
+    descriptor:
+        name: "voxcor"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/abdomenmrct/dinov3_rcca24/projection.pt"
+
+curia_pca24:
+    descriptor:
+        name: "pca24"
+        encoder: "curia-b"
+        scale: 6
+        projection: "./outputs/fitting/abdomenmrct/curia_pca24/projection.pt"
+
+dinov3_pca24:
+    descriptor:
+        name: "pca24"
+        encoder: "dinov3-l"
+        scale: 6
+        projection: "./outputs/fitting/abdomenmrct/dinov3_pca24/projection.pt"
+
+curia_infonce24:
+    descriptor:
+        name: "infonce24"
+        encoder: "curia-b"
+        scale: 6
+        projection: "./outputs/fitting/abdomenmrct/curia_infonce24/projection.pt"
+
+dinov3_infonce24:
+    descriptor:
+        name: "infonce24"
+        encoder: "dinov3-l"
+        scale: 6
+        projection: "./outputs/fitting/abdomenmrct/dinov3_infonce24/projection.pt"
+
+# The encoder comparison: rCCA-24 with further encoders (G medmean, untransformed target).
+dinov3s_rcca24:
+    categories: [G]
+    levels: [untransformed]
+    statistics: [medmean]
+    descriptor:
+        name: "voxcor"
+        encoder: "dinov3-s"
+        projection: "./outputs/fitting/abdomenmrct/dinov3s_rcca24/projection.pt"
+
+dinov3b_rcca24:
+    categories: [G]
+    levels: [untransformed]
+    statistics: [medmean]
+    descriptor:
+        name: "voxcor"
+        encoder: "dinov3-b"
+        projection: "./outputs/fitting/abdomenmrct/dinov3b_rcca24/projection.pt"
+
+dinov3hplus_rcca24:
+    categories: [G]
+    levels: [untransformed]
+    statistics: [medmean]
+    descriptor:
+        name: "voxcor"
+        encoder: "dinov3-h+"
+        projection: "./outputs/fitting/abdomenmrct/dinov3hplus_rcca24/projection.pt"
+
+dinov2_rcca24:
+    categories: [G]
+    levels: [untransformed]
+    statistics: [medmean]
+    descriptor:
+        name: "voxcor"
+        encoder: "dinov2-l"
+        projection: "./outputs/fitting/abdomenmrct/dinov2_rcca24/projection.pt"
+
+meddinov3_rcca24:
+    categories: [G]
+    levels: [untransformed]
+    statistics: [medmean]
+    descriptor:
+        name: "voxcor"
+        encoder: "meddinov3"
+        projection: "./outputs/fitting/abdomenmrct/meddinov3_rcca24/projection.pt"
+
+medsam2_rcca24:
+    categories: [G]
+    levels: [untransformed]
+    statistics: [medmean]
+    descriptor:
+        name: "voxcor"
+        encoder: "medsam2"
+        projection: "./outputs/fitting/abdomenmrct/medsam2_rcca24/projection.pt"
+
+mindssc:
+    descriptor:
+        name: "mindssc"
+
+anatomix:
+    descriptor:
+        name: "anatomix"
+
+anatomix_mindssc:
+    descriptor:
+        name: "anatomix_mindssc"
+
+uae24:
+    descriptor:
+        name: "uae24"
+        projection: "./outputs/fitting/abdomenmrct/uae24/projection.pt"
+
+segvol24:
+    descriptor:
+        name: "segvol24"
+        projection: "./outputs/fitting/abdomenmrct/segvol24/projection.pt"
+
+vista3d24:
+    descriptor:
+        name: "vista3d24"
+        projection: "./outputs/fitting/abdomenmrct/vista3d24/projection.pt"
+
+identity:
+    descriptor: "__none__"
+
+__paired__:
+    - [curia_rcca24, curia_pca24]
+    - [dinov3_rcca24, dinov3_pca24]
+    - [curia_rcca24, curia_infonce24]
+    - [dinov3_rcca24, dinov3_infonce24]
+    - [curia_rcca24, dinov3_rcca24]
+    - [curia_rcca24, identity]
+    - [dinov3_rcca24, identity]
+
+__change__:
+    - {a: curia_rcca24, b: curia_pca24, categories: [SC]}
+    - {a: dinov3_rcca24, b: dinov3_pca24, categories: [SC]}
+    - {a: curia_rcca24, categories: [G]}
+    - {a: dinov3_rcca24, categories: [G]}

@@ -1,0 +1,106 @@
+# Output width (rCCA with 8, 16, 48 and 72 channels, each minus rCCA-24): paired G medmean differences, untransformed target.
+__output_dir__: "./outputs/landmark/width/afids_hcp_stripped"
+
+__otherwise__:
+    dataset:
+        name: "afids_hcp_stripped"
+        split: "test"
+    categories: [G]
+    levels: [untransformed]
+    statistics: [medmean]
+    unit: "subject_pair_block"
+    strata: "__none__"
+    bootstrap:
+        draws: 10000
+        seed: 20260917
+    device: "cuda"
+
+curia_rcca24:
+    descriptor:
+        name: "voxcor"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/afids_hcp_stripped/curia_rcca24/projection.pt"
+
+curia_rcca_d8:
+    descriptor:
+        name: "voxcor"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/afids_hcp_stripped/curia_rcca_d8/projection.pt"
+
+curia_rcca_d16:
+    descriptor:
+        name: "voxcor"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/afids_hcp_stripped/curia_rcca_d16/projection.pt"
+
+curia_rcca_d48:
+    descriptor:
+        name: "voxcor"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/afids_hcp_stripped/curia_rcca_d48/projection.pt"
+
+curia_rcca_d72:
+    descriptor:
+        name: "voxcor"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/afids_hcp_stripped/curia_rcca_d72/projection.pt"
+
+dinov3_rcca24:
+    descriptor:
+        name: "voxcor"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/afids_hcp_stripped/dinov3_rcca24/projection.pt"
+
+dinov3_rcca_d8:
+    descriptor:
+        name: "voxcor"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/afids_hcp_stripped/dinov3_rcca_d8/projection.pt"
+
+dinov3_rcca_d16:
+    descriptor:
+        name: "voxcor"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/afids_hcp_stripped/dinov3_rcca_d16/projection.pt"
+
+dinov3_rcca_d48:
+    descriptor:
+        name: "voxcor"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/afids_hcp_stripped/dinov3_rcca_d48/projection.pt"
+
+dinov3_rcca_d72:
+    descriptor:
+        name: "voxcor"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/afids_hcp_stripped/dinov3_rcca_d72/projection.pt"
+
+__paired__:
+    - [curia_rcca_d8, curia_rcca24]
+    - [curia_rcca_d16, curia_rcca24]
+    - [curia_rcca_d48, curia_rcca24]
+    - [curia_rcca_d72, curia_rcca24]
+    - [dinov3_rcca_d8, dinov3_rcca24]
+    - [dinov3_rcca_d16, dinov3_rcca24]
+    - [dinov3_rcca_d48, dinov3_rcca24]
+    - [dinov3_rcca_d72, dinov3_rcca24]

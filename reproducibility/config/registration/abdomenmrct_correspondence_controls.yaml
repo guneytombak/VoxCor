@@ -1,0 +1,20 @@
+# Fitting-correspondence controls on AbdomenMRCT (Appendix C.4.1, Eq. C.1), derived from the fitting correspondences
+# (abdomenmrct_fitting_correspondences.yaml) without registration. Each control is written to <__output_dir__>_<name>/
+# in the layout of the fitting correspondences, for the fit to read in their place.
+# - array_positions: points paired by array position (zero field);
+# - translation: the registration's BandSlice translation alone;
+# - noise<alpha x 100><realization>: the field plus smooth noise of RMS alpha x sigma_u (Gaussian 16 mm), seeded by
+#   20261020 + 100 x level (1, 2, 3 for alpha 0.25, 0.5, 1) + the case number (+ 1000 for realization b).
+__output_dir__: "./outputs/registration/abdomenmrct/fit"
+cohort: abdomenmrct
+role: fit
+fixed: MR
+controls:
+  array_positions: {kind: array_positions}
+  translation: {kind: translation}
+  noise025a: {kind: noise, alpha: 0.25, realization: a}
+  noise025b: {kind: noise, alpha: 0.25, realization: b}
+  noise050a: {kind: noise, alpha: 0.5, realization: a}
+  noise050b: {kind: noise, alpha: 0.5, realization: b}
+  noise100a: {kind: noise, alpha: 1.0, realization: a}
+  noise100b: {kind: noise, alpha: 1.0, realization: b}

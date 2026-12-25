@@ -1,0 +1,9 @@
+# The registration-derived correspondences of the eight AbdomenMRCT fitting pairs (Appendix A.6): GICA with MIND-SSC
+# (radius 2, dilation 2) on the volumes filled outside their MIND-SSC foreground masks (threshold 0.99), BandSlice
+# with eta = 0.99, then ConvexAdam in the default configuration of Appendix B (lambda 1.0, grid spacings 3 and 2,
+# half-width 5, Gaussian sigma 1.6), after 80 Adam iterations and one smoothing pass. MR fixed, CT moving.
+__output_dir__: "./outputs/registration/abdomenmrct/fit"
+cohort: abdomenmrct
+roles: [fit]
+directions: [[MR, CT]]
+device: "cuda"

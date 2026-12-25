@@ -1,0 +1,16 @@
+cohort,encoder,method,setting,metric,value,ci_low,ci_high,interval,n,unit,shown_in,selection_id
+one volume,Curia-B,encoder features,bfloat16 against float32 encoder features,relative Frobenius difference to float32,0.015873994643352672,,,,,fraction,Appendix A.7,bf16-cur-relfro
+one volume,DINOv3-L,encoder features,bfloat16 against float32 encoder features,largest relative Frobenius difference to float32,0.015280046121228208,,,,,fraction,Appendix A.7,bf16-dino-relfro-max
+one volume,DINOv3-L,encoder features,bfloat16 against float32 encoder features,smallest relative Frobenius difference to float32,0.013724242493419473,,,,,fraction,Appendix A.7,bf16-dino-relfro-min
+HCP,,data measurement (no descriptor),"45 subjects, brain mask against the fixed 256 × 256 × 256 crop of the 0.7 mm grid",largest fraction of a brain removed by the crop,0.0063414049439409126,,,,,fraction,Appendix B.1,crop-hcp-maxfrac
+all fitting cohorts,,two-pass moment accumulation,the 10 reported rCCA-24 fits,"max over the 10 fits of ||Delta mu_V||_2, block I",6.57833909093723e-15,,,,10,feature units,Appendix A.5,fit-delta-max-i
+all fitting cohorts,,two-pass moment accumulation,the 10 reported rCCA-24 fits,"max over the 10 fits of ||Delta mu_V||_2, block J",7.315589594747748e-15,,,,10,feature units,Appendix A.5,fit-delta-max-j
+AMOS22 (manual landmarks),,SegVol-24,MR subjects,subjects in the training data of the model,4,,,,10,count,Table C.2,amos-ntrain-mr-segvol24
+AMOS22 (manual landmarks),,SegVol-24,CT subjects,subjects in the training data of the model,5,,,,10,count,Table C.2,amos-ntrain-ct-segvol24
+AMOS22 (manual landmarks),,VISTA3D-24,CT subjects,subjects in the training data of the model,10,,,,10,count,Table C.2,amos-ntrain-ct-vista3d
+AMOS22 (manual landmarks),,SegVol-24,G,directed pairs with no training case of the model,60,,,,200,pairs,Appendix B.6,amos-npairs-notrain-segvol24
+AMOS22 (manual landmarks),,SegVol-24,G; subjects outside SegVol's released AMOS collection,directed pairs with both subjects in the view,30,,,,200,pairs,Appendix B.6,amos-npairs-segvolout-segvol24
+AbdomenMRCT,,the 7 methods of Figure 6,"displayed example, DM (same subject)",largest factor between a method's localization error and its medmean,1.5417691718782425,,,,,,Appendix C.7.1,simfactor-abd-dm
+AbdomenMRCT,,the 7 methods of Figure 6,"displayed example, G (different subjects)",largest factor between a method's localization error and its medmean,1.3520987720829674,,,,,,Appendix C.7.1,simfactor-abd-g
+AFIDs-HCP,,the 7 methods of Figure 6,"displayed example, DM (same subject)",largest factor between a method's localization error and its medmean,1.634467839218414,,,,,,Appendix C.7.1,simfactor-afidsh-dm
+AFIDs-HCP,,the 7 methods of Figure 6,"displayed example, G (different subjects)",largest factor between a method's localization error and its medmean,1.2572826795049823,,,,,,Appendix C.7.1,simfactor-afidsh-g

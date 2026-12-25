@@ -1,0 +1,224 @@
+# Spectral objectives, shrinkage and anatomical planes (Figure C.9): G medmean, untransformed target. PCA-24 (matched) is the main configuration's pca24 entry.
+__output_dir__: "./outputs/landmark/spectral/afids_hcp"
+
+__otherwise__:
+    dataset:
+        name: "afids_hcp"
+        split: "test"
+    categories: [G]
+    levels: [untransformed]
+    statistics: [medmean]
+    unit: "subject_pair_block"
+    strata: "__none__"
+    bootstrap:
+        draws: 10000
+        seed: 20260917
+    device: "cuda"
+
+curia_rcca24:
+    descriptor:
+        name: "voxcor"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/afids_hcp/curia_rcca24/projection.pt"
+
+curia_pls24:
+    descriptor:
+        name: "voxcor"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/afids_hcp/curia_pls24/projection.pt"
+
+curia_plsc24:
+    descriptor:
+        name: "voxcor"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/afids_hcp/curia_plsc24/projection.pt"
+
+curia_cca24:
+    descriptor:
+        name: "voxcor"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/afids_hcp/curia_cca24/projection.pt"
+
+curia_pcacca24:
+    descriptor:
+        name: "voxcor"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/afids_hcp/curia_pcacca24/projection.pt"
+
+curia_procrustes24:
+    descriptor:
+        name: "voxcor"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/afids_hcp/curia_procrustes24/projection.pt"
+
+curia_rcca24_gamma_3e-3:
+    descriptor:
+        name: "voxcor"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/afids_hcp/curia_rcca24_gamma_3e-3/projection.pt"
+
+curia_rcca24_gamma_1e-2:
+    descriptor:
+        name: "voxcor"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/afids_hcp/curia_rcca24_gamma_1e-2/projection.pt"
+
+curia_rcca24_gamma_3e-2:
+    descriptor:
+        name: "voxcor"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/afids_hcp/curia_rcca24_gamma_3e-2/projection.pt"
+
+curia_rcca24_gamma_3e-1:
+    descriptor:
+        name: "voxcor"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/afids_hcp/curia_rcca24_gamma_3e-1/projection.pt"
+
+curia_rcca24_axial:
+    descriptor:
+        name: "voxcor"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/afids_hcp/curia_rcca24_axial/projection.pt"
+
+curia_rcca24_coronal:
+    descriptor:
+        name: "voxcor"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/afids_hcp/curia_rcca24_coronal/projection.pt"
+
+curia_rcca24_sagittal:
+    descriptor:
+        name: "voxcor"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/afids_hcp/curia_rcca24_sagittal/projection.pt"
+
+dinov3_rcca24:
+    descriptor:
+        name: "voxcor"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/afids_hcp/dinov3_rcca24/projection.pt"
+
+dinov3_pls24:
+    descriptor:
+        name: "voxcor"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/afids_hcp/dinov3_pls24/projection.pt"
+
+dinov3_plsc24:
+    descriptor:
+        name: "voxcor"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/afids_hcp/dinov3_plsc24/projection.pt"
+
+dinov3_cca24:
+    descriptor:
+        name: "voxcor"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/afids_hcp/dinov3_cca24/projection.pt"
+
+dinov3_pcacca24:
+    descriptor:
+        name: "voxcor"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/afids_hcp/dinov3_pcacca24/projection.pt"
+
+dinov3_procrustes24:
+    descriptor:
+        name: "voxcor"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/afids_hcp/dinov3_procrustes24/projection.pt"
+
+dinov3_rcca24_gamma_3e-3:
+    descriptor:
+        name: "voxcor"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/afids_hcp/dinov3_rcca24_gamma_3e-3/projection.pt"
+
+dinov3_rcca24_gamma_1e-2:
+    descriptor:
+        name: "voxcor"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/afids_hcp/dinov3_rcca24_gamma_1e-2/projection.pt"
+
+dinov3_rcca24_gamma_3e-2:
+    descriptor:
+        name: "voxcor"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/afids_hcp/dinov3_rcca24_gamma_3e-2/projection.pt"
+
+dinov3_rcca24_gamma_3e-1:
+    descriptor:
+        name: "voxcor"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/afids_hcp/dinov3_rcca24_gamma_3e-1/projection.pt"
+
+dinov3_rcca24_axial:
+    descriptor:
+        name: "voxcor"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/afids_hcp/dinov3_rcca24_axial/projection.pt"
+
+dinov3_rcca24_coronal:
+    descriptor:
+        name: "voxcor"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/afids_hcp/dinov3_rcca24_coronal/projection.pt"
+
+dinov3_rcca24_sagittal:
+    descriptor:
+        name: "voxcor"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/afids_hcp/dinov3_rcca24_sagittal/projection.pt"

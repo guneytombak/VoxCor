@@ -1,0 +1,71 @@
+# Cam-CAN: three folds of 8 training and 4 validation subjects. The layers are tested on Cam-CAN and
+# transferred unchanged to HCP and BraTS 2023; the score of a test subject is the mean over the three layers.
+__output_dir__: "./outputs/segmentation/camcan"
+
+__otherwise__:
+    training: "config/segmentation/training.yaml"
+    classes: brain
+    modalities: [T1w, T2w]
+    seed: 0
+    device: "cuda"
+    train:
+        cohort: camcan
+        labels: synthseg
+        folds: ["1", "2", "3"]
+    # labels: the label column of classes.yaml; pooled: how D_same and D_cross are formed
+    test:
+        camcan: {labels: synthseg, pooled: per_subject}
+        hcp: {labels: synthseg, pooled: per_subject}
+        brats2023_l2sal: {labels: l2sal, pooled: per_subject}
+
+# One experiment per descriptor; the entries under `descriptor` are the arguments of src.model.get_descriptor.
+
+curia_rcca24:
+    descriptor: {name: voxcor, encoder: curia-b, family: brain, axcodes: ALS,
+                 projection: "./outputs/fitting/camcan/curia_rcca24/projection.pt"}
+
+dinov3_rcca24:
+    descriptor: {name: voxcor, encoder: dinov3-l, family: brain, axcodes: ALS,
+                 projection: "./outputs/fitting/camcan/dinov3_rcca24/projection.pt"}
+
+curia_pca24:
+    descriptor: {name: pca24, encoder: curia-b, scale: 4, family: brain, axcodes: ALS,
+                 projection: "./outputs/fitting/camcan/curia_pca24/projection.pt"}
+
+dinov3_pca24:
+    descriptor: {name: pca24, encoder: dinov3-l, scale: 4, family: brain, axcodes: ALS,
+                 projection: "./outputs/fitting/camcan/dinov3_pca24/projection.pt"}
+
+curia_infonce24:
+    descriptor: {name: infonce24, encoder: curia-b, scale: 4, family: brain, axcodes: ALS,
+                 projection: "./outputs/fitting/camcan/curia_infonce24/projection.pt"}
+
+dinov3_infonce24:
+    descriptor: {name: infonce24, encoder: dinov3-l, scale: 4, family: brain, axcodes: ALS,
+                 projection: "./outputs/fitting/camcan/dinov3_infonce24/projection.pt"}
+
+mindssc:
+    descriptor: {name: mindssc, family: brain, axcodes: ALS}
+
+anatomix:
+    descriptor: {name: anatomix, family: brain, axcodes: ALS}
+
+anatomix_mindssc:
+    descriptor: {name: anatomix_mindssc, family: brain, axcodes: ALS}
+
+uae24:
+    descriptor: {name: uae24, family: brain, axcodes: ALS,
+                 projection: "./outputs/fitting/camcan/uae24/projection.pt"}
+
+segvol24:
+    descriptor: {name: segvol24, family: brain, axcodes: ALS,
+                 projection: "./outputs/fitting/camcan/segvol24/projection.pt"}
+
+vista3d24:
+    descriptor: {name: vista3d24, family: brain, axcodes: ALS,
+                 projection: "./outputs/fitting/camcan/vista3d24/projection.pt"}
+
+# Paired differences, the first experiment minus the second
+__paired__:
+    - [curia_rcca24, curia_pca24]
+    - [dinov3_rcca24, dinov3_pca24]

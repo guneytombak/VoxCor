@@ -1,0 +1,47 @@
+# Blank-input control (Figure C.13): rCCA-24 on the original images and on blank images (query and target), with the statistics over tied voxels, and the identity reference.
+__output_dir__: "./outputs/landmark/blank_input/abdomenmrct"
+
+__otherwise__:
+    dataset:
+        name: "abdomenmrct"
+        split: "test"
+    categories: [SC, DS, DM, G]
+    levels: [untransformed]
+    statistics: [medmean]
+    unit: "query_subject"
+    strata: "__none__"
+    bootstrap:
+        draws: 10000
+        seed: 20260917
+    device: "cuda"
+
+curia_rcca24:
+    descriptor:
+        name: "voxcor"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/abdomenmrct/curia_rcca24/projection.pt"
+
+curia_rcca24_blank:
+    blank: true
+    ties: true
+    descriptor:
+        name: "voxcor"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/abdomenmrct/curia_rcca24/projection.pt"
+
+dinov3_rcca24:
+    descriptor:
+        name: "voxcor"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/abdomenmrct/dinov3_rcca24/projection.pt"
+
+dinov3_rcca24_blank:
+    blank: true
+    ties: true
+    descriptor:
+        name: "voxcor"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/abdomenmrct/dinov3_rcca24/projection.pt"
+
+identity:
+    descriptor: "__none__"

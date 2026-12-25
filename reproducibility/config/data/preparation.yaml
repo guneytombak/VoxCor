@@ -1,0 +1,54 @@
+# From the source volumes to the evaluation grid (scripts/data/prepare.py). Axes are in the order of `axcodes` in the
+# configuration of the cohort. Not listed: the step is not applied.
+#   n4_mask: region in which the bias field of an MR volume is estimated: the estimated body, the voxels that are not
+#     zero, or a brain mask given as a file
+#   resample: voxels per axis of the whole volume at 0.7 mm, or the voxel size in mm
+#   shape, start: the window that is kept; "organs" centers it on the annotated organs
+#   percentiles: the voxels whose 1st and 99th percentiles scale a brain volume to [0, 1]
+
+abdomenmrct:                                              # the grid of the Learn2Reg release
+    n4_mask: body
+
+amos22:
+    n4_mask: body
+    resample: 2.0
+    shape: [192, 160, 192]
+    start: organs
+
+hcp:                                                      # T1w and T2w _acpc_dc_restore_brain, mask brainmask_fs
+    n4_mask: file
+    percentiles: slices
+    shape: [256, 256, 256]
+    start: [27, 2, 2]
+
+camcan:                                                   # 1 mm volumes, one brain mask per modality
+    n4_mask: file
+    resample: [333, 281, 270]
+    percentiles: mask
+    shape: [256, 256, 256]
+    start: [37, 13, 7]
+
+brats2023_l2sal:                                          # t1n and t2w
+    n4_mask: nonzero
+    resample: [343, 343, 221]
+    percentiles: positive
+    shape: [272, 256, 256]
+    start: [21, 43, -17]
+    start_of:                                             # the one brain that needs another window to be kept whole
+        BraTS-GLI-01203-000: [28, 43, -17]
+
+afids_hcp:                                                # T1w and T2w _acpc_dc_restore; the bias field is that of the
+    n4_mask: file                                         # skull-stripped volumes
+    n4_volume: stripped
+    percentiles: slices
+
+afids_hcp_stripped:                                       # T1w and T2w _acpc_dc_restore_brain, mask brainmask_fs
+    n4_mask: file
+    percentiles: slices
+
+bratsreg:                                                 # t1 and t2
+    n4_mask: nonzero
+    resample: [343, 343, 221]
+    percentiles: positive
+    shape: [320, 256, 256]
+    start: [15, 35, -17]

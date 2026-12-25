@@ -1,0 +1,61 @@
+cohort,encoder,method,setting,metric,value,ci_low,ci_high,interval,n,unit,shown_in,selection_id
+AbdomenMRCT,Curia-B,rCCA-24,G; 2 fitting pairs; subset A,"medmean, one fitting subset",27.545165,,,,,mm,Figure C.11,fitsize-cur-g-p2-a
+AbdomenMRCT,Curia-B,rCCA-24,G; 2 fitting pairs; subset B,"medmean, one fitting subset",26.601884,,,,,mm,Figure C.11,fitsize-cur-g-p2-b
+AbdomenMRCT,Curia-B,rCCA-24,G; 2 fitting pairs; subset C,"medmean, one fitting subset",31.333229,,,,,mm,Figure C.11,fitsize-cur-g-p2-c
+AbdomenMRCT,Curia-B,rCCA-24,G; 2 fitting pairs; subset D,"medmean, one fitting subset",31.994426,,,,,mm,Appendix C.4.3; Figure C.11,fitsize-cur-g-p2-d
+AbdomenMRCT,Curia-B,rCCA-24,G; 2 fitting pairs,"medmean, mean over the 4 fitting subsets",29.368676,,,,4,mm,Appendix C.4.3; Figure C.11; Section 4.4,fitsize-cur-g-p2-mean
+AbdomenMRCT,Curia-B,rCCA-24,G; 4 fitting pairs; subset A∪B,"medmean, one fitting subset",24.406190,,,,,mm,Figure C.11,fitsize-cur-g-p4-ab
+AbdomenMRCT,Curia-B,rCCA-24,G; 4 fitting pairs; subset C∪D,"medmean, one fitting subset",24.891924,,,,,mm,Figure C.11,fitsize-cur-g-p4-cd
+AbdomenMRCT,Curia-B,rCCA-24,G; 4 fitting pairs; subset A∪C,"medmean, one fitting subset",27.564297,,,,,mm,Figure C.11,fitsize-cur-g-p4-ac
+AbdomenMRCT,Curia-B,rCCA-24,G; 4 fitting pairs; subset B∪D,"medmean, one fitting subset",24.344391,,,,,mm,Figure C.11,fitsize-cur-g-p4-bd
+AbdomenMRCT,Curia-B,rCCA-24,G; 4 fitting pairs,"medmean, mean over the 4 fitting subsets",25.3017005,,,,4,mm,Appendix C.4.3; Figure C.11,fitsize-cur-g-p4-mean
+AbdomenMRCT,Curia-B,rCCA-24,G; 6 fitting pairs; subset B∪C∪D,"medmean, one fitting subset",22.942759,,,,,mm,Figure C.11,fitsize-cur-g-p6-bcd
+AbdomenMRCT,Curia-B,rCCA-24,G; 6 fitting pairs; subset A∪C∪D,"medmean, one fitting subset",23.854727,,,,,mm,Figure C.11,fitsize-cur-g-p6-acd
+AbdomenMRCT,Curia-B,rCCA-24,G; 6 fitting pairs; subset A∪B∪D,"medmean, one fitting subset",22.397985,,,,,mm,Figure C.11,fitsize-cur-g-p6-abd
+AbdomenMRCT,Curia-B,rCCA-24,G; 6 fitting pairs; subset A∪B∪C,"medmean, one fitting subset",25.980944,,,,,mm,Figure C.11,fitsize-cur-g-p6-abc
+AbdomenMRCT,Curia-B,rCCA-24,G; 6 fitting pairs,"medmean, mean over the 4 fitting subsets",23.79410375,,,,4,mm,Appendix C.4.3; Figure C.11,fitsize-cur-g-p6-mean
+AbdomenMRCT,Curia-B,rCCA-24,DM; 2 fitting pairs; subset A,"medmean, one fitting subset",20.578500,,,,,mm,Figure C.11,fitsize-cur-dm-p2-a
+AbdomenMRCT,Curia-B,rCCA-24,DM; 2 fitting pairs; subset B,"medmean, one fitting subset",20.586238,,,,,mm,Figure C.11,fitsize-cur-dm-p2-b
+AbdomenMRCT,Curia-B,rCCA-24,DM; 2 fitting pairs; subset C,"medmean, one fitting subset",24.244437,,,,,mm,Figure C.11,fitsize-cur-dm-p2-c
+AbdomenMRCT,Curia-B,rCCA-24,DM; 2 fitting pairs; subset D,"medmean, one fitting subset",25.585777,,,,,mm,Figure C.11,fitsize-cur-dm-p2-d
+AbdomenMRCT,Curia-B,rCCA-24,DM; 2 fitting pairs,"medmean, mean over the 4 fitting subsets",22.748738,,,,4,mm,Figure C.11,fitsize-cur-dm-p2-mean
+AbdomenMRCT,Curia-B,rCCA-24,DM; 4 fitting pairs; subset A∪B,"medmean, one fitting subset",19.645180,,,,,mm,Figure C.11,fitsize-cur-dm-p4-ab
+AbdomenMRCT,Curia-B,rCCA-24,DM; 4 fitting pairs; subset C∪D,"medmean, one fitting subset",19.222724,,,,,mm,Figure C.11,fitsize-cur-dm-p4-cd
+AbdomenMRCT,Curia-B,rCCA-24,DM; 4 fitting pairs; subset A∪C,"medmean, one fitting subset",21.516081,,,,,mm,Figure C.11,fitsize-cur-dm-p4-ac
+AbdomenMRCT,Curia-B,rCCA-24,DM; 4 fitting pairs; subset B∪D,"medmean, one fitting subset",19.566259,,,,,mm,Figure C.11,fitsize-cur-dm-p4-bd
+AbdomenMRCT,Curia-B,rCCA-24,DM; 4 fitting pairs,"medmean, mean over the 4 fitting subsets",19.987561,,,,4,mm,Figure C.11,fitsize-cur-dm-p4-mean
+AbdomenMRCT,Curia-B,rCCA-24,DM; 6 fitting pairs; subset B∪C∪D,"medmean, one fitting subset",17.026820,,,,,mm,Figure C.11,fitsize-cur-dm-p6-bcd
+AbdomenMRCT,Curia-B,rCCA-24,DM; 6 fitting pairs; subset A∪C∪D,"medmean, one fitting subset",19.446278,,,,,mm,Figure C.11,fitsize-cur-dm-p6-acd
+AbdomenMRCT,Curia-B,rCCA-24,DM; 6 fitting pairs; subset A∪B∪D,"medmean, one fitting subset",18.517405,,,,,mm,Figure C.11,fitsize-cur-dm-p6-abd
+AbdomenMRCT,Curia-B,rCCA-24,DM; 6 fitting pairs; subset A∪B∪C,"medmean, one fitting subset",20.449548,,,,,mm,Figure C.11,fitsize-cur-dm-p6-abc
+AbdomenMRCT,Curia-B,rCCA-24,DM; 6 fitting pairs,"medmean, mean over the 4 fitting subsets",18.86001275,,,,4,mm,Figure C.11,fitsize-cur-dm-p6-mean
+AbdomenMRCT,DINOv3-L,rCCA-24,G; 2 fitting pairs; subset A,"medmean, one fitting subset",38.141801,,,,,mm,Figure C.11,fitsize-dino-g-p2-a
+AbdomenMRCT,DINOv3-L,rCCA-24,G; 2 fitting pairs; subset B,"medmean, one fitting subset",36.421777,,,,,mm,Figure C.11,fitsize-dino-g-p2-b
+AbdomenMRCT,DINOv3-L,rCCA-24,G; 2 fitting pairs; subset C,"medmean, one fitting subset",36.312380,,,,,mm,Figure C.11,fitsize-dino-g-p2-c
+AbdomenMRCT,DINOv3-L,rCCA-24,G; 2 fitting pairs; subset D,"medmean, one fitting subset",40.514939,,,,,mm,Appendix C.4.3; Figure C.11,fitsize-dino-g-p2-d
+AbdomenMRCT,DINOv3-L,rCCA-24,G; 2 fitting pairs,"medmean, mean over the 4 fitting subsets",37.84772425,,,,4,mm,Appendix C.4.3; Figure C.11; Section 4.4,fitsize-dino-g-p2-mean
+AbdomenMRCT,DINOv3-L,rCCA-24,G; 4 fitting pairs; subset A∪B,"medmean, one fitting subset",30.728102,,,,,mm,Figure C.11,fitsize-dino-g-p4-ab
+AbdomenMRCT,DINOv3-L,rCCA-24,G; 4 fitting pairs; subset C∪D,"medmean, one fitting subset",33.220204,,,,,mm,Figure C.11,fitsize-dino-g-p4-cd
+AbdomenMRCT,DINOv3-L,rCCA-24,G; 4 fitting pairs; subset A∪C,"medmean, one fitting subset",36.189068,,,,,mm,Figure C.11,fitsize-dino-g-p4-ac
+AbdomenMRCT,DINOv3-L,rCCA-24,G; 4 fitting pairs; subset B∪D,"medmean, one fitting subset",38.922239,,,,,mm,Figure C.11,fitsize-dino-g-p4-bd
+AbdomenMRCT,DINOv3-L,rCCA-24,G; 4 fitting pairs,"medmean, mean over the 4 fitting subsets",34.76490325,,,,4,mm,Appendix C.4.3; Figure C.11,fitsize-dino-g-p4-mean
+AbdomenMRCT,DINOv3-L,rCCA-24,G; 6 fitting pairs; subset B∪C∪D,"medmean, one fitting subset",31.049455,,,,,mm,Figure C.11,fitsize-dino-g-p6-bcd
+AbdomenMRCT,DINOv3-L,rCCA-24,G; 6 fitting pairs; subset A∪C∪D,"medmean, one fitting subset",31.991861,,,,,mm,Figure C.11,fitsize-dino-g-p6-acd
+AbdomenMRCT,DINOv3-L,rCCA-24,G; 6 fitting pairs; subset A∪B∪D,"medmean, one fitting subset",31.314743,,,,,mm,Figure C.11,fitsize-dino-g-p6-abd
+AbdomenMRCT,DINOv3-L,rCCA-24,G; 6 fitting pairs; subset A∪B∪C,"medmean, one fitting subset",31.346177,,,,,mm,Figure C.11,fitsize-dino-g-p6-abc
+AbdomenMRCT,DINOv3-L,rCCA-24,G; 6 fitting pairs,"medmean, mean over the 4 fitting subsets",31.425559,,,,4,mm,Appendix C.4.3; Figure C.11,fitsize-dino-g-p6-mean
+AbdomenMRCT,DINOv3-L,rCCA-24,DM; 2 fitting pairs; subset A,"medmean, one fitting subset",32.452256,,,,,mm,Figure C.11,fitsize-dino-dm-p2-a
+AbdomenMRCT,DINOv3-L,rCCA-24,DM; 2 fitting pairs; subset B,"medmean, one fitting subset",34.407369,,,,,mm,Figure C.11,fitsize-dino-dm-p2-b
+AbdomenMRCT,DINOv3-L,rCCA-24,DM; 2 fitting pairs; subset C,"medmean, one fitting subset",29.885797,,,,,mm,Figure C.11,fitsize-dino-dm-p2-c
+AbdomenMRCT,DINOv3-L,rCCA-24,DM; 2 fitting pairs; subset D,"medmean, one fitting subset",39.162763,,,,,mm,Figure C.11,fitsize-dino-dm-p2-d
+AbdomenMRCT,DINOv3-L,rCCA-24,DM; 2 fitting pairs,"medmean, mean over the 4 fitting subsets",33.97704625,,,,4,mm,Figure C.11,fitsize-dino-dm-p2-mean
+AbdomenMRCT,DINOv3-L,rCCA-24,DM; 4 fitting pairs; subset A∪B,"medmean, one fitting subset",25.926426,,,,,mm,Figure C.11,fitsize-dino-dm-p4-ab
+AbdomenMRCT,DINOv3-L,rCCA-24,DM; 4 fitting pairs; subset C∪D,"medmean, one fitting subset",27.290189,,,,,mm,Figure C.11,fitsize-dino-dm-p4-cd
+AbdomenMRCT,DINOv3-L,rCCA-24,DM; 4 fitting pairs; subset A∪C,"medmean, one fitting subset",29.731072,,,,,mm,Figure C.11,fitsize-dino-dm-p4-ac
+AbdomenMRCT,DINOv3-L,rCCA-24,DM; 4 fitting pairs; subset B∪D,"medmean, one fitting subset",33.821043,,,,,mm,Figure C.11,fitsize-dino-dm-p4-bd
+AbdomenMRCT,DINOv3-L,rCCA-24,DM; 4 fitting pairs,"medmean, mean over the 4 fitting subsets",29.1921825,,,,4,mm,Figure C.11,fitsize-dino-dm-p4-mean
+AbdomenMRCT,DINOv3-L,rCCA-24,DM; 6 fitting pairs; subset B∪C∪D,"medmean, one fitting subset",25.576942,,,,,mm,Figure C.11,fitsize-dino-dm-p6-bcd
+AbdomenMRCT,DINOv3-L,rCCA-24,DM; 6 fitting pairs; subset A∪C∪D,"medmean, one fitting subset",24.775107,,,,,mm,Figure C.11,fitsize-dino-dm-p6-acd
+AbdomenMRCT,DINOv3-L,rCCA-24,DM; 6 fitting pairs; subset A∪B∪D,"medmean, one fitting subset",24.418051,,,,,mm,Figure C.11,fitsize-dino-dm-p6-abd
+AbdomenMRCT,DINOv3-L,rCCA-24,DM; 6 fitting pairs; subset A∪B∪C,"medmean, one fitting subset",25.681096,,,,,mm,Figure C.11,fitsize-dino-dm-p6-abc
+AbdomenMRCT,DINOv3-L,rCCA-24,DM; 6 fitting pairs,"medmean, mean over the 4 fitting subsets",25.112799,,,,4,mm,Figure C.11,fitsize-dino-dm-p6-mean

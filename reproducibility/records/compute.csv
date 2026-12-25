@@ -1,0 +1,77 @@
+cohort,encoder,method,setting,metric,value,ci_low,ci_high,interval,n,unit,shown_in,selection_id
+AbdomenMRCT,Curia-B,rCCA-24,"8 MR–CT fitting pairs, 192 × 160 × 192 voxels at 2 mm",fitting: model and component build time,11.27578986401204,,,,3,s,Table C.5,cmp-fit-build-cur-abd
+HCP,Curia-B,rCCA-24,"12 T2w–T1w fitting subjects, 256 × 256 × 256 voxels at 0.7 mm",fitting: model and component build time,12.300851369975135,,,,3,s,Table C.5,cmp-fit-build-cur-hcp
+AbdomenMRCT,DINOv3-L,rCCA-24,"8 MR–CT fitting pairs, 192 × 160 × 192 voxels at 2 mm",fitting: model and component build time,5.270355693006422,,,,3,s,Table C.5,cmp-fit-build-dino-abd
+HCP,DINOv3-L,rCCA-24,"12 T2w–T1w fitting subjects, 256 × 256 × 256 voxels at 0.7 mm",fitting: model and component build time,5.065779269032646,,,,3,s,Table C.5,cmp-fit-build-dino-hcp
+AbdomenMRCT,Curia-B,rCCA-24,"8 MR–CT fitting pairs, 192 × 160 × 192 voxels at 2 mm",fitting peak GPU memory allocated,23.81602907180786,,,,3,GiB,Table 1; Table C.5,cmp-fit-gpu-cur-abd
+HCP,Curia-B,rCCA-24,"12 T2w–T1w fitting subjects, 256 × 256 × 256 voxels at 0.7 mm",fitting peak GPU memory allocated,17.85918092727661,,,,3,GiB,Table 1; Table C.5,cmp-fit-gpu-cur-hcp
+AbdomenMRCT,DINOv3-L,rCCA-24,"8 MR–CT fitting pairs, 192 × 160 × 192 voxels at 2 mm",fitting peak GPU memory allocated,28.29352331161499,,,,3,GiB,Table 1; Table C.5,cmp-fit-gpu-dino-abd
+HCP,DINOv3-L,rCCA-24,"12 T2w–T1w fitting subjects, 256 × 256 × 256 voxels at 0.7 mm",fitting peak GPU memory allocated,20.913442134857178,,,,3,GiB,Table 1; Table C.5,cmp-fit-gpu-dino-hcp
+AbdomenMRCT,Curia-B,rCCA-24,"8 MR–CT fitting pairs, 192 × 160 × 192 voxels at 2 mm",fitting peak GPU device memory,31.8427734375,,,,3,GiB,Table C.5,cmp-fit-gpudev-cur-abd
+HCP,Curia-B,rCCA-24,"12 T2w–T1w fitting subjects, 256 × 256 × 256 voxels at 0.7 mm",fitting peak GPU device memory,20.5048828125,,,,3,GiB,Table C.5,cmp-fit-gpudev-cur-hcp
+AbdomenMRCT,DINOv3-L,rCCA-24,"8 MR–CT fitting pairs, 192 × 160 × 192 voxels at 2 mm",fitting peak GPU device memory,44.9423828125,,,,3,GiB,Appendix C.6; Table C.5,cmp-fit-gpudev-dino-abd
+HCP,DINOv3-L,rCCA-24,"12 T2w–T1w fitting subjects, 256 × 256 × 256 voxels at 0.7 mm",fitting peak GPU device memory,23.1845703125,,,,3,GiB,Table C.5,cmp-fit-gpudev-dino-hcp
+AbdomenMRCT,Curia-B,rCCA-24,"8 MR–CT fitting pairs, 192 × 160 × 192 voxels at 2 mm",fitting peak GPU memory reserved,31.482421875,,,,3,GiB,Table C.5,cmp-fit-gpures-cur-abd
+HCP,Curia-B,rCCA-24,"12 T2w–T1w fitting subjects, 256 × 256 × 256 voxels at 0.7 mm",fitting peak GPU memory reserved,20.14453125,,,,3,GiB,Table C.5,cmp-fit-gpures-cur-hcp
+AbdomenMRCT,DINOv3-L,rCCA-24,"8 MR–CT fitting pairs, 192 × 160 × 192 voxels at 2 mm",fitting peak GPU memory reserved,44.58203125,,,,3,GiB,Appendix C.6; Table C.5,cmp-fit-gpures-dino-abd
+HCP,DINOv3-L,rCCA-24,"12 T2w–T1w fitting subjects, 256 × 256 × 256 voxels at 0.7 mm",fitting peak GPU memory reserved,22.82421875,,,,3,GiB,Table C.5,cmp-fit-gpures-dino-hcp
+AbdomenMRCT,Curia-B,rCCA-24,"8 MR–CT fitting pairs, 192 × 160 × 192 voxels at 2 mm",fitting peak host memory,7.608001708984375,,,,3,GiB,Table 1; Table C.5,cmp-fit-host-cur-abd
+HCP,Curia-B,rCCA-24,"12 T2w–T1w fitting subjects, 256 × 256 × 256 voxels at 0.7 mm",fitting peak host memory,4.677040100097656,,,,3,GiB,Table 1; Table C.5,cmp-fit-host-cur-hcp
+AbdomenMRCT,DINOv3-L,rCCA-24,"8 MR–CT fitting pairs, 192 × 160 × 192 voxels at 2 mm",fitting peak host memory,9.604244232177734,,,,3,GiB,Table 1; Table C.5,cmp-fit-host-dino-abd
+HCP,DINOv3-L,rCCA-24,"12 T2w–T1w fitting subjects, 256 × 256 × 256 voxels at 0.7 mm",fitting peak host memory,6.754295349121094,,,,3,GiB,Table 1; Table C.5,cmp-fit-host-dino-hcp
+AbdomenMRCT,Curia-B,rCCA-24,"8 MR–CT fitting pairs, 192 × 160 × 192 voxels at 2 mm",number of fitting correspondences,1536865.0,,,,3,count,Table C.5,cmp-fit-ncorr-cur-abd
+HCP,Curia-B,rCCA-24,"12 T2w–T1w fitting subjects, 256 × 256 × 256 voxels at 0.7 mm",number of fitting correspondences,981178.0,,,,3,count,Table C.5,cmp-fit-ncorr-cur-hcp
+AbdomenMRCT,DINOv3-L,rCCA-24,"8 MR–CT fitting pairs, 192 × 160 × 192 voxels at 2 mm",number of fitting correspondences,1536865.0,,,,3,count,Table C.5,cmp-fit-ncorr-dino-abd
+HCP,DINOv3-L,rCCA-24,"12 T2w–T1w fitting subjects, 256 × 256 × 256 voxels at 0.7 mm",number of fitting correspondences,981178.0,,,,3,count,Table C.5,cmp-fit-ncorr-dino-hcp
+AbdomenMRCT,Curia-B,rCCA-24,"8 MR–CT fitting pairs, 192 × 160 × 192 voxels at 2 mm",fitting wall time,1013.7429161840118,642.062387168,1028.2385751390248,range over 3 repetitions,3,s,Section 4.5; Table 1; Table C.5,cmp-fit-wall-cur-abd
+HCP,Curia-B,rCCA-24,"12 T2w–T1w fitting subjects, 256 × 256 × 256 voxels at 0.7 mm",fitting wall time,509.77225353900576,509.1571480540442,513.439661625016,range over 3 repetitions,3,s,Section 4.5; Table 1; Table C.5,cmp-fit-wall-cur-hcp
+AbdomenMRCT,DINOv3-L,rCCA-24,"8 MR–CT fitting pairs, 192 × 160 × 192 voxels at 2 mm",fitting wall time,2000.2616808030289,1563.0646882260335,2043.0476637359825,range over 3 repetitions,3,s,Section 4.5; Table 1; Table C.5,cmp-fit-wall-dino-abd
+HCP,DINOv3-L,rCCA-24,"12 T2w–T1w fitting subjects, 256 × 256 × 256 voxels at 0.7 mm",fitting wall time,1478.4330341960303,1470.2873700159835,1488.120840093994,range over 3 repetitions,3,s,Section 4.5; Table 1; Table C.5,cmp-fit-wall-dino-hcp
+AbdomenMRCT,Curia-B,rCCA-24,"8 MR–CT fitting pairs, 192 × 160 × 192 voxels at 2 mm",fitting: encoder feature extraction time,265.27728240477154,,,one separate profiled run,1,s,Table C.5,cmp-prof-extract-cur-abd
+HCP,Curia-B,rCCA-24,"12 T2w–T1w fitting subjects, 256 × 256 × 256 voxels at 0.7 mm",fitting: encoder feature extraction time,338.1733855101047,,,one separate profiled run,1,s,Table C.5,cmp-prof-extract-cur-hcp
+AbdomenMRCT,DINOv3-L,rCCA-24,"8 MR–CT fitting pairs, 192 × 160 × 192 voxels at 2 mm",fitting: encoder feature extraction time,965.1945882782456,,,one separate profiled run,1,s,Table C.5,cmp-prof-extract-dino-abd
+HCP,DINOv3-L,rCCA-24,"12 T2w–T1w fitting subjects, 256 × 256 × 256 voxels at 0.7 mm",fitting: encoder feature extraction time,1237.6785429780139,,,one separate profiled run,1,s,Table C.5,cmp-prof-extract-dino-hcp
+AbdomenMRCT,Curia-B,rCCA-24,"8 MR–CT fitting pairs, 192 × 160 × 192 voxels at 2 mm",fitting: moment accumulation time,93.22555880999425,,,one separate profiled run,1,s,Table C.5,cmp-prof-moments-cur-abd
+HCP,Curia-B,rCCA-24,"12 T2w–T1w fitting subjects, 256 × 256 × 256 voxels at 0.7 mm",fitting: moment accumulation time,61.148472062137444,,,one separate profiled run,1,s,Table C.5,cmp-prof-moments-cur-hcp
+AbdomenMRCT,DINOv3-L,rCCA-24,"8 MR–CT fitting pairs, 192 × 160 × 192 voxels at 2 mm",fitting: moment accumulation time,164.01513213093858,,,one separate profiled run,1,s,Table C.5,cmp-prof-moments-dino-abd
+HCP,DINOv3-L,rCCA-24,"12 T2w–T1w fitting subjects, 256 × 256 × 256 voxels at 0.7 mm",fitting: moment accumulation time,107.84664788295049,,,one separate profiled run,1,s,Table C.5,cmp-prof-moments-dino-hcp
+AbdomenMRCT,Curia-B,rCCA-24,"8 MR–CT fitting pairs, 192 × 160 × 192 voxels at 2 mm",fitting: token pairing time,662.31495348108,,,one separate profiled run,1,s,Table C.5,cmp-prof-pairing-cur-abd
+AbdomenMRCT,DINOv3-L,rCCA-24,"8 MR–CT fitting pairs, 192 × 160 × 192 voxels at 2 mm",fitting: token pairing time,892.30107352708,,,one separate profiled run,1,s,Table C.5,cmp-prof-pairing-dino-abd
+AbdomenMRCT,Curia-B,rCCA-24,"8 MR–CT fitting pairs, 192 × 160 × 192 voxels at 2 mm",fitting: rCCA solve time,8.791233803029172,,,one separate profiled run,1,s,Table C.5,cmp-prof-solve-cur-abd
+HCP,Curia-B,rCCA-24,"12 T2w–T1w fitting subjects, 256 × 256 × 256 voxels at 0.7 mm",fitting: rCCA solve time,8.722544518939685,,,one separate profiled run,1,s,Table C.5,cmp-prof-solve-cur-hcp
+AbdomenMRCT,DINOv3-L,rCCA-24,"8 MR–CT fitting pairs, 192 × 160 × 192 voxels at 2 mm",fitting: rCCA solve time,23.454638855997473,,,one separate profiled run,1,s,Table C.5,cmp-prof-solve-dino-abd
+HCP,DINOv3-L,rCCA-24,"12 T2w–T1w fitting subjects, 256 × 256 × 256 voxels at 0.7 mm",fitting: rCCA solve time,22.324023673078045,,,one separate profiled run,1,s,Table C.5,cmp-prof-solve-dino-hcp
+AbdomenMRCT,,fitting correspondences (GICA-MIND) for the 8 AbdomenMRCT fitting pairs,8 MR–CT fitting pairs,correspondence generation peak GPU memory allocated,6.159461498260498,,,,3,GiB,Table 1; Table C.5,cmp-corr-gpu
+AbdomenMRCT,,fitting correspondences (GICA-MIND) for the 8 AbdomenMRCT fitting pairs,8 MR–CT fitting pairs,correspondence generation peak GPU device memory,7.5771484375,,,,3,GiB,Table C.5,cmp-corr-gpudev
+AbdomenMRCT,,fitting correspondences (GICA-MIND) for the 8 AbdomenMRCT fitting pairs,8 MR–CT fitting pairs,correspondence generation: summed registration time,16.830682601023,16.739342932996806,16.878978924942203,range over 3 repetitions,3,s,Table 1; Table C.5,cmp-corr-sum
+AbdomenMRCT,,fitting correspondences (GICA-MIND) for the 8 AbdomenMRCT fitting pairs,8 MR–CT fitting pairs,correspondence generation wall time,55.18115375598427,39.409374103008304,59.02619106299244,range over 3 repetitions,3,s,Section 4.5; Table 1; Table C.5,cmp-corr-wall
+AbdomenMRCT,Curia-B,rCCA-24,"8 MR–CT fitting pairs, 192 × 160 × 192 voxels at 2 mm","transformation time per volume, excluding the read",12.64532252799836,,,,4,s per volume,Table C.5,cmp-tr-compute-cur-abd
+HCP,Curia-B,rCCA-24,"12 T2w–T1w fitting subjects, 256 × 256 × 256 voxels at 0.7 mm","transformation time per volume, excluding the read",16.47046824748395,,,,4,s per volume,Table C.5,cmp-tr-compute-cur-hcp
+AbdomenMRCT,DINOv3-L,rCCA-24,"8 MR–CT fitting pairs, 192 × 160 × 192 voxels at 2 mm","transformation time per volume, excluding the read",44.01906730799237,,,,4,s per volume,Table C.5,cmp-tr-compute-dino-abd
+HCP,DINOv3-L,rCCA-24,"12 T2w–T1w fitting subjects, 256 × 256 × 256 voxels at 0.7 mm","transformation time per volume, excluding the read",57.76679641252849,,,,4,s per volume,Table C.5,cmp-tr-compute-dino-hcp
+AbdomenMRCT,Curia-B,rCCA-24,"8 MR–CT fitting pairs, 192 × 160 × 192 voxels at 2 mm",transformation peak GPU memory allocated,5.712091445922852,,,,4,GiB,Section 4.5; Table 1; Table C.5,cmp-tr-gpu-cur-abd
+HCP,Curia-B,rCCA-24,"12 T2w–T1w fitting subjects, 256 × 256 × 256 voxels at 0.7 mm",transformation peak GPU memory allocated,6.135004043579102,,,,4,GiB,Section 4.5; Table 1; Table C.5,cmp-tr-gpu-cur-hcp
+AbdomenMRCT,DINOv3-L,rCCA-24,"8 MR–CT fitting pairs, 192 × 160 × 192 voxels at 2 mm",transformation peak GPU memory allocated,6.990464210510254,,,,4,GiB,Section 4.5; Table 1; Table C.5,cmp-tr-gpu-dino-abd
+HCP,DINOv3-L,rCCA-24,"12 T2w–T1w fitting subjects, 256 × 256 × 256 voxels at 0.7 mm",transformation peak GPU memory allocated,7.230011940002441,,,,4,GiB,Section 4.5; Table 1; Table C.5,cmp-tr-gpu-dino-hcp
+AbdomenMRCT,Curia-B,rCCA-24,"8 MR–CT fitting pairs, 192 × 160 × 192 voxels at 2 mm",transformation peak GPU device memory,7.4970703125,,,,1,GiB,Table C.5,cmp-tr-gpudev-cur-abd
+HCP,Curia-B,rCCA-24,"12 T2w–T1w fitting subjects, 256 × 256 × 256 voxels at 0.7 mm",transformation peak GPU device memory,7.0517578125,,,,1,GiB,Table C.5,cmp-tr-gpudev-cur-hcp
+AbdomenMRCT,DINOv3-L,rCCA-24,"8 MR–CT fitting pairs, 192 × 160 × 192 voxels at 2 mm",transformation peak GPU device memory,11.6748046875,,,,1,GiB,Table C.5,cmp-tr-gpudev-dino-abd
+HCP,DINOv3-L,rCCA-24,"12 T2w–T1w fitting subjects, 256 × 256 × 256 voxels at 0.7 mm",transformation peak GPU device memory,9.5244140625,,,,1,GiB,Table C.5,cmp-tr-gpudev-dino-hcp
+AbdomenMRCT,Curia-B,rCCA-24,"8 MR–CT fitting pairs, 192 × 160 × 192 voxels at 2 mm",transformation peak GPU memory reserved,7.17578125,,,,4,GiB,Table C.5,cmp-tr-gpures-cur-abd
+HCP,Curia-B,rCCA-24,"12 T2w–T1w fitting subjects, 256 × 256 × 256 voxels at 0.7 mm",transformation peak GPU memory reserved,6.73046875,,,,4,GiB,Table C.5,cmp-tr-gpures-cur-hcp
+AbdomenMRCT,DINOv3-L,rCCA-24,"8 MR–CT fitting pairs, 192 × 160 × 192 voxels at 2 mm",transformation peak GPU memory reserved,11.353515625,,,,4,GiB,Table C.5,cmp-tr-gpures-dino-abd
+HCP,DINOv3-L,rCCA-24,"12 T2w–T1w fitting subjects, 256 × 256 × 256 voxels at 0.7 mm",transformation peak GPU memory reserved,9.203125,,,,4,GiB,Table C.5,cmp-tr-gpures-dino-hcp
+AbdomenMRCT,Curia-B,rCCA-24,"8 MR–CT fitting pairs, 192 × 160 × 192 voxels at 2 mm",transformation peak host memory,3.2075157165527344,,,,1,GiB,Table 1; Table C.5,cmp-tr-host-cur-abd
+HCP,Curia-B,rCCA-24,"12 T2w–T1w fitting subjects, 256 × 256 × 256 voxels at 0.7 mm",transformation peak host memory,6.150287628173828,,,,1,GiB,Table 1; Table C.5,cmp-tr-host-cur-hcp
+AbdomenMRCT,DINOv3-L,rCCA-24,"8 MR–CT fitting pairs, 192 × 160 × 192 voxels at 2 mm",transformation peak host memory,4.252490997314453,,,,1,GiB,Table 1; Table C.5,cmp-tr-host-dino-abd
+HCP,DINOv3-L,rCCA-24,"12 T2w–T1w fitting subjects, 256 × 256 × 256 voxels at 0.7 mm",transformation peak host memory,7.7024688720703125,,,,1,GiB,Table 1; Table C.5,cmp-tr-host-dino-hcp
+AbdomenMRCT,Curia-B,rCCA-24,"8 MR–CT fitting pairs, 192 × 160 × 192 voxels at 2 mm",model and projection load time,13.153694192995317,,,,1,s,Table 1; Table C.5,cmp-tr-load-cur-abd
+HCP,Curia-B,rCCA-24,"12 T2w–T1w fitting subjects, 256 × 256 × 256 voxels at 0.7 mm",model and projection load time,13.98837265901966,,,,1,s,Table 1; Table C.5,cmp-tr-load-cur-hcp
+AbdomenMRCT,DINOv3-L,rCCA-24,"8 MR–CT fitting pairs, 192 × 160 × 192 voxels at 2 mm",model and projection load time,8.117606407031417,,,,1,s,Table 1; Table C.5,cmp-tr-load-dino-abd
+HCP,DINOv3-L,rCCA-24,"12 T2w–T1w fitting subjects, 256 × 256 × 256 voxels at 0.7 mm",model and projection load time,7.058805075008422,,,,1,s,Table 1; Table C.5,cmp-tr-load-dino-hcp
+AbdomenMRCT,Curia-B,rCCA-24,"8 MR–CT fitting pairs, 192 × 160 × 192 voxels at 2 mm",transformation wall time per volume,12.818081129022175,12.753539738012478,12.877823701011948,range over 4 volumes,4,s per volume,Section 4.5; Table 1; Table C.5,cmp-tr-wall-cur-abd
+HCP,Curia-B,rCCA-24,"12 T2w–T1w fitting subjects, 256 × 256 × 256 voxels at 0.7 mm",transformation wall time per volume,17.567349329474382,17.546630580967758,17.846980328962673,range over 4 volumes,4,s per volume,Section 4.5; Table 1; Table C.5,cmp-tr-wall-cur-hcp
+AbdomenMRCT,DINOv3-L,rCCA-24,"8 MR–CT fitting pairs, 192 × 160 × 192 voxels at 2 mm",transformation wall time per volume,44.20407212595455,44.13648517802358,44.21485308895353,range over 4 volumes,4,s per volume,Section 4.5; Table 1; Table C.5,cmp-tr-wall-dino-abd
+HCP,DINOv3-L,rCCA-24,"12 T2w–T1w fitting subjects, 256 × 256 × 256 voxels at 0.7 mm",transformation wall time per volume,58.78965622049873,58.654950249998365,59.03406323003583,range over 4 volumes,4,s per volume,Section 4.5; Table 1; Table C.5,cmp-tr-wall-dino-hcp
+AFIDs-HCP,Curia-B,rCCA with 72 channels,landmark evaluation at width 72,peak host memory,39.2363433837890625,,,,,GiB,Appendix C.4.3,width-mem-w72-cur
+AFIDs-HCP,DINOv3-L,rCCA with 72 channels,landmark evaluation at width 72,peak host memory,42.0438079833984375,,,,,GiB,Appendix C.4.3,width-mem-w72-dino

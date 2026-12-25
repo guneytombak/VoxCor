@@ -1,0 +1,329 @@
+# GMR and GICA on abdomenmrct: MR fixed, CT moving. Every experiment is one descriptor; `descriptor` holds the
+# arguments of src.model.get_descriptor and `unit_length` marks the 24-channel descriptors, which ConvexAdam scales
+# to unit length with lambda applied as 0.1 lambda.
+# `selected`: the settings selected on the search pairs by highest mean Dice (Appendix B), for GICA (`gica`, BandSlice
+# followed by ConvexAdam) and ConvexAdam alone (`ca`), per fold of splits/abdomenmrct.csv:
+# each fold's selection, made on its six search pairs, applies to its two test pairs.
+# `configuration` is the index in configurations_abdomenmrct.yaml; `result` is "bandslice" (the BandSlice result alone),
+# "discrete" (the discrete result) or "adam" (after `adam_iterations` Adam iterations and `smoothing_passes`
+# smoothing passes, Table B.3).
+# The default configuration of search_space.yaml is evaluated beside it.
+# `__paired__`: the reported paired differences, experiment a minus b, for GMR (per stage) and GICA (per kind and
+# setting), with the metrics compared.
+__output_dir__: ./outputs/registration/abdomenmrct
+__otherwise__:
+  cohort: abdomenmrct
+  fixed: MR
+  moving: CT
+  spacing_mm: 2.0
+  same_person: true
+  configurations: config/registration/configurations_abdomenmrct.yaml
+  search_space: config/registration/search_space.yaml
+  device: cuda
+curia_rcca24:
+  descriptor: {name: voxcor, encoder: curia-b, projection: ./outputs/fitting/abdomenmrct/curia_rcca24/projection.pt}
+  unit_length: true
+  selected:
+    gica:
+      '1': {configuration: 81, lambda_weight: 0.4, grid_sp: 3, disp_hw: 6, grid_sp_adam: 1, gauss_sigma: 2.5, result: adam,
+        adam_iterations: 60, smoothing_passes: 0}
+      '2': {configuration: 41, lambda_weight: 0.4, grid_sp: 4, disp_hw: 3, grid_sp_adam: 1, gauss_sigma: 1.6, result: adam,
+        adam_iterations: 60, smoothing_passes: 0}
+      '3': {configuration: 41, lambda_weight: 0.4, grid_sp: 4, disp_hw: 3, grid_sp_adam: 1, gauss_sigma: 1.6, result: adam,
+        adam_iterations: 60, smoothing_passes: 0}
+      '4': {configuration: 81, lambda_weight: 0.4, grid_sp: 3, disp_hw: 6, grid_sp_adam: 1, gauss_sigma: 2.5, result: adam,
+        adam_iterations: 60, smoothing_passes: 0}
+    ca:
+      '1': {configuration: 68, lambda_weight: 0.4, grid_sp: 5, disp_hw: 4, grid_sp_adam: 2, gauss_sigma: 0.7, result: adam,
+        adam_iterations: 60, smoothing_passes: 0}
+      '2': {configuration: 46, lambda_weight: 0.4, grid_sp: 5, disp_hw: 6, grid_sp_adam: 1, gauss_sigma: 2.2, result: adam,
+        adam_iterations: 60, smoothing_passes: 0}
+      '3': {configuration: 46, lambda_weight: 0.4, grid_sp: 5, disp_hw: 6, grid_sp_adam: 1, gauss_sigma: 2.2, result: adam,
+        adam_iterations: 120, smoothing_passes: 0}
+      '4': {configuration: 46, lambda_weight: 0.4, grid_sp: 5, disp_hw: 6, grid_sp_adam: 1, gauss_sigma: 2.2, result: adam,
+        adam_iterations: 120, smoothing_passes: 0}
+dinov3_rcca24:
+  descriptor: {name: voxcor, encoder: dinov3-l, projection: ./outputs/fitting/abdomenmrct/dinov3_rcca24/projection.pt}
+  unit_length: true
+  selected:
+    gica:
+      '1': {configuration: 46, lambda_weight: 0.4, grid_sp: 5, disp_hw: 6, grid_sp_adam: 1, gauss_sigma: 2.2, result: adam,
+        adam_iterations: 80, smoothing_passes: 0}
+      '2': {configuration: 46, lambda_weight: 0.4, grid_sp: 5, disp_hw: 6, grid_sp_adam: 1, gauss_sigma: 2.2, result: adam,
+        adam_iterations: 60, smoothing_passes: 0}
+      '3': {configuration: 46, lambda_weight: 0.4, grid_sp: 5, disp_hw: 6, grid_sp_adam: 1, gauss_sigma: 2.2, result: adam,
+        adam_iterations: 80, smoothing_passes: 0}
+      '4': {configuration: 46, lambda_weight: 0.4, grid_sp: 5, disp_hw: 6, grid_sp_adam: 1, gauss_sigma: 2.2, result: adam,
+        adam_iterations: 120, smoothing_passes: 0}
+    ca:
+      '1': {configuration: 46, lambda_weight: 0.4, grid_sp: 5, disp_hw: 6, grid_sp_adam: 1, gauss_sigma: 2.2, result: adam,
+        adam_iterations: 120, smoothing_passes: 0}
+      '2': {configuration: 46, lambda_weight: 0.4, grid_sp: 5, disp_hw: 6, grid_sp_adam: 1, gauss_sigma: 2.2, result: adam,
+        adam_iterations: 120, smoothing_passes: 1}
+      '3': {configuration: 46, lambda_weight: 0.4, grid_sp: 5, disp_hw: 6, grid_sp_adam: 1, gauss_sigma: 2.2, result: adam,
+        adam_iterations: 120, smoothing_passes: 0}
+      '4': {configuration: 56, lambda_weight: 0.4, grid_sp: 5, disp_hw: 6, grid_sp_adam: 2, gauss_sigma: 2.2, result: adam,
+        adam_iterations: 60, smoothing_passes: 0}
+curia_pca24:
+  descriptor: {name: pca24, encoder: curia-b, scale: 6, projection: ./outputs/fitting/abdomenmrct/curia_pca24/projection.pt}
+  unit_length: true
+  selected:
+    gica:
+      '1': {configuration: 79, lambda_weight: 0.4, grid_sp: 4, disp_hw: 6, grid_sp_adam: 2, gauss_sigma: 1.3, result: adam,
+        adam_iterations: 120, smoothing_passes: 0}
+      '2': {configuration: 79, lambda_weight: 0.4, grid_sp: 4, disp_hw: 6, grid_sp_adam: 2, gauss_sigma: 1.3, result: adam,
+        adam_iterations: 120, smoothing_passes: 0}
+      '3': {configuration: 79, lambda_weight: 0.4, grid_sp: 4, disp_hw: 6, grid_sp_adam: 2, gauss_sigma: 1.3, result: adam,
+        adam_iterations: 120, smoothing_passes: 0}
+      '4': {configuration: 79, lambda_weight: 0.4, grid_sp: 4, disp_hw: 6, grid_sp_adam: 2, gauss_sigma: 1.3, result: adam,
+        adam_iterations: 120, smoothing_passes: 0}
+    ca:
+      '1': {configuration: 79, lambda_weight: 0.4, grid_sp: 4, disp_hw: 6, grid_sp_adam: 2, gauss_sigma: 1.3, result: adam,
+        adam_iterations: 120, smoothing_passes: 0}
+      '2': {configuration: 79, lambda_weight: 0.4, grid_sp: 4, disp_hw: 6, grid_sp_adam: 2, gauss_sigma: 1.3, result: adam,
+        adam_iterations: 120, smoothing_passes: 0}
+      '3': {configuration: 79, lambda_weight: 0.4, grid_sp: 4, disp_hw: 6, grid_sp_adam: 2, gauss_sigma: 1.3, result: adam,
+        adam_iterations: 120, smoothing_passes: 0}
+      '4': {configuration: 56, lambda_weight: 0.4, grid_sp: 5, disp_hw: 6, grid_sp_adam: 2, gauss_sigma: 2.2, result: adam,
+        adam_iterations: 120, smoothing_passes: 0}
+dinov3_pca24:
+  descriptor: {name: pca24, encoder: dinov3-l, scale: 6, projection: ./outputs/fitting/abdomenmrct/dinov3_pca24/projection.pt}
+  unit_length: true
+  selected:
+    gica:
+      '1': {configuration: 56, lambda_weight: 0.4, grid_sp: 5, disp_hw: 6, grid_sp_adam: 2, gauss_sigma: 2.2, result: adam,
+        adam_iterations: 120, smoothing_passes: 0}
+      '2': {configuration: 29, lambda_weight: 1.0, grid_sp: 5, disp_hw: 7, grid_sp_adam: 1, gauss_sigma: 1.6, result: adam,
+        adam_iterations: 100, smoothing_passes: 0}
+      '3': {configuration: 1, lambda_weight: 0.4, grid_sp: 3, disp_hw: 4, grid_sp_adam: 2, gauss_sigma: 1.9, result: adam,
+        adam_iterations: 80, smoothing_passes: 0}
+      '4': {configuration: 56, lambda_weight: 0.4, grid_sp: 5, disp_hw: 6, grid_sp_adam: 2, gauss_sigma: 2.2, result: adam,
+        adam_iterations: 120, smoothing_passes: 0}
+    ca:
+      '1': {configuration: 56, lambda_weight: 0.4, grid_sp: 5, disp_hw: 6, grid_sp_adam: 2, gauss_sigma: 2.2, result: adam,
+        adam_iterations: 120, smoothing_passes: 0}
+      '2': {configuration: 46, lambda_weight: 0.4, grid_sp: 5, disp_hw: 6, grid_sp_adam: 1, gauss_sigma: 2.2, result: adam,
+        adam_iterations: 120, smoothing_passes: 0}
+      '3': {configuration: 12, lambda_weight: 0.4, grid_sp: 3, disp_hw: 5, grid_sp_adam: 3, gauss_sigma: 1.9, result: adam,
+        adam_iterations: 120, smoothing_passes: 0}
+      '4': {configuration: 56, lambda_weight: 0.4, grid_sp: 5, disp_hw: 6, grid_sp_adam: 2, gauss_sigma: 2.2, result: adam,
+        adam_iterations: 120, smoothing_passes: 0}
+curia_infonce24:
+  descriptor: {name: infonce24, encoder: curia-b, scale: 6, projection: ./outputs/fitting/abdomenmrct/curia_infonce24/projection.pt}
+  unit_length: true
+  selected:
+    gica:
+      '1': {configuration: 11, lambda_weight: 0.4, grid_sp: 3, disp_hw: 6, grid_sp_adam: 1, gauss_sigma: 1.9, result: adam,
+        adam_iterations: 60, smoothing_passes: 0}
+      '2': {configuration: 81, lambda_weight: 0.4, grid_sp: 3, disp_hw: 6, grid_sp_adam: 1, gauss_sigma: 2.5, result: adam,
+        adam_iterations: 60, smoothing_passes: 0}
+      '3': {configuration: 11, lambda_weight: 0.4, grid_sp: 3, disp_hw: 6, grid_sp_adam: 1, gauss_sigma: 1.9, result: adam,
+        adam_iterations: 60, smoothing_passes: 0}
+      '4': {configuration: 81, lambda_weight: 0.4, grid_sp: 3, disp_hw: 6, grid_sp_adam: 1, gauss_sigma: 2.5, result: adam,
+        adam_iterations: 60, smoothing_passes: 0}
+    ca:
+      '1': {configuration: 68, lambda_weight: 0.4, grid_sp: 5, disp_hw: 4, grid_sp_adam: 2, gauss_sigma: 0.7, result: adam,
+        adam_iterations: 60, smoothing_passes: 0}
+      '2': {configuration: 46, lambda_weight: 0.4, grid_sp: 5, disp_hw: 6, grid_sp_adam: 1, gauss_sigma: 2.2, result: adam,
+        adam_iterations: 120, smoothing_passes: 0}
+      '3': {configuration: 46, lambda_weight: 0.4, grid_sp: 5, disp_hw: 6, grid_sp_adam: 1, gauss_sigma: 2.2, result: adam,
+        adam_iterations: 120, smoothing_passes: 0}
+      '4': {configuration: 46, lambda_weight: 0.4, grid_sp: 5, disp_hw: 6, grid_sp_adam: 1, gauss_sigma: 2.2, result: adam,
+        adam_iterations: 120, smoothing_passes: 0}
+dinov3_infonce24:
+  descriptor: {name: infonce24, encoder: dinov3-l, scale: 6, projection: ./outputs/fitting/abdomenmrct/dinov3_infonce24/projection.pt}
+  unit_length: true
+  selected:
+    gica:
+      '1': {configuration: 46, lambda_weight: 0.4, grid_sp: 5, disp_hw: 6, grid_sp_adam: 1, gauss_sigma: 2.2, result: adam,
+        adam_iterations: 120, smoothing_passes: 0}
+      '2': {configuration: 46, lambda_weight: 0.4, grid_sp: 5, disp_hw: 6, grid_sp_adam: 1, gauss_sigma: 2.2, result: adam,
+        adam_iterations: 80, smoothing_passes: 0}
+      '3': {configuration: 46, lambda_weight: 0.4, grid_sp: 5, disp_hw: 6, grid_sp_adam: 1, gauss_sigma: 2.2, result: adam,
+        adam_iterations: 120, smoothing_passes: 0}
+      '4': {configuration: 56, lambda_weight: 0.4, grid_sp: 5, disp_hw: 6, grid_sp_adam: 2, gauss_sigma: 2.2, result: adam,
+        adam_iterations: 80, smoothing_passes: 0}
+    ca:
+      '1': {configuration: 1, lambda_weight: 0.4, grid_sp: 3, disp_hw: 4, grid_sp_adam: 2, gauss_sigma: 1.9, result: adam,
+        adam_iterations: 120, smoothing_passes: 0}
+      '2': {configuration: 46, lambda_weight: 0.4, grid_sp: 5, disp_hw: 6, grid_sp_adam: 1, gauss_sigma: 2.2, result: adam,
+        adam_iterations: 120, smoothing_passes: 0}
+      '3': {configuration: 46, lambda_weight: 0.4, grid_sp: 5, disp_hw: 6, grid_sp_adam: 1, gauss_sigma: 2.2, result: adam,
+        adam_iterations: 120, smoothing_passes: 0}
+      '4': {configuration: 56, lambda_weight: 0.4, grid_sp: 5, disp_hw: 6, grid_sp_adam: 2, gauss_sigma: 2.2, result: adam,
+        adam_iterations: 80, smoothing_passes: 0}
+uae24:
+  descriptor: {name: uae24, projection: ./outputs/fitting/abdomenmrct/uae24/projection.pt}
+  unit_length: true
+  selected:
+    gica:
+      '1': {configuration: 86, lambda_weight: 0.8, grid_sp: 4, disp_hw: 2, grid_sp_adam: 1, gauss_sigma: 0.7, result: adam,
+        adam_iterations: 80, smoothing_passes: 1}
+      '2': {configuration: 11, lambda_weight: 0.4, grid_sp: 3, disp_hw: 6, grid_sp_adam: 1, gauss_sigma: 1.9, result: adam,
+        adam_iterations: 60, smoothing_passes: 3}
+      '3': {configuration: 46, lambda_weight: 0.4, grid_sp: 5, disp_hw: 6, grid_sp_adam: 1, gauss_sigma: 2.2, result: adam,
+        adam_iterations: 120, smoothing_passes: 1}
+      '4': {configuration: 78, lambda_weight: 1.0, grid_sp: 5, disp_hw: 3, grid_sp_adam: 1, gauss_sigma: 0.7, result: adam,
+        adam_iterations: 80, smoothing_passes: 1}
+    ca:
+      '1': {configuration: 15, lambda_weight: 0.8, grid_sp: 4, disp_hw: 7, grid_sp_adam: 3, gauss_sigma: 1.0, result: adam,
+        adam_iterations: 120, smoothing_passes: 0}
+      '2': {configuration: 56, lambda_weight: 0.4, grid_sp: 5, disp_hw: 6, grid_sp_adam: 2, gauss_sigma: 2.2, result: adam,
+        adam_iterations: 120, smoothing_passes: 1}
+      '3': {configuration: 15, lambda_weight: 0.8, grid_sp: 4, disp_hw: 7, grid_sp_adam: 3, gauss_sigma: 1.0, result: adam,
+        adam_iterations: 120, smoothing_passes: 0}
+      '4': {configuration: 15, lambda_weight: 0.8, grid_sp: 4, disp_hw: 7, grid_sp_adam: 3, gauss_sigma: 1.0, result: adam,
+        adam_iterations: 120, smoothing_passes: 0}
+segvol24:
+  descriptor: {name: segvol24, projection: ./outputs/fitting/abdomenmrct/segvol24/projection.pt}
+  unit_length: true
+  selected:
+    gica:
+      '1': {configuration: 56, lambda_weight: 0.4, grid_sp: 5, disp_hw: 6, grid_sp_adam: 2, gauss_sigma: 2.2, result: adam,
+        adam_iterations: 120, smoothing_passes: 2}
+      '2': {configuration: 10, lambda_weight: 1.2, grid_sp: 5, disp_hw: 6, grid_sp_adam: 1, gauss_sigma: 0.7, result: adam,
+        adam_iterations: 120, smoothing_passes: 0}
+      '3': {configuration: 36, lambda_weight: 1.2, grid_sp: 3, disp_hw: 7, grid_sp_adam: 2, gauss_sigma: 0.7, result: adam,
+        adam_iterations: 60, smoothing_passes: 0}
+      '4': {configuration: 69, lambda_weight: 0.6, grid_sp: 5, disp_hw: 7, grid_sp_adam: 4, gauss_sigma: 1.0, result: adam,
+        adam_iterations: 80, smoothing_passes: 1}
+    ca:
+      '1': {configuration: 29, lambda_weight: 1.0, grid_sp: 5, disp_hw: 7, grid_sp_adam: 1, gauss_sigma: 1.6, result: adam,
+        adam_iterations: 80, smoothing_passes: 0}
+      '2': {configuration: 69, lambda_weight: 0.6, grid_sp: 5, disp_hw: 7, grid_sp_adam: 4, gauss_sigma: 1.0, result: adam,
+        adam_iterations: 120, smoothing_passes: 3}
+      '3': {configuration: 69, lambda_weight: 0.6, grid_sp: 5, disp_hw: 7, grid_sp_adam: 4, gauss_sigma: 1.0, result: adam,
+        adam_iterations: 120, smoothing_passes: 0}
+      '4': {configuration: 69, lambda_weight: 0.6, grid_sp: 5, disp_hw: 7, grid_sp_adam: 4, gauss_sigma: 1.0, result: adam,
+        adam_iterations: 120, smoothing_passes: 0}
+vista3d24:
+  descriptor: {name: vista3d24, projection: ./outputs/fitting/abdomenmrct/vista3d24/projection.pt}
+  unit_length: true
+  selected:
+    gica:
+      '1': {configuration: 25, lambda_weight: 1.0, grid_sp: 3, disp_hw: 3, grid_sp_adam: 1, gauss_sigma: 2.5, result: adam,
+        adam_iterations: 60, smoothing_passes: 3}
+      '2': {configuration: 28, lambda_weight: 1.2, grid_sp: 5, disp_hw: 6, grid_sp_adam: 1, gauss_sigma: 2.5, result: adam,
+        adam_iterations: 60, smoothing_passes: 2}
+      '3': {configuration: 61, lambda_weight: 1.4, grid_sp: 3, disp_hw: 4, grid_sp_adam: 1, gauss_sigma: 1.3, result: adam,
+        adam_iterations: 120, smoothing_passes: 2}
+      '4': {configuration: 16, lambda_weight: 1.4, grid_sp: 5, disp_hw: 5, grid_sp_adam: 2, gauss_sigma: 1.6, result: adam,
+        adam_iterations: 120, smoothing_passes: 1}
+    ca:
+      '1': {configuration: 9, lambda_weight: 1.6, grid_sp: 5, disp_hw: 5, grid_sp_adam: 1, gauss_sigma: 2.2, result: adam,
+        adam_iterations: 60, smoothing_passes: 2}
+      '2': {configuration: 28, lambda_weight: 1.2, grid_sp: 5, disp_hw: 6, grid_sp_adam: 1, gauss_sigma: 2.5, result: adam,
+        adam_iterations: 60, smoothing_passes: 2}
+      '3': {configuration: 87, lambda_weight: 1.6, grid_sp: 4, disp_hw: 5, grid_sp_adam: 1, gauss_sigma: 2.5, result: adam,
+        adam_iterations: 120, smoothing_passes: 2}
+      '4': {configuration: 29, lambda_weight: 1.0, grid_sp: 5, disp_hw: 7, grid_sp_adam: 1, gauss_sigma: 1.6, result: adam,
+        adam_iterations: 100, smoothing_passes: 0}
+mindssc:
+  descriptor: {name: mindssc}
+  unit_length: false
+  selected:
+    gica:
+      '1': {configuration: 14, lambda_weight: 0.4, grid_sp: 3, disp_hw: 3, grid_sp_adam: 1, gauss_sigma: 2.8, convex_mind_r: 2,
+        convex_mind_d: 1, adam_mind_r: 2, adam_mind_d: 2, result: adam, adam_iterations: 80, smoothing_passes: 2}
+      '2': {configuration: 87, lambda_weight: 0.4, grid_sp: 4, disp_hw: 6, grid_sp_adam: 1, gauss_sigma: 2.8, convex_mind_r: 3,
+        convex_mind_d: 3, adam_mind_r: 1, adam_mind_d: 2, result: adam, adam_iterations: 120, smoothing_passes: 2}
+      '3': {configuration: 87, lambda_weight: 0.4, grid_sp: 4, disp_hw: 6, grid_sp_adam: 1, gauss_sigma: 2.8, convex_mind_r: 3,
+        convex_mind_d: 3, adam_mind_r: 1, adam_mind_d: 2, result: adam, adam_iterations: 80, smoothing_passes: 2}
+      '4': {configuration: 74, lambda_weight: 0.8, grid_sp: 4, disp_hw: 5, grid_sp_adam: 2, gauss_sigma: 0.7, convex_mind_r: 1,
+        convex_mind_d: 2, adam_mind_r: 1, adam_mind_d: 2, result: adam, adam_iterations: 60, smoothing_passes: 0}
+    ca:
+      '1': {configuration: 28, lambda_weight: 1.0, grid_sp: 5, disp_hw: 7, grid_sp_adam: 2, gauss_sigma: 2.5, convex_mind_r: 3,
+        convex_mind_d: 2, adam_mind_r: 2, adam_mind_d: 1, result: adam, adam_iterations: 60, smoothing_passes: 0}
+      '2': {configuration: 81, lambda_weight: 0.6, grid_sp: 5, disp_hw: 7, grid_sp_adam: 3, gauss_sigma: 2.2, convex_mind_r: 2,
+        convex_mind_d: 3, adam_mind_r: 1, adam_mind_d: 2, result: adam, adam_iterations: 120, smoothing_passes: 0}
+      '3': {configuration: 28, lambda_weight: 1.0, grid_sp: 5, disp_hw: 7, grid_sp_adam: 2, gauss_sigma: 2.5, convex_mind_r: 3,
+        convex_mind_d: 2, adam_mind_r: 2, adam_mind_d: 1, result: adam, adam_iterations: 60, smoothing_passes: 0}
+      '4': {configuration: 8, lambda_weight: 0.4, grid_sp: 5, disp_hw: 7, grid_sp_adam: 2, gauss_sigma: 1.3, convex_mind_r: 2,
+        convex_mind_d: 1, adam_mind_r: 1, adam_mind_d: 1, result: adam, adam_iterations: 100, smoothing_passes: 1}
+anatomix:
+  descriptor: {name: anatomix}
+  unit_length: false
+  selected:
+    gica:
+      '1': {configuration: 86, lambda_weight: 0.8, grid_sp: 4, disp_hw: 2, grid_sp_adam: 1, gauss_sigma: 0.7, result: adam,
+        adam_iterations: 120, smoothing_passes: 0}
+      '2': {configuration: 81, lambda_weight: 0.4, grid_sp: 3, disp_hw: 6, grid_sp_adam: 1, gauss_sigma: 2.5, result: adam,
+        adam_iterations: 100, smoothing_passes: 0}
+      '3': {configuration: 41, lambda_weight: 0.4, grid_sp: 4, disp_hw: 3, grid_sp_adam: 1, gauss_sigma: 1.6, result: adam,
+        adam_iterations: 120, smoothing_passes: 0}
+      '4': {configuration: 81, lambda_weight: 0.4, grid_sp: 3, disp_hw: 6, grid_sp_adam: 1, gauss_sigma: 2.5, result: adam,
+        adam_iterations: 120, smoothing_passes: 0}
+    ca:
+      '1': {configuration: 46, lambda_weight: 0.4, grid_sp: 5, disp_hw: 6, grid_sp_adam: 1, gauss_sigma: 2.2, result: adam,
+        adam_iterations: 60, smoothing_passes: 0}
+      '2': {configuration: 56, lambda_weight: 0.4, grid_sp: 5, disp_hw: 6, grid_sp_adam: 2, gauss_sigma: 2.2, result: adam,
+        adam_iterations: 120, smoothing_passes: 0}
+      '3': {configuration: 46, lambda_weight: 0.4, grid_sp: 5, disp_hw: 6, grid_sp_adam: 1, gauss_sigma: 2.2, result: adam,
+        adam_iterations: 60, smoothing_passes: 0}
+      '4': {configuration: 46, lambda_weight: 0.4, grid_sp: 5, disp_hw: 6, grid_sp_adam: 1, gauss_sigma: 2.2, result: adam,
+        adam_iterations: 60, smoothing_passes: 0}
+anatomix_mindssc:
+  descriptor: {name: anatomix_mindssc}
+  unit_length: false
+  selected:
+    gica:
+      '1': {configuration: 41, lambda_weight: 0.4, grid_sp: 4, disp_hw: 3, grid_sp_adam: 1, gauss_sigma: 1.6, result: adam,
+        adam_iterations: 60, smoothing_passes: 1}
+      '2': {configuration: 81, lambda_weight: 0.4, grid_sp: 3, disp_hw: 6, grid_sp_adam: 1, gauss_sigma: 2.5, result: adam,
+        adam_iterations: 120, smoothing_passes: 1}
+      '3': {configuration: 11, lambda_weight: 0.4, grid_sp: 3, disp_hw: 6, grid_sp_adam: 1, gauss_sigma: 1.9, result: adam,
+        adam_iterations: 120, smoothing_passes: 1}
+      '4': {configuration: 4, lambda_weight: 0.8, grid_sp: 4, disp_hw: 5, grid_sp_adam: 1, gauss_sigma: 1.9, result: adam,
+        adam_iterations: 60, smoothing_passes: 0}
+    ca:
+      '1': {configuration: 56, lambda_weight: 0.4, grid_sp: 5, disp_hw: 6, grid_sp_adam: 2, gauss_sigma: 2.2, result: adam,
+        adam_iterations: 120, smoothing_passes: 0}
+      '2': {configuration: 56, lambda_weight: 0.4, grid_sp: 5, disp_hw: 6, grid_sp_adam: 2, gauss_sigma: 2.2, result: adam,
+        adam_iterations: 120, smoothing_passes: 0}
+      '3': {configuration: 56, lambda_weight: 0.4, grid_sp: 5, disp_hw: 6, grid_sp_adam: 2, gauss_sigma: 2.2, result: adam,
+        adam_iterations: 120, smoothing_passes: 0}
+      '4': {configuration: 46, lambda_weight: 0.4, grid_sp: 5, disp_hw: 6, grid_sp_adam: 1, gauss_sigma: 2.2, result: adam,
+        adam_iterations: 100, smoothing_passes: 0}
+__paired__:
+  gmr:
+  - a: curia_rcca24
+    b: curia_pca24
+    groups: [[affine], [spline]]
+    metrics: [dice, hd95_mm, sdlogj]
+  - a: curia_rcca24
+    b: curia_infonce24
+    groups: [[affine], [spline]]
+    metrics: [dice, hd95_mm, sdlogj]
+  - a: dinov3_rcca24
+    b: dinov3_pca24
+    groups: [[affine], [spline]]
+    metrics: [dice, hd95_mm, sdlogj]
+  - a: dinov3_rcca24
+    b: dinov3_infonce24
+    groups: [[affine], [spline]]
+    metrics: [dice, hd95_mm, sdlogj]
+  - a: curia_rcca24
+    b: uae24
+    groups: [[affine]]
+    metrics: [dice]
+  - a: dinov3_rcca24
+    b: uae24
+    groups: [[affine]]
+    metrics: [dice]
+  gica:
+  - a: curia_rcca24
+    b: curia_pca24
+    groups: [[ca, default], [gica, default], [ca, searched]]
+    metrics: [dice, hd95_mm, sdlogj]
+  - a: curia_rcca24
+    b: curia_infonce24
+    groups: [[ca, default], [gica, default], [ca, searched]]
+    metrics: [dice, hd95_mm, sdlogj]
+  - a: dinov3_rcca24
+    b: dinov3_pca24
+    groups: [[ca, default], [gica, default], [ca, searched]]
+    metrics: [dice, hd95_mm, sdlogj]
+  - a: dinov3_rcca24
+    b: dinov3_infonce24
+    groups: [[ca, default], [gica, default], [ca, searched]]
+    metrics: [dice, hd95_mm, sdlogj]

@@ -1,0 +1,25 @@
+cohort,encoder,method,setting,metric,value,ci_low,ci_high,interval,n,unit,shown_in,selection_id
+AbdomenMRCT,Curia-B,rCCA with 8 channels minus rCCA with 24 channels,G,paired difference of medmeans,5.895610,3.704415,8.236794,95% bootstrap,8,mm,Figure C.10,width-abd-g-cur-w8-minus-w24
+AbdomenMRCT,Curia-B,rCCA with 16 channels minus rCCA with 24 channels,G,paired difference of medmeans,0.672520,-0.493051,1.656199,95% bootstrap,8,mm,Figure C.10,width-abd-g-cur-w16-minus-w24
+AbdomenMRCT,Curia-B,rCCA with 48 channels minus rCCA with 24 channels,G,paired difference of medmeans,-2.964675,-4.232231,-1.372529,95% bootstrap,8,mm,Figure C.10,width-abd-g-cur-w48-minus-w24
+AbdomenMRCT,Curia-B,rCCA with 72 channels minus rCCA with 24 channels,G,paired difference of medmeans,-3.914351,-5.269820,-1.949081,95% bootstrap,8,mm,Figure C.10,width-abd-g-cur-w72-minus-w24
+AbdomenMRCT,DINOv3-L,rCCA with 8 channels minus rCCA with 24 channels,G,paired difference of medmeans,3.561881,0.652675,6.238555,95% bootstrap,8,mm,Figure C.10,width-abd-g-dino-w8-minus-w24
+AbdomenMRCT,DINOv3-L,rCCA with 16 channels minus rCCA with 24 channels,G,paired difference of medmeans,1.526109,0.264873,2.344076,95% bootstrap,8,mm,Figure C.10,width-abd-g-dino-w16-minus-w24
+AbdomenMRCT,DINOv3-L,rCCA with 48 channels minus rCCA with 24 channels,G,paired difference of medmeans,-2.356336,-3.609776,-0.693527,95% bootstrap,8,mm,Figure C.10,width-abd-g-dino-w48-minus-w24
+AbdomenMRCT,DINOv3-L,rCCA with 72 channels minus rCCA with 24 channels,G,paired difference of medmeans,-2.752552,-4.505426,-0.770100,95% bootstrap,8,mm,Figure C.10,width-abd-g-dino-w72-minus-w24
+AFIDs-HCP,Curia-B,rCCA with 8 channels minus rCCA with 24 channels,G,paired difference of medmeans,0.278804,0.058883,0.558216,95% bootstrap,10,mm,Figure C.10,width-afidsh-g-cur-w8-minus-w24
+AFIDs-HCP,Curia-B,rCCA with 16 channels minus rCCA with 24 channels,G,paired difference of medmeans,0.069769,-0.004751,0.233357,95% bootstrap,10,mm,Figure C.10,width-afidsh-g-cur-w16-minus-w24
+AFIDs-HCP,Curia-B,rCCA with 48 channels minus rCCA with 24 channels,G,paired difference of medmeans,-0.381371,-0.511280,-0.110122,95% bootstrap,10,mm,Figure C.10,width-afidsh-g-cur-w48-minus-w24
+AFIDs-HCP,Curia-B,rCCA with 72 channels minus rCCA with 24 channels,G,paired difference of medmeans,-0.309461,-0.457289,-0.110220,95% bootstrap,10,mm,Figure C.10,width-afidsh-g-cur-w72-minus-w24
+AFIDs-HCP,DINOv3-L,rCCA with 8 channels minus rCCA with 24 channels,G,paired difference of medmeans,0.416029,0.039757,0.679444,95% bootstrap,10,mm,Figure C.10,width-afidsh-g-dino-w8-minus-w24
+AFIDs-HCP,DINOv3-L,rCCA with 16 channels minus rCCA with 24 channels,G,paired difference of medmeans,-0.156592,-0.454722,0.047594,95% bootstrap,10,mm,Figure C.10,width-afidsh-g-dino-w16-minus-w24
+AFIDs-HCP,DINOv3-L,rCCA with 48 channels minus rCCA with 24 channels,G,paired difference of medmeans,-0.136801,-0.624224,0.120658,95% bootstrap,10,mm,Figure C.10,width-afidsh-g-dino-w48-minus-w24
+AFIDs-HCP,DINOv3-L,rCCA with 72 channels minus rCCA with 24 channels,G,paired difference of medmeans,-0.597581,-0.980534,-0.341839,95% bootstrap,10,mm,Figure C.10,width-afidsh-g-dino-w72-minus-w24
+AFIDs-HCP stripped,Curia-B,rCCA with 8 channels minus rCCA with 24 channels,G,paired difference of medmeans,0.577288,0.356856,0.829047,95% bootstrap,10,mm,Figure C.10,width-afidss-g-cur-w8-minus-w24
+AFIDs-HCP stripped,Curia-B,rCCA with 16 channels minus rCCA with 24 channels,G,paired difference of medmeans,0.434772,0.195082,0.629252,95% bootstrap,10,mm,Figure C.10,width-afidss-g-cur-w16-minus-w24
+AFIDs-HCP stripped,Curia-B,rCCA with 48 channels minus rCCA with 24 channels,G,paired difference of medmeans,-0.312611,-0.472881,-0.107425,95% bootstrap,10,mm,Figure C.10,width-afidss-g-cur-w48-minus-w24
+AFIDs-HCP stripped,Curia-B,rCCA with 72 channels minus rCCA with 24 channels,G,paired difference of medmeans,-0.218371,-0.424161,-0.008147,95% bootstrap,10,mm,Figure C.10,width-afidss-g-cur-w72-minus-w24
+AFIDs-HCP stripped,DINOv3-L,rCCA with 8 channels minus rCCA with 24 channels,G,paired difference of medmeans,0.671307,0.356266,1.113239,95% bootstrap,10,mm,Figure C.10,width-afidss-g-dino-w8-minus-w24
+AFIDs-HCP stripped,DINOv3-L,rCCA with 16 channels minus rCCA with 24 channels,G,paired difference of medmeans,0.300170,0.138475,0.592361,95% bootstrap,10,mm,Figure C.10,width-afidss-g-dino-w16-minus-w24
+AFIDs-HCP stripped,DINOv3-L,rCCA with 48 channels minus rCCA with 24 channels,G,paired difference of medmeans,-0.373987,-0.601413,-0.138674,95% bootstrap,10,mm,Figure C.10,width-afidss-g-dino-w48-minus-w24
+AFIDs-HCP stripped,DINOv3-L,rCCA with 72 channels minus rCCA with 24 channels,G,paired difference of medmeans,-0.479646,-0.767831,-0.290597,95% bootstrap,10,mm,Figure C.10,width-afidss-g-dino-w72-minus-w24

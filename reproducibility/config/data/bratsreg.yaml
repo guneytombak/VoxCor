@@ -1,0 +1,9 @@
+# BraTS-Reg: resampled to 0.7 mm. A case is one visit (pre-operative or follow-up) of one patient.
+# landmarks: written by scripts/data/landmark_table.py from the released landmark files
+root: "data/bratsreg"
+split: "splits/bratsreg.csv"
+volume: "volumes/{case_id}_{modality}.nii.gz"
+landmarks: "data/bratsreg/landmarks.csv"
+modalities: ["T1w", "T2w"]
+axcodes: "ALS"             # array axes increase toward anterior, left, superior
+spacing: 0.7

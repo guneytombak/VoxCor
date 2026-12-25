@@ -1,0 +1,86 @@
+# Output width (rCCA with 8, 16, 48 and 72 channels, each minus rCCA-24): paired G medmean differences, untransformed target.
+__output_dir__: "./outputs/landmark/width/abdomenmrct"
+
+__otherwise__:
+    dataset:
+        name: "abdomenmrct"
+        split: "test"
+    categories: [G]
+    levels: [untransformed]
+    statistics: [medmean]
+    unit: "query_subject"
+    strata: "__none__"
+    bootstrap:
+        draws: 10000
+        seed: 20260917
+    device: "cuda"
+
+curia_rcca24:
+    descriptor:
+        name: "voxcor"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/abdomenmrct/curia_rcca24/projection.pt"
+
+curia_rcca_d8:
+    descriptor:
+        name: "voxcor"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/abdomenmrct/curia_rcca_d8/projection.pt"
+
+curia_rcca_d16:
+    descriptor:
+        name: "voxcor"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/abdomenmrct/curia_rcca_d16/projection.pt"
+
+curia_rcca_d48:
+    descriptor:
+        name: "voxcor"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/abdomenmrct/curia_rcca_d48/projection.pt"
+
+curia_rcca_d72:
+    descriptor:
+        name: "voxcor"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/abdomenmrct/curia_rcca_d72/projection.pt"
+
+dinov3_rcca24:
+    descriptor:
+        name: "voxcor"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/abdomenmrct/dinov3_rcca24/projection.pt"
+
+dinov3_rcca_d8:
+    descriptor:
+        name: "voxcor"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/abdomenmrct/dinov3_rcca_d8/projection.pt"
+
+dinov3_rcca_d16:
+    descriptor:
+        name: "voxcor"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/abdomenmrct/dinov3_rcca_d16/projection.pt"
+
+dinov3_rcca_d48:
+    descriptor:
+        name: "voxcor"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/abdomenmrct/dinov3_rcca_d48/projection.pt"
+
+dinov3_rcca_d72:
+    descriptor:
+        name: "voxcor"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/abdomenmrct/dinov3_rcca_d72/projection.pt"
+
+__paired__:
+    - [curia_rcca_d8, curia_rcca24]
+    - [curia_rcca_d16, curia_rcca24]
+    - [curia_rcca_d48, curia_rcca24]
+    - [curia_rcca_d72, curia_rcca24]
+    - [dinov3_rcca_d8, dinov3_rcca24]
+    - [dinov3_rcca_d16, dinov3_rcca24]
+    - [dinov3_rcca_d48, dinov3_rcca24]
+    - [dinov3_rcca_d72, dinov3_rcca24]

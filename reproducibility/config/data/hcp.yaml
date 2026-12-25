@@ -1,0 +1,8 @@
+# HCP: cropped to 256 x 256 x 256 voxels at 0.7 mm, skull-stripped. SynthSeg labels, shared by T1w and T2w.
+root: "data/hcp"
+split: "splits/hcp.csv"
+volume: "volumes/{case_id}_{modality}.nii.gz"
+labels: "labels/{case_id}.nii.gz"
+modalities: ["T1w", "T2w"]
+axcodes: "ALS"             # array axes increase toward anterior, left, superior
+spacing: 0.7

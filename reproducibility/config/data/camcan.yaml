@@ -1,0 +1,8 @@
+# Cam-CAN: resampled to 0.7 mm, 256 x 256 x 256 voxels, skull-stripped. SynthSeg labels, shared by T1w and T2w.
+root: "data/camcan"
+split: "splits/camcan.csv"
+volume: "volumes/{case_id}_{modality}.nii.gz"
+labels: "labels/{case_id}.nii.gz"
+modalities: ["T1w", "T2w"]
+axcodes: "ALS"             # array axes increase toward anterior, left, superior
+spacing: 0.7

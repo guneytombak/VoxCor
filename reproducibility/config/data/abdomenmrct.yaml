@@ -1,0 +1,9 @@
+# AbdomenMRCT (Learn2Reg): 192 x 160 x 192 voxels at 2 mm. MR volumes bias-corrected.
+root: "data/abdomenmrct"
+split: "splits/abdomenmrct.csv"
+volume: "volumes/{case_id}.nii.gz"
+labels: "labels/{case_id}.nii.gz"
+landmarks: "../landmarks/abdomenmrct_landmarks.csv"
+modalities: ["MR", "CT"]
+axcodes: "RAS"             # array axes increase toward right, anterior, superior
+spacing: 2.0

@@ -1,0 +1,6 @@
+# Training of the linear layers, the same for every descriptor and cohort. Each step is one whole volume.
+steps: 40000
+validate_every: 1000       # validation volumes of the training modality; the iterate with the best Dice is tested
+learning_rate: 1.0e-3      # AdamW, cosine decay to zero, no warm-up
+weight_decay: 0.0
+dice_smooth: 1.0e-5        # smoothing term of the soft Dice loss, in numerator and denominator

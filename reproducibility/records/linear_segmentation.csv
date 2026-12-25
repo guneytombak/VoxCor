@@ -1,0 +1,472 @@
+cohort,encoder,method,setting,metric,value,ci_low,ci_high,interval,n,unit,shown_in,selection_id
+AbdomenMRCT -> AbdomenMRCT,DINOv3-L,rCCA-24,MR -> MR,foreground Dice,0.574363,0.497866,0.650861,95% t interval,8,Dice (fraction),Figure 5 (component of a plotted value); Figure C.2,lin-abd-a2a-dino-rcca
+AbdomenMRCT -> AbdomenMRCT,DINOv3-L,InfoNCE-24,MR -> MR,foreground Dice,0.529949,0.448881,0.611016,95% t interval,8,Dice (fraction),Figure C.2,lin-abd-a2a-dino-nce
+AbdomenMRCT -> AbdomenMRCT,DINOv3-L,PCA-24,MR -> MR,foreground Dice,0.660654,0.471092,0.850217,95% t interval,8,Dice (fraction),Figure 5 (component of a plotted value); Figure C.2,lin-abd-a2a-dino-pca
+AbdomenMRCT -> AbdomenMRCT,Curia-B,rCCA-24,MR -> MR,foreground Dice,0.683846,0.637362,0.730330,95% t interval,8,Dice (fraction),Figure 5 (component of a plotted value); Figure C.2,lin-abd-a2a-cur-rcca
+AbdomenMRCT -> AbdomenMRCT,Curia-B,InfoNCE-24,MR -> MR,foreground Dice,0.640370,0.565984,0.714757,95% t interval,8,Dice (fraction),Figure C.2,lin-abd-a2a-cur-nce
+AbdomenMRCT -> AbdomenMRCT,Curia-B,PCA-24,MR -> MR,foreground Dice,0.677424,0.543140,0.811707,95% t interval,8,Dice (fraction),Figure 5 (component of a plotted value); Figure C.2,lin-abd-a2a-cur-pca
+AbdomenMRCT -> AbdomenMRCT,,UAE-24,MR -> MR,foreground Dice,0.353180,0.295823,0.410537,95% t interval,8,Dice (fraction),Figure C.2,lin-abd-a2a-uae24
+AbdomenMRCT -> AbdomenMRCT,,SegVol-24,MR -> MR,foreground Dice,0.502896,0.343342,0.662449,95% t interval,8,Dice (fraction),Figure C.2,lin-abd-a2a-segvol24
+AbdomenMRCT -> AbdomenMRCT,,VISTA3D-24,MR -> MR,foreground Dice,0.625620,0.446166,0.805074,95% t interval,8,Dice (fraction),Figure C.2,lin-abd-a2a-vista3d
+AbdomenMRCT -> AbdomenMRCT,,Anatomix,MR -> MR,foreground Dice,0.657963,0.500993,0.814933,95% t interval,8,Dice (fraction),Figure C.2,lin-abd-a2a-anatomix
+AbdomenMRCT -> AbdomenMRCT,,Anatomix + MIND-SSC,MR -> MR,foreground Dice,0.658073,0.492983,0.823163,95% t interval,8,Dice (fraction),Figure C.2,lin-abd-a2a-anamind
+AbdomenMRCT -> AbdomenMRCT,,MIND-SSC,MR -> MR,foreground Dice,0.000945,-0.001049,0.002938,95% t interval,8,Dice (fraction),Figure C.2,lin-abd-a2a-mind
+AbdomenMRCT -> AbdomenMRCT,DINOv3-L,rCCA-24,MR -> CT,foreground Dice,0.636496,0.569579,0.703412,95% t interval,8,Dice (fraction),Figure 3 (component of a plotted value); Figure 5 (component of a plotted value); Figure C.2,lin-abd-a2b-dino-rcca
+AbdomenMRCT -> AbdomenMRCT,DINOv3-L,InfoNCE-24,MR -> CT,foreground Dice,0.617734,0.517288,0.718179,95% t interval,8,Dice (fraction),Figure 3 (component of a plotted value); Figure C.2,lin-abd-a2b-dino-nce
+AbdomenMRCT -> AbdomenMRCT,DINOv3-L,PCA-24,MR -> CT,foreground Dice,0.631672,0.555879,0.707465,95% t interval,8,Dice (fraction),Figure 3 (component of a plotted value); Figure 5 (component of a plotted value); Figure C.2,lin-abd-a2b-dino-pca
+AbdomenMRCT -> AbdomenMRCT,Curia-B,rCCA-24,MR -> CT,foreground Dice,0.781871,0.745717,0.818025,95% t interval,8,Dice (fraction),Figure 3 (component of a plotted value); Figure 5 (component of a plotted value); Figure C.2,lin-abd-a2b-cur-rcca
+AbdomenMRCT -> AbdomenMRCT,Curia-B,InfoNCE-24,MR -> CT,foreground Dice,0.726977,0.698879,0.755075,95% t interval,8,Dice (fraction),Figure 3 (component of a plotted value); Figure C.2,lin-abd-a2b-cur-nce
+AbdomenMRCT -> AbdomenMRCT,Curia-B,PCA-24,MR -> CT,foreground Dice,0.705466,0.597866,0.813066,95% t interval,8,Dice (fraction),Figure 3 (component of a plotted value); Figure 5 (component of a plotted value); Figure C.2,lin-abd-a2b-cur-pca
+AbdomenMRCT -> AbdomenMRCT,,UAE-24,MR -> CT,foreground Dice,0.297066,0.235152,0.358980,95% t interval,8,Dice (fraction),Figure 3 (component of a plotted value); Figure C.2,lin-abd-a2b-uae24
+AbdomenMRCT -> AbdomenMRCT,,SegVol-24,MR -> CT,foreground Dice,0.424299,0.356238,0.492360,95% t interval,8,Dice (fraction),Figure 3 (component of a plotted value); Figure C.2,lin-abd-a2b-segvol24
+AbdomenMRCT -> AbdomenMRCT,,VISTA3D-24,MR -> CT,foreground Dice,0.684249,0.603699,0.764800,95% t interval,8,Dice (fraction),Appendix C.1.3; Figure 3 (component of a plotted value); Figure C.2,lin-abd-a2b-vista3d
+AbdomenMRCT -> AbdomenMRCT,,Anatomix,MR -> CT,foreground Dice,0.626460,0.553964,0.698956,95% t interval,8,Dice (fraction),Figure 3 (component of a plotted value); Figure C.2,lin-abd-a2b-anatomix
+AbdomenMRCT -> AbdomenMRCT,,Anatomix + MIND-SSC,MR -> CT,foreground Dice,0.624698,0.564250,0.685145,95% t interval,8,Dice (fraction),Figure 3 (component of a plotted value); Figure C.2,lin-abd-a2b-anamind
+AbdomenMRCT -> AbdomenMRCT,,MIND-SSC,MR -> CT,foreground Dice,0.001943,-0.001278,0.005163,95% t interval,8,Dice (fraction),Figure 3 (component of a plotted value); Figure C.2,lin-abd-a2b-mind
+AbdomenMRCT -> AbdomenMRCT,DINOv3-L,rCCA-24,CT -> MR,foreground Dice,0.605093,0.482732,0.727453,95% t interval,8,Dice (fraction),Figure 3 (component of a plotted value); Figure 5 (component of a plotted value); Figure C.2,lin-abd-b2a-dino-rcca
+AbdomenMRCT -> AbdomenMRCT,DINOv3-L,InfoNCE-24,CT -> MR,foreground Dice,0.574979,0.460079,0.689878,95% t interval,8,Dice (fraction),Figure 3 (component of a plotted value); Figure C.2,lin-abd-b2a-dino-nce
+AbdomenMRCT -> AbdomenMRCT,DINOv3-L,PCA-24,CT -> MR,foreground Dice,0.510712,0.320208,0.701217,95% t interval,8,Dice (fraction),Figure 3 (component of a plotted value); Figure 5 (component of a plotted value); Figure C.2,lin-abd-b2a-dino-pca
+AbdomenMRCT -> AbdomenMRCT,Curia-B,rCCA-24,CT -> MR,foreground Dice,0.722614,0.682866,0.762362,95% t interval,8,Dice (fraction),Figure 3 (component of a plotted value); Figure 5 (component of a plotted value); Figure C.2,lin-abd-b2a-cur-rcca
+AbdomenMRCT -> AbdomenMRCT,Curia-B,InfoNCE-24,CT -> MR,foreground Dice,0.653875,0.586286,0.721463,95% t interval,8,Dice (fraction),Figure 3 (component of a plotted value); Figure C.2,lin-abd-b2a-cur-nce
+AbdomenMRCT -> AbdomenMRCT,Curia-B,PCA-24,CT -> MR,foreground Dice,0.638786,0.534736,0.742836,95% t interval,8,Dice (fraction),Figure 3 (component of a plotted value); Figure 5 (component of a plotted value); Figure C.2,lin-abd-b2a-cur-pca
+AbdomenMRCT -> AbdomenMRCT,,UAE-24,CT -> MR,foreground Dice,0.338972,0.285980,0.391965,95% t interval,8,Dice (fraction),Figure 3 (component of a plotted value); Figure C.2,lin-abd-b2a-uae24
+AbdomenMRCT -> AbdomenMRCT,,SegVol-24,CT -> MR,foreground Dice,0.228722,0.101761,0.355682,95% t interval,8,Dice (fraction),Figure 3 (component of a plotted value); Figure C.2,lin-abd-b2a-segvol24
+AbdomenMRCT -> AbdomenMRCT,,VISTA3D-24,CT -> MR,foreground Dice,0.352123,0.133500,0.570745,95% t interval,8,Dice (fraction),Appendix C.1.3; Figure 3 (component of a plotted value); Figure C.2,lin-abd-b2a-vista3d
+AbdomenMRCT -> AbdomenMRCT,,Anatomix,CT -> MR,foreground Dice,0.533700,0.356623,0.710777,95% t interval,8,Dice (fraction),Figure 3 (component of a plotted value); Figure C.2,lin-abd-b2a-anatomix
+AbdomenMRCT -> AbdomenMRCT,,Anatomix + MIND-SSC,CT -> MR,foreground Dice,0.547400,0.367801,0.726999,95% t interval,8,Dice (fraction),Figure 3 (component of a plotted value); Figure C.2,lin-abd-b2a-anamind
+AbdomenMRCT -> AbdomenMRCT,,MIND-SSC,CT -> MR,foreground Dice,0.000712,-0.000300,0.001724,95% t interval,8,Dice (fraction),Figure 3 (component of a plotted value); Figure C.2,lin-abd-b2a-mind
+AbdomenMRCT -> AbdomenMRCT,DINOv3-L,rCCA-24,CT -> CT,foreground Dice,0.579475,0.483857,0.675093,95% t interval,8,Dice (fraction),Figure 5 (component of a plotted value); Figure C.2,lin-abd-b2b-dino-rcca
+AbdomenMRCT -> AbdomenMRCT,DINOv3-L,InfoNCE-24,CT -> CT,foreground Dice,0.586035,0.496077,0.675993,95% t interval,8,Dice (fraction),Figure C.2,lin-abd-b2b-dino-nce
+AbdomenMRCT -> AbdomenMRCT,DINOv3-L,PCA-24,CT -> CT,foreground Dice,0.756172,0.659440,0.852905,95% t interval,8,Dice (fraction),Figure 5 (component of a plotted value); Figure C.2,lin-abd-b2b-dino-pca
+AbdomenMRCT -> AbdomenMRCT,Curia-B,rCCA-24,CT -> CT,foreground Dice,0.786116,0.753258,0.818973,95% t interval,8,Dice (fraction),Figure 5 (component of a plotted value); Figure C.2,lin-abd-b2b-cur-rcca
+AbdomenMRCT -> AbdomenMRCT,Curia-B,InfoNCE-24,CT -> CT,foreground Dice,0.730472,0.677327,0.783617,95% t interval,8,Dice (fraction),Figure C.2,lin-abd-b2b-cur-nce
+AbdomenMRCT -> AbdomenMRCT,Curia-B,PCA-24,CT -> CT,foreground Dice,0.750631,0.631492,0.869770,95% t interval,8,Dice (fraction),Figure 5 (component of a plotted value); Figure C.2,lin-abd-b2b-cur-pca
+AbdomenMRCT -> AbdomenMRCT,,UAE-24,CT -> CT,foreground Dice,0.336694,0.262484,0.410904,95% t interval,8,Dice (fraction),Figure C.2,lin-abd-b2b-uae24
+AbdomenMRCT -> AbdomenMRCT,,SegVol-24,CT -> CT,foreground Dice,0.711202,0.660123,0.762281,95% t interval,8,Dice (fraction),Figure C.2,lin-abd-b2b-segvol24
+AbdomenMRCT -> AbdomenMRCT,,VISTA3D-24,CT -> CT,foreground Dice,0.895594,0.865743,0.925445,95% t interval,8,Dice (fraction),Figure C.2,lin-abd-b2b-vista3d
+AbdomenMRCT -> AbdomenMRCT,,Anatomix,CT -> CT,foreground Dice,0.690738,0.605236,0.776241,95% t interval,8,Dice (fraction),Figure C.2,lin-abd-b2b-anatomix
+AbdomenMRCT -> AbdomenMRCT,,Anatomix + MIND-SSC,CT -> CT,foreground Dice,0.694814,0.602506,0.787121,95% t interval,8,Dice (fraction),Figure C.2,lin-abd-b2b-anamind
+AbdomenMRCT -> AbdomenMRCT,,MIND-SSC,CT -> CT,foreground Dice,0.002886,0.000623,0.005149,95% t interval,8,Dice (fraction),Figure C.2,lin-abd-b2b-mind
+AbdomenMRCT -> AMOS22 (MR-tested subjects),DINOv3-L,rCCA-24,MR -> MR,foreground Dice,0.663356,0.627173,0.699539,95% t interval,25,Dice (fraction),Figure 5 (component of a plotted value); Figure C.2,lin-amos-allmr-x-a2a-dino-rcca
+AbdomenMRCT -> AMOS22 (MR-tested subjects),DINOv3-L,InfoNCE-24,MR -> MR,foreground Dice,0.617940,0.585691,0.650188,95% t interval,25,Dice (fraction),Figure C.2,lin-amos-allmr-x-a2a-dino-nce
+AbdomenMRCT -> AMOS22 (MR-tested subjects),DINOv3-L,PCA-24,MR -> MR,foreground Dice,0.714384,0.665940,0.762827,95% t interval,25,Dice (fraction),Figure 5 (component of a plotted value); Figure C.2,lin-amos-allmr-x-a2a-dino-pca
+AbdomenMRCT -> AMOS22 (MR-tested subjects),Curia-B,rCCA-24,MR -> MR,foreground Dice,0.749402,0.727235,0.771569,95% t interval,25,Dice (fraction),Figure 5 (component of a plotted value); Figure C.2,lin-amos-allmr-x-a2a-cur-rcca
+AbdomenMRCT -> AMOS22 (MR-tested subjects),Curia-B,InfoNCE-24,MR -> MR,foreground Dice,0.702467,0.679670,0.725264,95% t interval,25,Dice (fraction),Figure C.2,lin-amos-allmr-x-a2a-cur-nce
+AbdomenMRCT -> AMOS22 (MR-tested subjects),Curia-B,PCA-24,MR -> MR,foreground Dice,0.736920,0.703191,0.770649,95% t interval,25,Dice (fraction),Figure 5 (component of a plotted value); Figure C.2,lin-amos-allmr-x-a2a-cur-pca
+AbdomenMRCT -> AMOS22 (MR-tested subjects),,UAE-24,MR -> MR,foreground Dice,0.338980,0.310576,0.367385,95% t interval,25,Dice (fraction),Figure C.2,lin-amos-allmr-x-a2a-uae24
+AbdomenMRCT -> AMOS22 (MR-tested subjects),,SegVol-24,MR -> MR,foreground Dice,0.508154,0.463712,0.552597,95% t interval,25,Dice (fraction),Figure C.2,lin-amos-allmr-x-a2a-segvol24
+AbdomenMRCT -> AMOS22 (MR-tested subjects),,VISTA3D-24,MR -> MR,foreground Dice,0.526130,0.454131,0.598129,95% t interval,25,Dice (fraction),Figure C.2,lin-amos-allmr-x-a2a-vista3d
+AbdomenMRCT -> AMOS22 (MR-tested subjects),,Anatomix,MR -> MR,foreground Dice,0.562082,0.504588,0.619577,95% t interval,25,Dice (fraction),Figure C.2,lin-amos-allmr-x-a2a-anatomix
+AbdomenMRCT -> AMOS22 (MR-tested subjects),,Anatomix + MIND-SSC,MR -> MR,foreground Dice,0.574653,0.518990,0.630316,95% t interval,25,Dice (fraction),Figure C.2,lin-amos-allmr-x-a2a-anamind
+AbdomenMRCT -> AMOS22 (MR-tested subjects),,MIND-SSC,MR -> MR,foreground Dice,0.000550,0.000272,0.000829,95% t interval,25,Dice (fraction),Figure C.2,lin-amos-allmr-x-a2a-mind
+AbdomenMRCT -> AMOS22 (MR-tested subjects),DINOv3-L,rCCA-24,CT -> MR,foreground Dice,0.648956,0.609425,0.688487,95% t interval,25,Dice (fraction),Figure 3 (component of a plotted value); Figure 5 (component of a plotted value); Figure C.2,lin-amos-allmr-x-b2a-dino-rcca
+AbdomenMRCT -> AMOS22 (MR-tested subjects),DINOv3-L,InfoNCE-24,CT -> MR,foreground Dice,0.646277,0.614401,0.678154,95% t interval,25,Dice (fraction),Figure 3 (component of a plotted value); Figure C.2,lin-amos-allmr-x-b2a-dino-nce
+AbdomenMRCT -> AMOS22 (MR-tested subjects),DINOv3-L,PCA-24,CT -> MR,foreground Dice,0.516629,0.480239,0.553019,95% t interval,25,Dice (fraction),Figure 3 (component of a plotted value); Figure 5 (component of a plotted value); Figure C.2,lin-amos-allmr-x-b2a-dino-pca
+AbdomenMRCT -> AMOS22 (MR-tested subjects),Curia-B,rCCA-24,CT -> MR,foreground Dice,0.750994,0.727350,0.774638,95% t interval,25,Dice (fraction),Figure 3 (component of a plotted value); Figure 5 (component of a plotted value); Figure C.2,lin-amos-allmr-x-b2a-cur-rcca
+AbdomenMRCT -> AMOS22 (MR-tested subjects),Curia-B,InfoNCE-24,CT -> MR,foreground Dice,0.682150,0.645503,0.718796,95% t interval,25,Dice (fraction),Figure 3 (component of a plotted value); Figure C.2,lin-amos-allmr-x-b2a-cur-nce
+AbdomenMRCT -> AMOS22 (MR-tested subjects),Curia-B,PCA-24,CT -> MR,foreground Dice,0.572400,0.538264,0.606537,95% t interval,25,Dice (fraction),Figure 3 (component of a plotted value); Figure 5 (component of a plotted value); Figure C.2,lin-amos-allmr-x-b2a-cur-pca
+AbdomenMRCT -> AMOS22 (MR-tested subjects),,UAE-24,CT -> MR,foreground Dice,0.328582,0.303842,0.353321,95% t interval,25,Dice (fraction),Figure 3 (component of a plotted value); Figure C.2,lin-amos-allmr-x-b2a-uae24
+AbdomenMRCT -> AMOS22 (MR-tested subjects),,SegVol-24,CT -> MR,foreground Dice,0.197706,0.167931,0.227480,95% t interval,25,Dice (fraction),Figure 3 (component of a plotted value); Figure C.2,lin-amos-allmr-x-b2a-segvol24
+AbdomenMRCT -> AMOS22 (MR-tested subjects),,VISTA3D-24,CT -> MR,foreground Dice,0.180106,0.132171,0.228041,95% t interval,25,Dice (fraction),Figure 3 (component of a plotted value); Figure C.2,lin-amos-allmr-x-b2a-vista3d
+AbdomenMRCT -> AMOS22 (MR-tested subjects),,Anatomix,CT -> MR,foreground Dice,0.254957,0.207599,0.302314,95% t interval,25,Dice (fraction),Figure 3 (component of a plotted value); Figure C.2,lin-amos-allmr-x-b2a-anatomix
+AbdomenMRCT -> AMOS22 (MR-tested subjects),,Anatomix + MIND-SSC,CT -> MR,foreground Dice,0.253894,0.206675,0.301114,95% t interval,25,Dice (fraction),Figure 3 (component of a plotted value); Figure C.2,lin-amos-allmr-x-b2a-anamind
+AbdomenMRCT -> AMOS22 (MR-tested subjects),,MIND-SSC,CT -> MR,foreground Dice,0.001158,0.000600,0.001715,95% t interval,25,Dice (fraction),Figure 3 (component of a plotted value); Figure C.2,lin-amos-allmr-x-b2a-mind
+AbdomenMRCT -> AMOS22 (CT-tested subjects),DINOv3-L,rCCA-24,MR -> CT,foreground Dice,0.464750,0.447060,0.482439,95% t interval,266,Dice (fraction),Figure 3 (component of a plotted value); Figure 5 (component of a plotted value); Figure C.2,lin-amos-allct-x-a2b-dino-rcca
+AbdomenMRCT -> AMOS22 (CT-tested subjects),DINOv3-L,InfoNCE-24,MR -> CT,foreground Dice,0.495957,0.481990,0.509924,95% t interval,266,Dice (fraction),Figure 3 (component of a plotted value); Figure C.2,lin-amos-allct-x-a2b-dino-nce
+AbdomenMRCT -> AMOS22 (CT-tested subjects),DINOv3-L,PCA-24,MR -> CT,foreground Dice,0.512837,0.492759,0.532914,95% t interval,266,Dice (fraction),Figure 3 (component of a plotted value); Figure 5 (component of a plotted value); Figure C.2,lin-amos-allct-x-a2b-dino-pca
+AbdomenMRCT -> AMOS22 (CT-tested subjects),Curia-B,rCCA-24,MR -> CT,foreground Dice,0.742188,0.732959,0.751417,95% t interval,266,Dice (fraction),Figure 3 (component of a plotted value); Figure 5 (component of a plotted value); Figure C.2,lin-amos-allct-x-a2b-cur-rcca
+AbdomenMRCT -> AMOS22 (CT-tested subjects),Curia-B,InfoNCE-24,MR -> CT,foreground Dice,0.674555,0.664600,0.684509,95% t interval,266,Dice (fraction),Figure 3 (component of a plotted value); Figure C.2,lin-amos-allct-x-a2b-cur-nce
+AbdomenMRCT -> AMOS22 (CT-tested subjects),Curia-B,PCA-24,MR -> CT,foreground Dice,0.652847,0.641918,0.663777,95% t interval,266,Dice (fraction),Figure 3 (component of a plotted value); Figure 5 (component of a plotted value); Figure C.2,lin-amos-allct-x-a2b-cur-pca
+AbdomenMRCT -> AMOS22 (CT-tested subjects),,UAE-24,MR -> CT,foreground Dice,0.283326,0.274177,0.292475,95% t interval,266,Dice (fraction),Figure 3 (component of a plotted value); Figure C.2,lin-amos-allct-x-a2b-uae24
+AbdomenMRCT -> AMOS22 (CT-tested subjects),,SegVol-24,MR -> CT,foreground Dice,0.320407,0.313987,0.326827,95% t interval,266,Dice (fraction),Figure 3 (component of a plotted value); Figure C.2,lin-amos-allct-x-a2b-segvol24
+AbdomenMRCT -> AMOS22 (CT-tested subjects),,VISTA3D-24,MR -> CT,foreground Dice,0.664476,0.655851,0.673100,95% t interval,266,Dice (fraction),Figure 3 (component of a plotted value); Figure C.2,lin-amos-allct-x-a2b-vista3d
+AbdomenMRCT -> AMOS22 (CT-tested subjects),,Anatomix,MR -> CT,foreground Dice,0.505235,0.488366,0.522104,95% t interval,266,Dice (fraction),Figure 3 (component of a plotted value); Figure C.2,lin-amos-allct-x-a2b-anatomix
+AbdomenMRCT -> AMOS22 (CT-tested subjects),,Anatomix + MIND-SSC,MR -> CT,foreground Dice,0.509272,0.492320,0.526223,95% t interval,266,Dice (fraction),Figure 3 (component of a plotted value); Figure C.2,lin-amos-allct-x-a2b-anamind
+AbdomenMRCT -> AMOS22 (CT-tested subjects),,MIND-SSC,MR -> CT,foreground Dice,0.000147,0.000104,0.000189,95% t interval,266,Dice (fraction),Figure 3 (component of a plotted value); Figure C.2,lin-amos-allct-x-a2b-mind
+AbdomenMRCT -> AMOS22 (CT-tested subjects),DINOv3-L,rCCA-24,CT -> CT,foreground Dice,0.462172,0.446109,0.478236,95% t interval,266,Dice (fraction),Figure 5 (component of a plotted value); Figure C.2,lin-amos-allct-x-b2b-dino-rcca
+AbdomenMRCT -> AMOS22 (CT-tested subjects),DINOv3-L,InfoNCE-24,CT -> CT,foreground Dice,0.485310,0.468407,0.502213,95% t interval,266,Dice (fraction),Figure C.2,lin-amos-allct-x-b2b-dino-nce
+AbdomenMRCT -> AMOS22 (CT-tested subjects),DINOv3-L,PCA-24,CT -> CT,foreground Dice,0.651924,0.634460,0.669389,95% t interval,266,Dice (fraction),Figure 5 (component of a plotted value); Figure C.2,lin-amos-allct-x-b2b-dino-pca
+AbdomenMRCT -> AMOS22 (CT-tested subjects),Curia-B,rCCA-24,CT -> CT,foreground Dice,0.743040,0.734604,0.751476,95% t interval,266,Dice (fraction),Appendix C.1.3; Figure 5 (component of a plotted value); Figure C.2,lin-amos-allct-x-b2b-cur-rcca
+AbdomenMRCT -> AMOS22 (CT-tested subjects),Curia-B,InfoNCE-24,CT -> CT,foreground Dice,0.687530,0.675912,0.699148,95% t interval,266,Dice (fraction),Figure C.2,lin-amos-allct-x-b2b-cur-nce
+AbdomenMRCT -> AMOS22 (CT-tested subjects),Curia-B,PCA-24,CT -> CT,foreground Dice,0.754700,0.744412,0.764989,95% t interval,266,Dice (fraction),Figure 5 (component of a plotted value); Figure C.2,lin-amos-allct-x-b2b-cur-pca
+AbdomenMRCT -> AMOS22 (CT-tested subjects),,UAE-24,CT -> CT,foreground Dice,0.310883,0.302135,0.319631,95% t interval,266,Dice (fraction),Figure C.2,lin-amos-allct-x-b2b-uae24
+AbdomenMRCT -> AMOS22 (CT-tested subjects),,SegVol-24,CT -> CT,foreground Dice,0.535551,0.515617,0.555484,95% t interval,266,Dice (fraction),Figure C.2,lin-amos-allct-x-b2b-segvol24
+AbdomenMRCT -> AMOS22 (CT-tested subjects),,VISTA3D-24,CT -> CT,foreground Dice,0.895711,0.891330,0.900091,95% t interval,266,Dice (fraction),Appendix C.1.3; Figure C.2,lin-amos-allct-x-b2b-vista3d
+AbdomenMRCT -> AMOS22 (CT-tested subjects),,Anatomix,CT -> CT,foreground Dice,0.436228,0.417604,0.454852,95% t interval,266,Dice (fraction),Figure C.2,lin-amos-allct-x-b2b-anatomix
+AbdomenMRCT -> AMOS22 (CT-tested subjects),,Anatomix + MIND-SSC,CT -> CT,foreground Dice,0.430857,0.411840,0.449874,95% t interval,266,Dice (fraction),Figure C.2,lin-amos-allct-x-b2b-anamind
+AbdomenMRCT -> AMOS22 (CT-tested subjects),,MIND-SSC,CT -> CT,foreground Dice,0.002245,0.001985,0.002506,95% t interval,266,Dice (fraction),Figure C.2,lin-amos-allct-x-b2b-mind
+HCP -> HCP,DINOv3-L,rCCA-24,T2w -> T2w,foreground Dice,0.678740,0.671609,0.685872,95% t interval,12,Dice (fraction),Figure 5 (component of a plotted value); Figure C.7,lin-hcp-b2b-dino-rcca
+HCP -> HCP,DINOv3-L,InfoNCE-24,T2w -> T2w,foreground Dice,0.716090,0.709961,0.722218,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-b2b-dino-nce
+HCP -> HCP,DINOv3-L,PCA-24,T2w -> T2w,foreground Dice,0.712320,0.703019,0.721622,95% t interval,12,Dice (fraction),Figure 5 (component of a plotted value); Figure C.7,lin-hcp-b2b-dino-pca
+HCP -> HCP,Curia-B,rCCA-24,T2w -> T2w,foreground Dice,0.688105,0.681406,0.694804,95% t interval,12,Dice (fraction),Figure 5 (component of a plotted value); Figure C.7,lin-hcp-b2b-cur-rcca
+HCP -> HCP,Curia-B,InfoNCE-24,T2w -> T2w,foreground Dice,0.660218,0.649338,0.671098,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-b2b-cur-nce
+HCP -> HCP,Curia-B,PCA-24,T2w -> T2w,foreground Dice,0.735121,0.729250,0.740992,95% t interval,12,Dice (fraction),Figure 5 (component of a plotted value); Figure C.7,lin-hcp-b2b-cur-pca
+HCP -> HCP,,UAE-24,T2w -> T2w,foreground Dice,0.452598,0.440965,0.464230,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-b2b-uae24
+HCP -> HCP,,SegVol-24,T2w -> T2w,foreground Dice,0.426732,0.406545,0.446920,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-b2b-segvol24
+HCP -> HCP,,VISTA3D-24,T2w -> T2w,foreground Dice,0.182808,0.174875,0.190741,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-b2b-vista3d
+HCP -> HCP,,Anatomix,T2w -> T2w,foreground Dice,0.388717,0.377376,0.400059,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-b2b-anatomix
+HCP -> HCP,,Anatomix + MIND-SSC,T2w -> T2w,foreground Dice,0.437426,0.423531,0.451321,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-b2b-anamind
+HCP -> HCP,,MIND-SSC,T2w -> T2w,foreground Dice,0.036913,0.035955,0.037871,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-b2b-mind
+HCP -> HCP,DINOv3-L,rCCA-24,T2w -> T1w,foreground Dice,0.672699,0.665663,0.679735,95% t interval,12,Dice (fraction),Figure 3 (component of a plotted value); Figure 5 (component of a plotted value); Figure C.7,lin-hcp-b2a-dino-rcca
+HCP -> HCP,DINOv3-L,InfoNCE-24,T2w -> T1w,foreground Dice,0.715086,0.709293,0.720879,95% t interval,12,Dice (fraction),Figure 3 (component of a plotted value); Figure C.7,lin-hcp-b2a-dino-nce
+HCP -> HCP,DINOv3-L,PCA-24,T2w -> T1w,foreground Dice,0.366299,0.360552,0.372045,95% t interval,12,Dice (fraction),Figure 3 (component of a plotted value); Figure 5 (component of a plotted value); Figure C.7,lin-hcp-b2a-dino-pca
+HCP -> HCP,Curia-B,rCCA-24,T2w -> T1w,foreground Dice,0.687181,0.680947,0.693414,95% t interval,12,Dice (fraction),Figure 3 (component of a plotted value); Figure 5 (component of a plotted value); Figure C.7,lin-hcp-b2a-cur-rcca
+HCP -> HCP,Curia-B,InfoNCE-24,T2w -> T1w,foreground Dice,0.661822,0.651869,0.671775,95% t interval,12,Dice (fraction),Figure 3 (component of a plotted value); Figure C.7,lin-hcp-b2a-cur-nce
+HCP -> HCP,Curia-B,PCA-24,T2w -> T1w,foreground Dice,0.262313,0.254087,0.270540,95% t interval,12,Dice (fraction),Figure 3 (component of a plotted value); Figure 5 (component of a plotted value); Figure C.7,lin-hcp-b2a-cur-pca
+HCP -> HCP,,UAE-24,T2w -> T1w,foreground Dice,0.382021,0.370575,0.393468,95% t interval,12,Dice (fraction),Figure 3 (component of a plotted value); Figure C.7,lin-hcp-b2a-uae24
+HCP -> HCP,,SegVol-24,T2w -> T1w,foreground Dice,0.057311,0.054290,0.060332,95% t interval,12,Dice (fraction),Figure 3 (component of a plotted value); Figure C.7,lin-hcp-b2a-segvol24
+HCP -> HCP,,VISTA3D-24,T2w -> T1w,foreground Dice,0.052037,0.050341,0.053733,95% t interval,12,Dice (fraction),Figure 3 (component of a plotted value); Figure C.7,lin-hcp-b2a-vista3d
+HCP -> HCP,,Anatomix,T2w -> T1w,foreground Dice,0.250261,0.242441,0.258081,95% t interval,12,Dice (fraction),Figure 3 (component of a plotted value); Figure C.7,lin-hcp-b2a-anatomix
+HCP -> HCP,,Anatomix + MIND-SSC,T2w -> T1w,foreground Dice,0.295403,0.287459,0.303347,95% t interval,12,Dice (fraction),Figure 3 (component of a plotted value); Figure C.7,lin-hcp-b2a-anamind
+HCP -> HCP,,MIND-SSC,T2w -> T1w,foreground Dice,0.035338,0.034535,0.036142,95% t interval,12,Dice (fraction),Figure 3 (component of a plotted value); Figure C.7,lin-hcp-b2a-mind
+HCP -> HCP,DINOv3-L,rCCA-24,T1w -> T2w,foreground Dice,0.672955,0.665946,0.679964,95% t interval,12,Dice (fraction),Figure 3 (component of a plotted value); Figure 5 (component of a plotted value); Figure C.7,lin-hcp-a2b-dino-rcca
+HCP -> HCP,DINOv3-L,InfoNCE-24,T1w -> T2w,foreground Dice,0.710276,0.704430,0.716121,95% t interval,12,Dice (fraction),Figure 3 (component of a plotted value); Figure C.7,lin-hcp-a2b-dino-nce
+HCP -> HCP,DINOv3-L,PCA-24,T1w -> T2w,foreground Dice,0.262712,0.250707,0.274717,95% t interval,12,Dice (fraction),Figure 3 (component of a plotted value); Figure 5 (component of a plotted value); Figure C.7,lin-hcp-a2b-dino-pca
+HCP -> HCP,Curia-B,rCCA-24,T1w -> T2w,foreground Dice,0.685530,0.677830,0.693231,95% t interval,12,Dice (fraction),Figure 3 (component of a plotted value); Figure 5 (component of a plotted value); Figure C.7,lin-hcp-a2b-cur-rcca
+HCP -> HCP,Curia-B,InfoNCE-24,T1w -> T2w,foreground Dice,0.658722,0.648007,0.669437,95% t interval,12,Dice (fraction),Figure 3 (component of a plotted value); Figure C.7,lin-hcp-a2b-cur-nce
+HCP -> HCP,Curia-B,PCA-24,T1w -> T2w,foreground Dice,0.162046,0.157383,0.166708,95% t interval,12,Dice (fraction),Figure 3 (component of a plotted value); Figure 5 (component of a plotted value); Figure C.7,lin-hcp-a2b-cur-pca
+HCP -> HCP,,UAE-24,T1w -> T2w,foreground Dice,0.375339,0.362708,0.387969,95% t interval,12,Dice (fraction),Figure 3 (component of a plotted value); Figure C.7,lin-hcp-a2b-uae24
+HCP -> HCP,,SegVol-24,T1w -> T2w,foreground Dice,0.074834,0.071548,0.078120,95% t interval,12,Dice (fraction),Figure 3 (component of a plotted value); Figure C.7,lin-hcp-a2b-segvol24
+HCP -> HCP,,VISTA3D-24,T1w -> T2w,foreground Dice,0.044403,0.042764,0.046042,95% t interval,12,Dice (fraction),Figure 3 (component of a plotted value); Figure C.7,lin-hcp-a2b-vista3d
+HCP -> HCP,,Anatomix,T1w -> T2w,foreground Dice,0.214089,0.203519,0.224659,95% t interval,12,Dice (fraction),Figure 3 (component of a plotted value); Figure C.7,lin-hcp-a2b-anatomix
+HCP -> HCP,,Anatomix + MIND-SSC,T1w -> T2w,foreground Dice,0.246941,0.237490,0.256392,95% t interval,12,Dice (fraction),Figure 3 (component of a plotted value); Figure C.7,lin-hcp-a2b-anamind
+HCP -> HCP,,MIND-SSC,T1w -> T2w,foreground Dice,0.031086,0.030050,0.032122,95% t interval,12,Dice (fraction),Figure 3 (component of a plotted value); Figure C.7,lin-hcp-a2b-mind
+HCP -> HCP,DINOv3-L,rCCA-24,T1w -> T1w,foreground Dice,0.676216,0.669705,0.682728,95% t interval,12,Dice (fraction),Figure 5 (component of a plotted value); Figure C.7,lin-hcp-a2a-dino-rcca
+HCP -> HCP,DINOv3-L,InfoNCE-24,T1w -> T1w,foreground Dice,0.718774,0.713257,0.724291,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-a2a-dino-nce
+HCP -> HCP,DINOv3-L,PCA-24,T1w -> T1w,foreground Dice,0.720032,0.712820,0.727245,95% t interval,12,Dice (fraction),Figure 5 (component of a plotted value); Figure C.7,lin-hcp-a2a-dino-pca
+HCP -> HCP,Curia-B,rCCA-24,T1w -> T1w,foreground Dice,0.695535,0.688507,0.702563,95% t interval,12,Dice (fraction),Figure 5 (component of a plotted value); Figure C.7,lin-hcp-a2a-cur-rcca
+HCP -> HCP,Curia-B,InfoNCE-24,T1w -> T1w,foreground Dice,0.663287,0.653184,0.673391,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-a2a-cur-nce
+HCP -> HCP,Curia-B,PCA-24,T1w -> T1w,foreground Dice,0.757374,0.751317,0.763432,95% t interval,12,Dice (fraction),Figure 5 (component of a plotted value); Figure C.7,lin-hcp-a2a-cur-pca
+HCP -> HCP,,UAE-24,T1w -> T1w,foreground Dice,0.458782,0.449742,0.467822,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-a2a-uae24
+HCP -> HCP,,SegVol-24,T1w -> T1w,foreground Dice,0.489675,0.475791,0.503559,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-a2a-segvol24
+HCP -> HCP,,VISTA3D-24,T1w -> T1w,foreground Dice,0.288847,0.277324,0.300370,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-a2a-vista3d
+HCP -> HCP,,Anatomix,T1w -> T1w,foreground Dice,0.503780,0.492946,0.514614,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-a2a-anatomix
+HCP -> HCP,,Anatomix + MIND-SSC,T1w -> T1w,foreground Dice,0.544670,0.531529,0.557812,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-a2a-anamind
+HCP -> HCP,,MIND-SSC,T1w -> T1w,foreground Dice,0.032720,0.031861,0.033579,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-a2a-mind
+HCP -> Cam-CAN,DINOv3-L,rCCA-24,T2w -> T2w,foreground Dice,0.591427,0.554536,0.628318,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-x-b2b-dino-rcca
+HCP -> Cam-CAN,DINOv3-L,InfoNCE-24,T2w -> T2w,foreground Dice,0.628862,0.587826,0.669897,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-x-b2b-dino-nce
+HCP -> Cam-CAN,DINOv3-L,PCA-24,T2w -> T2w,foreground Dice,0.603975,0.560879,0.647070,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-x-b2b-dino-pca
+HCP -> Cam-CAN,Curia-B,rCCA-24,T2w -> T2w,foreground Dice,0.632252,0.608910,0.655593,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-x-b2b-cur-rcca
+HCP -> Cam-CAN,Curia-B,InfoNCE-24,T2w -> T2w,foreground Dice,0.609912,0.591273,0.628551,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-x-b2b-cur-nce
+HCP -> Cam-CAN,Curia-B,PCA-24,T2w -> T2w,foreground Dice,0.674281,0.655987,0.692575,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-x-b2b-cur-pca
+HCP -> Cam-CAN,,UAE-24,T2w -> T2w,foreground Dice,0.421409,0.393032,0.449786,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-x-b2b-uae24
+HCP -> Cam-CAN,,SegVol-24,T2w -> T2w,foreground Dice,0.318207,0.284452,0.351962,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-x-b2b-segvol24
+HCP -> Cam-CAN,,VISTA3D-24,T2w -> T2w,foreground Dice,0.126034,0.107145,0.144922,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-x-b2b-vista3d
+HCP -> Cam-CAN,,Anatomix,T2w -> T2w,foreground Dice,0.283791,0.239865,0.327718,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-x-b2b-anatomix
+HCP -> Cam-CAN,,Anatomix + MIND-SSC,T2w -> T2w,foreground Dice,0.327153,0.276312,0.377994,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-x-b2b-anamind
+HCP -> Cam-CAN,,MIND-SSC,T2w -> T2w,foreground Dice,0.032583,0.031577,0.033590,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-x-b2b-mind
+HCP -> Cam-CAN,DINOv3-L,rCCA-24,T2w -> T1w,foreground Dice,0.617140,0.584880,0.649400,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-x-b2a-dino-rcca
+HCP -> Cam-CAN,DINOv3-L,InfoNCE-24,T2w -> T1w,foreground Dice,0.644867,0.604754,0.684980,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-x-b2a-dino-nce
+HCP -> Cam-CAN,DINOv3-L,PCA-24,T2w -> T1w,foreground Dice,0.333381,0.325982,0.340781,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-x-b2a-dino-pca
+HCP -> Cam-CAN,Curia-B,rCCA-24,T2w -> T1w,foreground Dice,0.650994,0.633173,0.668815,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-x-b2a-cur-rcca
+HCP -> Cam-CAN,Curia-B,InfoNCE-24,T2w -> T1w,foreground Dice,0.625253,0.606987,0.643519,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-x-b2a-cur-nce
+HCP -> Cam-CAN,Curia-B,PCA-24,T2w -> T1w,foreground Dice,0.249034,0.239238,0.258830,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-x-b2a-cur-pca
+HCP -> Cam-CAN,,UAE-24,T2w -> T1w,foreground Dice,0.355069,0.330467,0.379670,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-x-b2a-uae24
+HCP -> Cam-CAN,,SegVol-24,T2w -> T1w,foreground Dice,0.059740,0.053796,0.065683,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-x-b2a-segvol24
+HCP -> Cam-CAN,,VISTA3D-24,T2w -> T1w,foreground Dice,0.055933,0.053680,0.058187,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-x-b2a-vista3d
+HCP -> Cam-CAN,,Anatomix,T2w -> T1w,foreground Dice,0.179326,0.158692,0.199961,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-x-b2a-anatomix
+HCP -> Cam-CAN,,Anatomix + MIND-SSC,T2w -> T1w,foreground Dice,0.219404,0.188690,0.250118,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-x-b2a-anamind
+HCP -> Cam-CAN,,MIND-SSC,T2w -> T1w,foreground Dice,0.032237,0.031405,0.033070,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-x-b2a-mind
+HCP -> Cam-CAN,DINOv3-L,rCCA-24,T1w -> T2w,foreground Dice,0.592923,0.558257,0.627589,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-x-a2b-dino-rcca
+HCP -> Cam-CAN,DINOv3-L,InfoNCE-24,T1w -> T2w,foreground Dice,0.637767,0.602475,0.673059,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-x-a2b-dino-nce
+HCP -> Cam-CAN,DINOv3-L,PCA-24,T1w -> T2w,foreground Dice,0.229156,0.204088,0.254225,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-x-a2b-dino-pca
+HCP -> Cam-CAN,Curia-B,rCCA-24,T1w -> T2w,foreground Dice,0.620947,0.597792,0.644102,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-x-a2b-cur-rcca
+HCP -> Cam-CAN,Curia-B,InfoNCE-24,T1w -> T2w,foreground Dice,0.609254,0.590993,0.627514,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-x-a2b-cur-nce
+HCP -> Cam-CAN,Curia-B,PCA-24,T1w -> T2w,foreground Dice,0.162715,0.155913,0.169518,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-x-a2b-cur-pca
+HCP -> Cam-CAN,,UAE-24,T1w -> T2w,foreground Dice,0.401851,0.383201,0.420500,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-x-a2b-uae24
+HCP -> Cam-CAN,,SegVol-24,T1w -> T2w,foreground Dice,0.057829,0.053478,0.062181,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-x-a2b-segvol24
+HCP -> Cam-CAN,,VISTA3D-24,T1w -> T2w,foreground Dice,0.043691,0.041815,0.045567,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-x-a2b-vista3d
+HCP -> Cam-CAN,,Anatomix,T1w -> T2w,foreground Dice,0.177542,0.148919,0.206166,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-x-a2b-anatomix
+HCP -> Cam-CAN,,Anatomix + MIND-SSC,T1w -> T2w,foreground Dice,0.207677,0.175335,0.240020,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-x-a2b-anamind
+HCP -> Cam-CAN,,MIND-SSC,T1w -> T2w,foreground Dice,0.028366,0.027279,0.029454,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-x-a2b-mind
+HCP -> Cam-CAN,DINOv3-L,rCCA-24,T1w -> T1w,foreground Dice,0.624389,0.593379,0.655400,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-x-a2a-dino-rcca
+HCP -> Cam-CAN,DINOv3-L,InfoNCE-24,T1w -> T1w,foreground Dice,0.665809,0.631463,0.700155,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-x-a2a-dino-nce
+HCP -> Cam-CAN,DINOv3-L,PCA-24,T1w -> T1w,foreground Dice,0.650338,0.613673,0.687003,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-x-a2a-dino-pca
+HCP -> Cam-CAN,Curia-B,rCCA-24,T1w -> T1w,foreground Dice,0.653072,0.633972,0.672172,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-x-a2a-cur-rcca
+HCP -> Cam-CAN,Curia-B,InfoNCE-24,T1w -> T1w,foreground Dice,0.628296,0.610222,0.646370,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-x-a2a-cur-nce
+HCP -> Cam-CAN,Curia-B,PCA-24,T1w -> T1w,foreground Dice,0.716628,0.700155,0.733101,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-x-a2a-cur-pca
+HCP -> Cam-CAN,,UAE-24,T1w -> T1w,foreground Dice,0.448070,0.422428,0.473712,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-x-a2a-uae24
+HCP -> Cam-CAN,,SegVol-24,T1w -> T1w,foreground Dice,0.422060,0.385829,0.458290,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-x-a2a-segvol24
+HCP -> Cam-CAN,,VISTA3D-24,T1w -> T1w,foreground Dice,0.224480,0.205562,0.243399,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-x-a2a-vista3d
+HCP -> Cam-CAN,,Anatomix,T1w -> T1w,foreground Dice,0.353108,0.314286,0.391931,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-x-a2a-anatomix
+HCP -> Cam-CAN,,Anatomix + MIND-SSC,T1w -> T1w,foreground Dice,0.401047,0.355422,0.446672,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-x-a2a-anamind
+HCP -> Cam-CAN,,MIND-SSC,T1w -> T1w,foreground Dice,0.030622,0.029558,0.031686,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-x-a2a-mind
+HCP -> BraTS 2023 (L2SAL),DINOv3-L,rCCA-24,T2w -> T2w,foreground Dice,0.658476,0.618112,0.698840,95% t interval,12,Dice (fraction),Figure 5 (component of a plotted value); Figure C.7,lin-brats-hcp-x-b2b-dino-rcca
+HCP -> BraTS 2023 (L2SAL),DINOv3-L,InfoNCE-24,T2w -> T2w,foreground Dice,0.698692,0.664359,0.733025,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-hcp-x-b2b-dino-nce
+HCP -> BraTS 2023 (L2SAL),DINOv3-L,PCA-24,T2w -> T2w,foreground Dice,0.622755,0.570138,0.675373,95% t interval,12,Dice (fraction),Figure 5 (component of a plotted value); Figure C.7,lin-brats-hcp-x-b2b-dino-pca
+HCP -> BraTS 2023 (L2SAL),Curia-B,rCCA-24,T2w -> T2w,foreground Dice,0.676621,0.634686,0.718557,95% t interval,12,Dice (fraction),Figure 5 (component of a plotted value); Figure C.7,lin-brats-hcp-x-b2b-cur-rcca
+HCP -> BraTS 2023 (L2SAL),Curia-B,InfoNCE-24,T2w -> T2w,foreground Dice,0.649074,0.623640,0.674507,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-hcp-x-b2b-cur-nce
+HCP -> BraTS 2023 (L2SAL),Curia-B,PCA-24,T2w -> T2w,foreground Dice,0.699723,0.666592,0.732855,95% t interval,12,Dice (fraction),Figure 5 (component of a plotted value); Figure C.7,lin-brats-hcp-x-b2b-cur-pca
+HCP -> BraTS 2023 (L2SAL),,UAE-24,T2w -> T2w,foreground Dice,0.418460,0.385258,0.451662,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-hcp-x-b2b-uae24
+HCP -> BraTS 2023 (L2SAL),,SegVol-24,T2w -> T2w,foreground Dice,0.422182,0.378341,0.466023,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-hcp-x-b2b-segvol24
+HCP -> BraTS 2023 (L2SAL),,VISTA3D-24,T2w -> T2w,foreground Dice,0.267254,0.234016,0.300492,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-hcp-x-b2b-vista3d
+HCP -> BraTS 2023 (L2SAL),,Anatomix,T2w -> T2w,foreground Dice,0.382478,0.328148,0.436808,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-hcp-x-b2b-anatomix
+HCP -> BraTS 2023 (L2SAL),,Anatomix + MIND-SSC,T2w -> T2w,foreground Dice,0.405237,0.353891,0.456582,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-hcp-x-b2b-anamind
+HCP -> BraTS 2023 (L2SAL),,MIND-SSC,T2w -> T2w,foreground Dice,0.135659,0.129364,0.141953,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-hcp-x-b2b-mind
+HCP -> BraTS 2023 (L2SAL),DINOv3-L,rCCA-24,T2w -> T1w,foreground Dice,0.697870,0.665727,0.730013,95% t interval,12,Dice (fraction),Figure 3 (component of a plotted value); Figure 5 (component of a plotted value); Figure C.7,lin-brats-hcp-x-b2a-dino-rcca
+HCP -> BraTS 2023 (L2SAL),DINOv3-L,InfoNCE-24,T2w -> T1w,foreground Dice,0.731118,0.704305,0.757932,95% t interval,12,Dice (fraction),Figure 3 (component of a plotted value); Figure C.7,lin-brats-hcp-x-b2a-dino-nce
+HCP -> BraTS 2023 (L2SAL),DINOv3-L,PCA-24,T2w -> T1w,foreground Dice,0.473992,0.455738,0.492245,95% t interval,12,Dice (fraction),Figure 3 (component of a plotted value); Figure 5 (component of a plotted value); Figure C.7,lin-brats-hcp-x-b2a-dino-pca
+HCP -> BraTS 2023 (L2SAL),Curia-B,rCCA-24,T2w -> T1w,foreground Dice,0.726278,0.706387,0.746168,95% t interval,12,Dice (fraction),Figure 3 (component of a plotted value); Figure 5 (component of a plotted value); Figure C.7,lin-brats-hcp-x-b2a-cur-rcca
+HCP -> BraTS 2023 (L2SAL),Curia-B,InfoNCE-24,T2w -> T1w,foreground Dice,0.671720,0.647452,0.695988,95% t interval,12,Dice (fraction),Figure 3 (component of a plotted value); Figure C.7,lin-brats-hcp-x-b2a-cur-nce
+HCP -> BraTS 2023 (L2SAL),Curia-B,PCA-24,T2w -> T1w,foreground Dice,0.423294,0.407371,0.439216,95% t interval,12,Dice (fraction),Figure 3 (component of a plotted value); Figure 5 (component of a plotted value); Figure C.7,lin-brats-hcp-x-b2a-cur-pca
+HCP -> BraTS 2023 (L2SAL),,UAE-24,T2w -> T1w,foreground Dice,0.414868,0.384286,0.445450,95% t interval,12,Dice (fraction),Figure 3 (component of a plotted value); Figure C.7,lin-brats-hcp-x-b2a-uae24
+HCP -> BraTS 2023 (L2SAL),,SegVol-24,T2w -> T1w,foreground Dice,0.182775,0.171394,0.194157,95% t interval,12,Dice (fraction),Figure 3 (component of a plotted value); Figure C.7,lin-brats-hcp-x-b2a-segvol24
+HCP -> BraTS 2023 (L2SAL),,VISTA3D-24,T2w -> T1w,foreground Dice,0.165242,0.154485,0.176000,95% t interval,12,Dice (fraction),Figure 3 (component of a plotted value); Figure C.7,lin-brats-hcp-x-b2a-vista3d
+HCP -> BraTS 2023 (L2SAL),,Anatomix,T2w -> T1w,foreground Dice,0.319844,0.293139,0.346549,95% t interval,12,Dice (fraction),Figure 3 (component of a plotted value); Figure C.7,lin-brats-hcp-x-b2a-anatomix
+HCP -> BraTS 2023 (L2SAL),,Anatomix + MIND-SSC,T2w -> T1w,foreground Dice,0.339802,0.311483,0.368122,95% t interval,12,Dice (fraction),Figure 3 (component of a plotted value); Figure C.7,lin-brats-hcp-x-b2a-anamind
+HCP -> BraTS 2023 (L2SAL),,MIND-SSC,T2w -> T1w,foreground Dice,0.131666,0.126377,0.136955,95% t interval,12,Dice (fraction),Figure 3 (component of a plotted value); Figure C.7,lin-brats-hcp-x-b2a-mind
+HCP -> BraTS 2023 (L2SAL),DINOv3-L,rCCA-24,T1w -> T2w,foreground Dice,0.665606,0.625868,0.705345,95% t interval,12,Dice (fraction),Figure 3 (component of a plotted value); Figure 5 (component of a plotted value); Figure C.7,lin-brats-hcp-x-a2b-dino-rcca
+HCP -> BraTS 2023 (L2SAL),DINOv3-L,InfoNCE-24,T1w -> T2w,foreground Dice,0.710712,0.679262,0.742162,95% t interval,12,Dice (fraction),Figure 3 (component of a plotted value); Figure C.7,lin-brats-hcp-x-a2b-dino-nce
+HCP -> BraTS 2023 (L2SAL),DINOv3-L,PCA-24,T1w -> T2w,foreground Dice,0.249675,0.218547,0.280803,95% t interval,12,Dice (fraction),Figure 3 (component of a plotted value); Figure 5 (component of a plotted value); Figure C.7,lin-brats-hcp-x-a2b-dino-pca
+HCP -> BraTS 2023 (L2SAL),Curia-B,rCCA-24,T1w -> T2w,foreground Dice,0.668898,0.624248,0.713549,95% t interval,12,Dice (fraction),Figure 3 (component of a plotted value); Figure 5 (component of a plotted value); Figure C.7,lin-brats-hcp-x-a2b-cur-rcca
+HCP -> BraTS 2023 (L2SAL),Curia-B,InfoNCE-24,T1w -> T2w,foreground Dice,0.649127,0.624027,0.674227,95% t interval,12,Dice (fraction),Figure 3 (component of a plotted value); Figure C.7,lin-brats-hcp-x-a2b-cur-nce
+HCP -> BraTS 2023 (L2SAL),Curia-B,PCA-24,T1w -> T2w,foreground Dice,0.237902,0.201032,0.274773,95% t interval,12,Dice (fraction),Figure 3 (component of a plotted value); Figure 5 (component of a plotted value); Figure C.7,lin-brats-hcp-x-a2b-cur-pca
+HCP -> BraTS 2023 (L2SAL),,UAE-24,T1w -> T2w,foreground Dice,0.421455,0.393065,0.449846,95% t interval,12,Dice (fraction),Figure 3 (component of a plotted value); Figure C.7,lin-brats-hcp-x-a2b-uae24
+HCP -> BraTS 2023 (L2SAL),,SegVol-24,T1w -> T2w,foreground Dice,0.152151,0.136819,0.167482,95% t interval,12,Dice (fraction),Figure 3 (component of a plotted value); Figure C.7,lin-brats-hcp-x-a2b-segvol24
+HCP -> BraTS 2023 (L2SAL),,VISTA3D-24,T1w -> T2w,foreground Dice,0.111247,0.100651,0.121842,95% t interval,12,Dice (fraction),Figure 3 (component of a plotted value); Figure C.7,lin-brats-hcp-x-a2b-vista3d
+HCP -> BraTS 2023 (L2SAL),,Anatomix,T1w -> T2w,foreground Dice,0.286763,0.253935,0.319590,95% t interval,12,Dice (fraction),Figure 3 (component of a plotted value); Figure C.7,lin-brats-hcp-x-a2b-anatomix
+HCP -> BraTS 2023 (L2SAL),,Anatomix + MIND-SSC,T1w -> T2w,foreground Dice,0.297978,0.266911,0.329046,95% t interval,12,Dice (fraction),Figure 3 (component of a plotted value); Figure C.7,lin-brats-hcp-x-a2b-anamind
+HCP -> BraTS 2023 (L2SAL),,MIND-SSC,T1w -> T2w,foreground Dice,0.127655,0.120298,0.135011,95% t interval,12,Dice (fraction),Figure 3 (component of a plotted value); Figure C.7,lin-brats-hcp-x-a2b-mind
+HCP -> BraTS 2023 (L2SAL),DINOv3-L,rCCA-24,T1w -> T1w,foreground Dice,0.709827,0.680815,0.738839,95% t interval,12,Dice (fraction),Figure 5 (component of a plotted value); Figure C.7,lin-brats-hcp-x-a2a-dino-rcca
+HCP -> BraTS 2023 (L2SAL),DINOv3-L,InfoNCE-24,T1w -> T1w,foreground Dice,0.740619,0.716179,0.765059,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-hcp-x-a2a-dino-nce
+HCP -> BraTS 2023 (L2SAL),DINOv3-L,PCA-24,T1w -> T1w,foreground Dice,0.729008,0.698963,0.759053,95% t interval,12,Dice (fraction),Figure 5 (component of a plotted value); Figure C.7,lin-brats-hcp-x-a2a-dino-pca
+HCP -> BraTS 2023 (L2SAL),Curia-B,rCCA-24,T1w -> T1w,foreground Dice,0.725806,0.705512,0.746099,95% t interval,12,Dice (fraction),Figure 5 (component of a plotted value); Figure C.7,lin-brats-hcp-x-a2a-cur-rcca
+HCP -> BraTS 2023 (L2SAL),Curia-B,InfoNCE-24,T1w -> T1w,foreground Dice,0.672625,0.648702,0.696549,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-hcp-x-a2a-cur-nce
+HCP -> BraTS 2023 (L2SAL),Curia-B,PCA-24,T1w -> T1w,foreground Dice,0.774014,0.756124,0.791904,95% t interval,12,Dice (fraction),Figure 5 (component of a plotted value); Figure C.7,lin-brats-hcp-x-a2a-cur-pca
+HCP -> BraTS 2023 (L2SAL),,UAE-24,T1w -> T1w,foreground Dice,0.442334,0.412307,0.472361,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-hcp-x-a2a-uae24
+HCP -> BraTS 2023 (L2SAL),,SegVol-24,T1w -> T1w,foreground Dice,0.535531,0.519103,0.551959,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-hcp-x-a2a-segvol24
+HCP -> BraTS 2023 (L2SAL),,VISTA3D-24,T1w -> T1w,foreground Dice,0.402409,0.380318,0.424499,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-hcp-x-a2a-vista3d
+HCP -> BraTS 2023 (L2SAL),,Anatomix,T1w -> T1w,foreground Dice,0.532179,0.506998,0.557360,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-hcp-x-a2a-anatomix
+HCP -> BraTS 2023 (L2SAL),,Anatomix + MIND-SSC,T1w -> T1w,foreground Dice,0.533540,0.509153,0.557927,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-hcp-x-a2a-anamind
+HCP -> BraTS 2023 (L2SAL),,MIND-SSC,T1w -> T1w,foreground Dice,0.127843,0.122453,0.133234,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-hcp-x-a2a-mind
+Cam-CAN -> HCP,DINOv3-L,rCCA-24,T2w -> T2w,foreground Dice,0.597408,0.580026,0.614790,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-x-b2b-dino-rcca
+Cam-CAN -> HCP,DINOv3-L,InfoNCE-24,T2w -> T2w,foreground Dice,0.646642,0.632880,0.660403,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-x-b2b-dino-nce
+Cam-CAN -> HCP,DINOv3-L,PCA-24,T2w -> T2w,foreground Dice,0.628033,0.609589,0.646477,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-x-b2b-dino-pca
+Cam-CAN -> HCP,Curia-B,rCCA-24,T2w -> T2w,foreground Dice,0.634400,0.628223,0.640577,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-x-b2b-cur-rcca
+Cam-CAN -> HCP,Curia-B,InfoNCE-24,T2w -> T2w,foreground Dice,0.567917,0.557741,0.578092,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-x-b2b-cur-nce
+Cam-CAN -> HCP,Curia-B,PCA-24,T2w -> T2w,foreground Dice,0.689548,0.679976,0.699120,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-x-b2b-cur-pca
+Cam-CAN -> HCP,,UAE-24,T2w -> T2w,foreground Dice,0.386855,0.371828,0.401883,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-x-b2b-uae24
+Cam-CAN -> HCP,,SegVol-24,T2w -> T2w,foreground Dice,0.360191,0.344382,0.376000,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-x-b2b-segvol24
+Cam-CAN -> HCP,,VISTA3D-24,T2w -> T2w,foreground Dice,0.124213,0.117912,0.130514,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-x-b2b-vista3d
+Cam-CAN -> HCP,,Anatomix,T2w -> T2w,foreground Dice,0.276947,0.266249,0.287644,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-x-b2b-anatomix
+Cam-CAN -> HCP,,Anatomix + MIND-SSC,T2w -> T2w,foreground Dice,0.310017,0.298312,0.321721,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-x-b2b-anamind
+Cam-CAN -> HCP,,MIND-SSC,T2w -> T2w,foreground Dice,0.030040,0.029395,0.030686,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-x-b2b-mind
+Cam-CAN -> HCP,DINOv3-L,rCCA-24,T2w -> T1w,foreground Dice,0.598636,0.582703,0.614568,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-x-b2a-dino-rcca
+Cam-CAN -> HCP,DINOv3-L,InfoNCE-24,T2w -> T1w,foreground Dice,0.646352,0.633336,0.659369,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-x-b2a-dino-nce
+Cam-CAN -> HCP,DINOv3-L,PCA-24,T2w -> T1w,foreground Dice,0.357402,0.353024,0.361780,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-x-b2a-dino-pca
+Cam-CAN -> HCP,Curia-B,rCCA-24,T2w -> T1w,foreground Dice,0.634811,0.629588,0.640034,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-x-b2a-cur-rcca
+Cam-CAN -> HCP,Curia-B,InfoNCE-24,T2w -> T1w,foreground Dice,0.573112,0.562346,0.583879,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-x-b2a-cur-nce
+Cam-CAN -> HCP,Curia-B,PCA-24,T2w -> T1w,foreground Dice,0.224116,0.218990,0.229242,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-x-b2a-cur-pca
+Cam-CAN -> HCP,,UAE-24,T2w -> T1w,foreground Dice,0.372720,0.355493,0.389947,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-x-b2a-uae24
+Cam-CAN -> HCP,,SegVol-24,T2w -> T1w,foreground Dice,0.073689,0.070693,0.076685,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-x-b2a-segvol24
+Cam-CAN -> HCP,,VISTA3D-24,T2w -> T1w,foreground Dice,0.050183,0.048202,0.052164,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-x-b2a-vista3d
+Cam-CAN -> HCP,,Anatomix,T2w -> T1w,foreground Dice,0.201106,0.194687,0.207525,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-x-b2a-anatomix
+Cam-CAN -> HCP,,Anatomix + MIND-SSC,T2w -> T1w,foreground Dice,0.236603,0.229589,0.243617,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-x-b2a-anamind
+Cam-CAN -> HCP,,MIND-SSC,T2w -> T1w,foreground Dice,0.029064,0.028499,0.029628,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-x-b2a-mind
+Cam-CAN -> HCP,DINOv3-L,rCCA-24,T1w -> T2w,foreground Dice,0.594767,0.574935,0.614600,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-x-a2b-dino-rcca
+Cam-CAN -> HCP,DINOv3-L,InfoNCE-24,T1w -> T2w,foreground Dice,0.648137,0.634219,0.662056,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-x-a2b-dino-nce
+Cam-CAN -> HCP,DINOv3-L,PCA-24,T1w -> T2w,foreground Dice,0.274564,0.266692,0.282436,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-x-a2b-dino-pca
+Cam-CAN -> HCP,Curia-B,rCCA-24,T1w -> T2w,foreground Dice,0.630435,0.624558,0.636312,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-x-a2b-cur-rcca
+Cam-CAN -> HCP,Curia-B,InfoNCE-24,T1w -> T2w,foreground Dice,0.567382,0.557522,0.577242,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-x-a2b-cur-nce
+Cam-CAN -> HCP,Curia-B,PCA-24,T1w -> T2w,foreground Dice,0.140280,0.136211,0.144350,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-x-a2b-cur-pca
+Cam-CAN -> HCP,,UAE-24,T1w -> T2w,foreground Dice,0.315687,0.303329,0.328045,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-x-a2b-uae24
+Cam-CAN -> HCP,,SegVol-24,T1w -> T2w,foreground Dice,0.079130,0.075700,0.082561,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-x-a2b-segvol24
+Cam-CAN -> HCP,,VISTA3D-24,T1w -> T2w,foreground Dice,0.049437,0.046510,0.052365,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-x-a2b-vista3d
+Cam-CAN -> HCP,,Anatomix,T1w -> T2w,foreground Dice,0.178156,0.167993,0.188319,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-x-a2b-anatomix
+Cam-CAN -> HCP,,Anatomix + MIND-SSC,T1w -> T2w,foreground Dice,0.213449,0.204662,0.222235,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-x-a2b-anamind
+Cam-CAN -> HCP,,MIND-SSC,T1w -> T2w,foreground Dice,0.026706,0.026163,0.027250,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-x-a2b-mind
+Cam-CAN -> HCP,DINOv3-L,rCCA-24,T1w -> T1w,foreground Dice,0.602402,0.581453,0.623351,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-x-a2a-dino-rcca
+Cam-CAN -> HCP,DINOv3-L,InfoNCE-24,T1w -> T1w,foreground Dice,0.652444,0.638754,0.666134,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-x-a2a-dino-nce
+Cam-CAN -> HCP,DINOv3-L,PCA-24,T1w -> T1w,foreground Dice,0.667482,0.657667,0.677298,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-x-a2a-dino-pca
+Cam-CAN -> HCP,Curia-B,rCCA-24,T1w -> T1w,foreground Dice,0.638172,0.632152,0.644193,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-x-a2a-cur-rcca
+Cam-CAN -> HCP,Curia-B,InfoNCE-24,T1w -> T1w,foreground Dice,0.574656,0.564222,0.585090,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-x-a2a-cur-nce
+Cam-CAN -> HCP,Curia-B,PCA-24,T1w -> T1w,foreground Dice,0.724882,0.717805,0.731960,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-x-a2a-cur-pca
+Cam-CAN -> HCP,,UAE-24,T1w -> T1w,foreground Dice,0.408186,0.395895,0.420476,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-x-a2a-uae24
+Cam-CAN -> HCP,,SegVol-24,T1w -> T1w,foreground Dice,0.432923,0.420505,0.445341,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-x-a2a-segvol24
+Cam-CAN -> HCP,,VISTA3D-24,T1w -> T1w,foreground Dice,0.233405,0.222533,0.244277,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-x-a2a-vista3d
+Cam-CAN -> HCP,,Anatomix,T1w -> T1w,foreground Dice,0.386966,0.371742,0.402190,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-x-a2a-anatomix
+Cam-CAN -> HCP,,Anatomix + MIND-SSC,T1w -> T1w,foreground Dice,0.432254,0.416370,0.448138,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-x-a2a-anamind
+Cam-CAN -> HCP,,MIND-SSC,T1w -> T1w,foreground Dice,0.027385,0.026922,0.027848,95% t interval,12,Dice (fraction),Figure C.7,lin-hcp-x-a2a-mind
+Cam-CAN -> Cam-CAN,DINOv3-L,rCCA-24,T2w -> T2w,foreground Dice,0.615274,0.608366,0.622182,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-b2b-dino-rcca
+Cam-CAN -> Cam-CAN,DINOv3-L,InfoNCE-24,T2w -> T2w,foreground Dice,0.651314,0.643881,0.658747,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-b2b-dino-nce
+Cam-CAN -> Cam-CAN,DINOv3-L,PCA-24,T2w -> T2w,foreground Dice,0.659636,0.649245,0.670027,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-b2b-dino-pca
+Cam-CAN -> Cam-CAN,Curia-B,rCCA-24,T2w -> T2w,foreground Dice,0.651334,0.641924,0.660744,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-b2b-cur-rcca
+Cam-CAN -> Cam-CAN,Curia-B,InfoNCE-24,T2w -> T2w,foreground Dice,0.592641,0.582421,0.602861,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-b2b-cur-nce
+Cam-CAN -> Cam-CAN,Curia-B,PCA-24,T2w -> T2w,foreground Dice,0.714232,0.707502,0.720962,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-b2b-cur-pca
+Cam-CAN -> Cam-CAN,,UAE-24,T2w -> T2w,foreground Dice,0.449877,0.439362,0.460392,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-b2b-uae24
+Cam-CAN -> Cam-CAN,,SegVol-24,T2w -> T2w,foreground Dice,0.418408,0.399189,0.437627,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-b2b-segvol24
+Cam-CAN -> Cam-CAN,,VISTA3D-24,T2w -> T2w,foreground Dice,0.150398,0.139270,0.161527,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-b2b-vista3d
+Cam-CAN -> Cam-CAN,,Anatomix,T2w -> T2w,foreground Dice,0.362987,0.340179,0.385795,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-b2b-anatomix
+Cam-CAN -> Cam-CAN,,Anatomix + MIND-SSC,T2w -> T2w,foreground Dice,0.403032,0.377864,0.428200,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-b2b-anamind
+Cam-CAN -> Cam-CAN,,MIND-SSC,T2w -> T2w,foreground Dice,0.033854,0.032971,0.034736,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-b2b-mind
+Cam-CAN -> Cam-CAN,DINOv3-L,rCCA-24,T2w -> T1w,foreground Dice,0.615776,0.607598,0.623953,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-b2a-dino-rcca
+Cam-CAN -> Cam-CAN,DINOv3-L,InfoNCE-24,T2w -> T1w,foreground Dice,0.658821,0.651741,0.665902,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-b2a-dino-nce
+Cam-CAN -> Cam-CAN,DINOv3-L,PCA-24,T2w -> T1w,foreground Dice,0.366469,0.358700,0.374238,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-b2a-dino-pca
+Cam-CAN -> Cam-CAN,Curia-B,rCCA-24,T2w -> T1w,foreground Dice,0.647430,0.639866,0.654994,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-b2a-cur-rcca
+Cam-CAN -> Cam-CAN,Curia-B,InfoNCE-24,T2w -> T1w,foreground Dice,0.594065,0.584655,0.603476,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-b2a-cur-nce
+Cam-CAN -> Cam-CAN,Curia-B,PCA-24,T2w -> T1w,foreground Dice,0.220414,0.208076,0.232752,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-b2a-cur-pca
+Cam-CAN -> Cam-CAN,,UAE-24,T2w -> T1w,foreground Dice,0.389370,0.374683,0.404056,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-b2a-uae24
+Cam-CAN -> Cam-CAN,,SegVol-24,T2w -> T1w,foreground Dice,0.074469,0.070464,0.078475,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-b2a-segvol24
+Cam-CAN -> Cam-CAN,,VISTA3D-24,T2w -> T1w,foreground Dice,0.053108,0.050742,0.055474,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-b2a-vista3d
+Cam-CAN -> Cam-CAN,,Anatomix,T2w -> T1w,foreground Dice,0.216545,0.203898,0.229193,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-b2a-anatomix
+Cam-CAN -> Cam-CAN,,Anatomix + MIND-SSC,T2w -> T1w,foreground Dice,0.257310,0.240710,0.273909,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-b2a-anamind
+Cam-CAN -> Cam-CAN,,MIND-SSC,T2w -> T1w,foreground Dice,0.032860,0.031618,0.034101,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-b2a-mind
+Cam-CAN -> Cam-CAN,DINOv3-L,rCCA-24,T1w -> T2w,foreground Dice,0.612385,0.601744,0.623026,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-a2b-dino-rcca
+Cam-CAN -> Cam-CAN,DINOv3-L,InfoNCE-24,T1w -> T2w,foreground Dice,0.649249,0.641749,0.656749,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-a2b-dino-nce
+Cam-CAN -> Cam-CAN,DINOv3-L,PCA-24,T1w -> T2w,foreground Dice,0.263350,0.239644,0.287056,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-a2b-dino-pca
+Cam-CAN -> Cam-CAN,Curia-B,rCCA-24,T1w -> T2w,foreground Dice,0.648277,0.638071,0.658483,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-a2b-cur-rcca
+Cam-CAN -> Cam-CAN,Curia-B,InfoNCE-24,T1w -> T2w,foreground Dice,0.593204,0.582120,0.604287,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-a2b-cur-nce
+Cam-CAN -> Cam-CAN,Curia-B,PCA-24,T1w -> T2w,foreground Dice,0.142405,0.134740,0.150070,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-a2b-cur-pca
+Cam-CAN -> Cam-CAN,,UAE-24,T1w -> T2w,foreground Dice,0.386665,0.369754,0.403576,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-a2b-uae24
+Cam-CAN -> Cam-CAN,,SegVol-24,T1w -> T2w,foreground Dice,0.065303,0.061326,0.069279,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-a2b-segvol24
+Cam-CAN -> Cam-CAN,,VISTA3D-24,T1w -> T2w,foreground Dice,0.046248,0.043263,0.049233,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-a2b-vista3d
+Cam-CAN -> Cam-CAN,,Anatomix,T1w -> T2w,foreground Dice,0.213071,0.192308,0.233834,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-a2b-anatomix
+Cam-CAN -> Cam-CAN,,Anatomix + MIND-SSC,T1w -> T2w,foreground Dice,0.244275,0.219167,0.269384,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-a2b-anamind
+Cam-CAN -> Cam-CAN,,MIND-SSC,T1w -> T2w,foreground Dice,0.029657,0.028866,0.030449,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-a2b-mind
+Cam-CAN -> Cam-CAN,DINOv3-L,rCCA-24,T1w -> T1w,foreground Dice,0.625799,0.615374,0.636224,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-a2a-dino-rcca
+Cam-CAN -> Cam-CAN,DINOv3-L,InfoNCE-24,T1w -> T1w,foreground Dice,0.662346,0.654449,0.670243,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-a2a-dino-nce
+Cam-CAN -> Cam-CAN,DINOv3-L,PCA-24,T1w -> T1w,foreground Dice,0.681400,0.660396,0.702403,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-a2a-dino-pca
+Cam-CAN -> Cam-CAN,Curia-B,rCCA-24,T1w -> T1w,foreground Dice,0.652909,0.645700,0.660118,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-a2a-cur-rcca
+Cam-CAN -> Cam-CAN,Curia-B,InfoNCE-24,T1w -> T1w,foreground Dice,0.596913,0.587270,0.606557,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-a2a-cur-nce
+Cam-CAN -> Cam-CAN,Curia-B,PCA-24,T1w -> T1w,foreground Dice,0.744911,0.737995,0.751827,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-a2a-cur-pca
+Cam-CAN -> Cam-CAN,,UAE-24,T1w -> T1w,foreground Dice,0.459167,0.444956,0.473379,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-a2a-uae24
+Cam-CAN -> Cam-CAN,,SegVol-24,T1w -> T1w,foreground Dice,0.467448,0.445264,0.489631,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-a2a-segvol24
+Cam-CAN -> Cam-CAN,,VISTA3D-24,T1w -> T1w,foreground Dice,0.247409,0.232130,0.262687,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-a2a-vista3d
+Cam-CAN -> Cam-CAN,,Anatomix,T1w -> T1w,foreground Dice,0.433613,0.410673,0.456553,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-a2a-anatomix
+Cam-CAN -> Cam-CAN,,Anatomix + MIND-SSC,T1w -> T1w,foreground Dice,0.479245,0.455002,0.503487,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-a2a-anamind
+Cam-CAN -> Cam-CAN,,MIND-SSC,T1w -> T1w,foreground Dice,0.031797,0.030228,0.033367,95% t interval,12,Dice (fraction),Figure C.7,lin-cct-a2a-mind
+Cam-CAN -> BraTS 2023 (L2SAL),DINOv3-L,rCCA-24,T2w -> T2w,foreground Dice,0.680302,0.654179,0.706424,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-cc-x-b2b-dino-rcca
+Cam-CAN -> BraTS 2023 (L2SAL),DINOv3-L,InfoNCE-24,T2w -> T2w,foreground Dice,0.705626,0.683414,0.727837,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-cc-x-b2b-dino-nce
+Cam-CAN -> BraTS 2023 (L2SAL),DINOv3-L,PCA-24,T2w -> T2w,foreground Dice,0.701927,0.657918,0.745936,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-cc-x-b2b-dino-pca
+Cam-CAN -> BraTS 2023 (L2SAL),Curia-B,rCCA-24,T2w -> T2w,foreground Dice,0.702627,0.683953,0.721300,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-cc-x-b2b-cur-rcca
+Cam-CAN -> BraTS 2023 (L2SAL),Curia-B,InfoNCE-24,T2w -> T2w,foreground Dice,0.609173,0.591974,0.626372,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-cc-x-b2b-cur-nce
+Cam-CAN -> BraTS 2023 (L2SAL),Curia-B,PCA-24,T2w -> T2w,foreground Dice,0.733131,0.710477,0.755784,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-cc-x-b2b-cur-pca
+Cam-CAN -> BraTS 2023 (L2SAL),,UAE-24,T2w -> T2w,foreground Dice,0.429163,0.406880,0.451445,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-cc-x-b2b-uae24
+Cam-CAN -> BraTS 2023 (L2SAL),,SegVol-24,T2w -> T2w,foreground Dice,0.491834,0.462454,0.521213,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-cc-x-b2b-segvol24
+Cam-CAN -> BraTS 2023 (L2SAL),,VISTA3D-24,T2w -> T2w,foreground Dice,0.287617,0.268343,0.306891,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-cc-x-b2b-vista3d
+Cam-CAN -> BraTS 2023 (L2SAL),,Anatomix,T2w -> T2w,foreground Dice,0.475594,0.442758,0.508431,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-cc-x-b2b-anatomix
+Cam-CAN -> BraTS 2023 (L2SAL),,Anatomix + MIND-SSC,T2w -> T2w,foreground Dice,0.491888,0.455687,0.528088,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-cc-x-b2b-anamind
+Cam-CAN -> BraTS 2023 (L2SAL),,MIND-SSC,T2w -> T2w,foreground Dice,0.104670,0.100287,0.109054,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-cc-x-b2b-mind
+Cam-CAN -> BraTS 2023 (L2SAL),DINOv3-L,rCCA-24,T2w -> T1w,foreground Dice,0.705733,0.689497,0.721969,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-cc-x-b2a-dino-rcca
+Cam-CAN -> BraTS 2023 (L2SAL),DINOv3-L,InfoNCE-24,T2w -> T1w,foreground Dice,0.731424,0.713644,0.749203,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-cc-x-b2a-dino-nce
+Cam-CAN -> BraTS 2023 (L2SAL),DINOv3-L,PCA-24,T2w -> T1w,foreground Dice,0.493141,0.467898,0.518384,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-cc-x-b2a-dino-pca
+Cam-CAN -> BraTS 2023 (L2SAL),Curia-B,rCCA-24,T2w -> T1w,foreground Dice,0.715517,0.705543,0.725492,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-cc-x-b2a-cur-rcca
+Cam-CAN -> BraTS 2023 (L2SAL),Curia-B,InfoNCE-24,T2w -> T1w,foreground Dice,0.609588,0.590773,0.628403,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-cc-x-b2a-cur-nce
+Cam-CAN -> BraTS 2023 (L2SAL),Curia-B,PCA-24,T2w -> T1w,foreground Dice,0.372997,0.356811,0.389184,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-cc-x-b2a-cur-pca
+Cam-CAN -> BraTS 2023 (L2SAL),,UAE-24,T2w -> T1w,foreground Dice,0.423718,0.402092,0.445345,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-cc-x-b2a-uae24
+Cam-CAN -> BraTS 2023 (L2SAL),,SegVol-24,T2w -> T1w,foreground Dice,0.203283,0.192110,0.214457,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-cc-x-b2a-segvol24
+Cam-CAN -> BraTS 2023 (L2SAL),,VISTA3D-24,T2w -> T1w,foreground Dice,0.167572,0.159321,0.175823,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-cc-x-b2a-vista3d
+Cam-CAN -> BraTS 2023 (L2SAL),,Anatomix,T2w -> T1w,foreground Dice,0.440649,0.422196,0.459102,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-cc-x-b2a-anatomix
+Cam-CAN -> BraTS 2023 (L2SAL),,Anatomix + MIND-SSC,T2w -> T1w,foreground Dice,0.460569,0.443763,0.477374,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-cc-x-b2a-anamind
+Cam-CAN -> BraTS 2023 (L2SAL),,MIND-SSC,T2w -> T1w,foreground Dice,0.105079,0.101347,0.108811,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-cc-x-b2a-mind
+Cam-CAN -> BraTS 2023 (L2SAL),DINOv3-L,rCCA-24,T1w -> T2w,foreground Dice,0.673994,0.645751,0.702236,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-cc-x-a2b-dino-rcca
+Cam-CAN -> BraTS 2023 (L2SAL),DINOv3-L,InfoNCE-24,T1w -> T2w,foreground Dice,0.702628,0.680121,0.725135,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-cc-x-a2b-dino-nce
+Cam-CAN -> BraTS 2023 (L2SAL),DINOv3-L,PCA-24,T1w -> T2w,foreground Dice,0.237144,0.204276,0.270011,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-cc-x-a2b-dino-pca
+Cam-CAN -> BraTS 2023 (L2SAL),Curia-B,rCCA-24,T1w -> T2w,foreground Dice,0.702188,0.685305,0.719070,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-cc-x-a2b-cur-rcca
+Cam-CAN -> BraTS 2023 (L2SAL),Curia-B,InfoNCE-24,T1w -> T2w,foreground Dice,0.611320,0.594388,0.628253,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-cc-x-a2b-cur-nce
+Cam-CAN -> BraTS 2023 (L2SAL),Curia-B,PCA-24,T1w -> T2w,foreground Dice,0.195830,0.159309,0.232351,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-cc-x-a2b-cur-pca
+Cam-CAN -> BraTS 2023 (L2SAL),,UAE-24,T1w -> T2w,foreground Dice,0.423610,0.405968,0.441252,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-cc-x-a2b-uae24
+Cam-CAN -> BraTS 2023 (L2SAL),,SegVol-24,T1w -> T2w,foreground Dice,0.177410,0.166299,0.188522,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-cc-x-a2b-segvol24
+Cam-CAN -> BraTS 2023 (L2SAL),,VISTA3D-24,T1w -> T2w,foreground Dice,0.109999,0.099979,0.120018,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-cc-x-a2b-vista3d
+Cam-CAN -> BraTS 2023 (L2SAL),,Anatomix,T1w -> T2w,foreground Dice,0.315066,0.288213,0.341919,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-cc-x-a2b-anatomix
+Cam-CAN -> BraTS 2023 (L2SAL),,Anatomix + MIND-SSC,T1w -> T2w,foreground Dice,0.335748,0.306316,0.365180,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-cc-x-a2b-anamind
+Cam-CAN -> BraTS 2023 (L2SAL),,MIND-SSC,T1w -> T2w,foreground Dice,0.101823,0.096892,0.106755,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-cc-x-a2b-mind
+Cam-CAN -> BraTS 2023 (L2SAL),DINOv3-L,rCCA-24,T1w -> T1w,foreground Dice,0.700658,0.682761,0.718556,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-cc-x-a2a-dino-rcca
+Cam-CAN -> BraTS 2023 (L2SAL),DINOv3-L,InfoNCE-24,T1w -> T1w,foreground Dice,0.729135,0.710412,0.747859,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-cc-x-a2a-dino-nce
+Cam-CAN -> BraTS 2023 (L2SAL),DINOv3-L,PCA-24,T1w -> T1w,foreground Dice,0.753301,0.725813,0.780789,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-cc-x-a2a-dino-pca
+Cam-CAN -> BraTS 2023 (L2SAL),Curia-B,rCCA-24,T1w -> T1w,foreground Dice,0.717112,0.707682,0.726542,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-cc-x-a2a-cur-rcca
+Cam-CAN -> BraTS 2023 (L2SAL),Curia-B,InfoNCE-24,T1w -> T1w,foreground Dice,0.614518,0.596019,0.633018,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-cc-x-a2a-cur-nce
+Cam-CAN -> BraTS 2023 (L2SAL),Curia-B,PCA-24,T1w -> T1w,foreground Dice,0.796488,0.784568,0.808408,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-cc-x-a2a-cur-pca
+Cam-CAN -> BraTS 2023 (L2SAL),,UAE-24,T1w -> T1w,foreground Dice,0.449033,0.430535,0.467531,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-cc-x-a2a-uae24
+Cam-CAN -> BraTS 2023 (L2SAL),,SegVol-24,T1w -> T1w,foreground Dice,0.522553,0.507472,0.537634,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-cc-x-a2a-segvol24
+Cam-CAN -> BraTS 2023 (L2SAL),,VISTA3D-24,T1w -> T1w,foreground Dice,0.421182,0.400051,0.442313,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-cc-x-a2a-vista3d
+Cam-CAN -> BraTS 2023 (L2SAL),,Anatomix,T1w -> T1w,foreground Dice,0.605301,0.586374,0.624228,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-cc-x-a2a-anatomix
+Cam-CAN -> BraTS 2023 (L2SAL),,Anatomix + MIND-SSC,T1w -> T1w,foreground Dice,0.618750,0.603910,0.633590,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-cc-x-a2a-anamind
+Cam-CAN -> BraTS 2023 (L2SAL),,MIND-SSC,T1w -> T1w,foreground Dice,0.102386,0.097765,0.107007,95% t interval,12,Dice (fraction),Figure C.7,lin-brats-cc-x-a2a-mind
+AbdomenMRCT -> AMOS22,Curia-B,rCCA-24,"X-A>B (X- = cross-cohort; linear segmentation model trained on the first modality, tested on the second; A = MR, B = CT)",foreground Dice,0.742188,0.732959,0.751417,95% t interval,266,Dice (fraction),Appendix C.1.3,amos-lin-xa2b-cur-rcca
+AbdomenMRCT,,Anatomix + MIND-SSC,frozen projection and frozen linear segmentation model,D_cross,0.586049,0.499392,0.672706,95% t interval,8,Dice (fraction),Figure 3,pool-abd-cross-anamind
+AbdomenMRCT,,Anatomix,frozen projection and frozen linear segmentation model,D_cross,0.580080,0.497668,0.662492,95% t interval,8,Dice (fraction),Figure 3,pool-abd-cross-anatomix
+AbdomenMRCT,Curia-B,InfoNCE-24,frozen projection and frozen linear segmentation model,D_cross,0.690426,0.659914,0.720937,95% t interval,8,Dice (fraction),Figure 3,pool-abd-cross-cur-nce
+AbdomenMRCT,Curia-B,PCA-24,frozen projection and frozen linear segmentation model,D_cross,0.672126,0.607810,0.736443,95% t interval,8,Dice (fraction),Figure 3; Section 4.1,pool-abd-cross-cur-pca
+AbdomenMRCT,Curia-B,rCCA-24,frozen projection and frozen linear segmentation model,D_cross,0.752242,0.734535,0.769950,95% t interval,8,Dice (fraction),Figure 3; Section 4.1,pool-abd-cross-cur-rcca
+AbdomenMRCT,DINOv3-L,InfoNCE-24,frozen projection and frozen linear segmentation model,D_cross,0.596356,0.546843,0.645869,95% t interval,8,Dice (fraction),Figure 3,pool-abd-cross-dino-nce
+AbdomenMRCT,DINOv3-L,PCA-24,frozen projection and frozen linear segmentation model,D_cross,0.571192,0.462786,0.679599,95% t interval,8,Dice (fraction),Figure 3,pool-abd-cross-dino-pca
+AbdomenMRCT,DINOv3-L,rCCA-24,frozen projection and frozen linear segmentation model,D_cross,0.620794,0.564939,0.676649,95% t interval,8,Dice (fraction),Figure 3,pool-abd-cross-dino-rcca
+AbdomenMRCT,,MIND-SSC,frozen projection and frozen linear segmentation model,D_cross,0.001327,-0.000206,0.002861,95% t interval,8,Dice (fraction),Figure 3,pool-abd-cross-mind
+AbdomenMRCT,,SegVol-24,frozen projection and frozen linear segmentation model,D_cross,0.326511,0.261352,0.391669,95% t interval,8,Dice (fraction),Figure 3; Section 4.1,pool-abd-cross-segvol24
+AbdomenMRCT,,UAE-24,frozen projection and frozen linear segmentation model,D_cross,0.318019,0.271242,0.364796,95% t interval,8,Dice (fraction),Figure 3; Section 4.1,pool-abd-cross-uae24
+AbdomenMRCT,,VISTA3D-24,frozen projection and frozen linear segmentation model,D_cross,0.518186,0.413074,0.623298,95% t interval,8,Dice (fraction),Figure 3; Section 4.1,pool-abd-cross-vista3d
+AbdomenMRCT,,Anatomix + MIND-SSC,frozen projection and frozen linear segmentation model,D_same,0.676443,0.582851,0.770035,95% t interval,8,Dice (fraction),Figure 4,pool-abd-same-anamind
+AbdomenMRCT,,Anatomix,frozen projection and frozen linear segmentation model,D_same,0.674351,0.588429,0.760273,95% t interval,8,Dice (fraction),Figure 4,pool-abd-same-anatomix
+AbdomenMRCT,Curia-B,InfoNCE-24,frozen projection and frozen linear segmentation model,D_same,0.685421,0.639788,0.731054,95% t interval,8,Dice (fraction),Figure 4,pool-abd-same-cur-nce
+AbdomenMRCT,Curia-B,PCA-24,frozen projection and frozen linear segmentation model,D_same,0.714028,0.606759,0.821296,95% t interval,8,Dice (fraction),Figure 4,pool-abd-same-cur-pca
+AbdomenMRCT,Curia-B,rCCA-24,frozen projection and frozen linear segmentation model,D_same,0.734981,0.707152,0.762809,95% t interval,8,Dice (fraction),Figure 4,pool-abd-same-cur-rcca
+AbdomenMRCT,DINOv3-L,InfoNCE-24,frozen projection and frozen linear segmentation model,D_same,0.557992,0.487390,0.628593,95% t interval,8,Dice (fraction),Figure 4,pool-abd-same-dino-nce
+AbdomenMRCT,DINOv3-L,PCA-24,frozen projection and frozen linear segmentation model,D_same,0.708413,0.588981,0.827846,95% t interval,8,Dice (fraction),Figure 4; Section 4.1,pool-abd-same-dino-pca
+AbdomenMRCT,DINOv3-L,rCCA-24,frozen projection and frozen linear segmentation model,D_same,0.576919,0.517297,0.636542,95% t interval,8,Dice (fraction),Figure 4; Section 4.1,pool-abd-same-dino-rcca
+AbdomenMRCT,,MIND-SSC,frozen projection and frozen linear segmentation model,D_same,0.001915,0.000192,0.003639,95% t interval,8,Dice (fraction),Figure 4,pool-abd-same-mind
+AbdomenMRCT,,SegVol-24,frozen projection and frozen linear segmentation model,D_same,0.607049,0.514889,0.699208,95% t interval,8,Dice (fraction),Figure 4,pool-abd-same-segvol24
+AbdomenMRCT,,UAE-24,frozen projection and frozen linear segmentation model,D_same,0.344937,0.285430,0.404444,95% t interval,8,Dice (fraction),Figure 4; Section 4.1,pool-abd-same-uae24
+AbdomenMRCT,,VISTA3D-24,frozen projection and frozen linear segmentation model,D_same,0.760607,0.669328,0.851886,95% t interval,8,Dice (fraction),Figure 4; Section 4.1,pool-abd-same-vista3d
+AbdomenMRCT -> AMOS22,,Anatomix + MIND-SSC,frozen projection and frozen linear segmentation model,D_cross,0.381583,0.358269,0.404682,95% bootstrap,25 MR + 266 CT,Dice (fraction),Figure 3,pool-amos-cross-anamind
+AbdomenMRCT -> AMOS22,,Anatomix,frozen projection and frozen linear segmentation model,D_cross,0.380096,0.356664,0.403111,95% bootstrap,25 MR + 266 CT,Dice (fraction),Figure 3,pool-amos-cross-anatomix
+AbdomenMRCT -> AMOS22,Curia-B,InfoNCE-24,frozen projection and frozen linear segmentation model,D_cross,0.678352,0.659604,0.695178,95% bootstrap,25 MR + 266 CT,Dice (fraction),Figure 3,pool-amos-cross-cur-nce
+AbdomenMRCT -> AMOS22,Curia-B,PCA-24,frozen projection and frozen linear segmentation model,D_cross,0.612624,0.595426,0.629238,95% bootstrap,25 MR + 266 CT,Dice (fraction),Figure 3; Section 4.1,pool-amos-cross-cur-pca
+AbdomenMRCT -> AMOS22,Curia-B,rCCA-24,frozen projection and frozen linear segmentation model,D_cross,0.746591,0.734252,0.758112,95% bootstrap,25 MR + 266 CT,Dice (fraction),Figure 3; Section 4.1,pool-amos-cross-cur-rcca
+AbdomenMRCT -> AMOS22,DINOv3-L,InfoNCE-24,frozen projection and frozen linear segmentation model,D_cross,0.571117,0.553783,0.586393,95% bootstrap,25 MR + 266 CT,Dice (fraction),Figure 3,pool-amos-cross-dino-nce
+AbdomenMRCT -> AMOS22,DINOv3-L,PCA-24,frozen projection and frozen linear segmentation model,D_cross,0.514733,0.494165,0.534264,95% bootstrap,25 MR + 266 CT,Dice (fraction),Figure 3,pool-amos-cross-dino-pca
+AbdomenMRCT -> AMOS22,DINOv3-L,rCCA-24,frozen projection and frozen linear segmentation model,D_cross,0.556853,0.535279,0.575576,95% bootstrap,25 MR + 266 CT,Dice (fraction),Figure 3,pool-amos-cross-dino-rcca
+AbdomenMRCT -> AMOS22,,MIND-SSC,frozen projection and frozen linear segmentation model,D_cross,0.000652,0.000423,0.000936,95% bootstrap,25 MR + 266 CT,Dice (fraction),Figure 3,pool-amos-cross-mind
+AbdomenMRCT -> AMOS22,,SegVol-24,frozen projection and frozen linear segmentation model,D_cross,0.259056,0.244307,0.273161,95% bootstrap,25 MR + 266 CT,Dice (fraction),Figure 3; Section 4.1,pool-amos-cross-segvol24
+AbdomenMRCT -> AMOS22,,UAE-24,frozen projection and frozen linear segmentation model,D_cross,0.305954,0.293966,0.318522,95% bootstrap,25 MR + 266 CT,Dice (fraction),Figure 3; Section 4.1,pool-amos-cross-uae24
+AbdomenMRCT -> AMOS22,,VISTA3D-24,frozen projection and frozen linear segmentation model,D_cross,0.422291,0.399918,0.444953,95% bootstrap,25 MR + 266 CT,Dice (fraction),Figure 3; Section 4.1,pool-amos-cross-vista3d
+AbdomenMRCT -> AMOS22,Curia-B,rCCA-24,frozen projection and frozen linear segmentation model,D_same,0.746221,0.734602,0.756877,95% bootstrap,25 MR + 266 CT,Dice (fraction),Section 4.1,pool-amos-same-cur-rcca
+AbdomenMRCT -> AMOS22,DINOv3-L,PCA-24,frozen projection and frozen linear segmentation model,D_same,0.683154,0.657477,0.707103,95% bootstrap,25 MR + 266 CT,Dice (fraction),Section 4.1,pool-amos-same-dino-pca
+AbdomenMRCT -> AMOS22,DINOv3-L,rCCA-24,frozen projection and frozen linear segmentation model,D_same,0.562764,0.542624,0.579994,95% bootstrap,25 MR + 266 CT,Dice (fraction),Section 4.1,pool-amos-same-dino-rcca
+AbdomenMRCT -> AMOS22,,UAE-24,frozen projection and frozen linear segmentation model,D_same,0.324932,0.311406,0.338881,95% bootstrap,25 MR + 266 CT,Dice (fraction),Section 4.1,pool-amos-same-uae24
+HCP -> BraTS 2023 (L2SAL),,Anatomix + MIND-SSC,frozen projection and frozen linear segmentation model,D_cross,0.318890,0.292666,0.345115,95% t interval,12,Dice (fraction),Figure 3,pool-brats-cross-anamind
+HCP -> BraTS 2023 (L2SAL),,Anatomix,frozen projection and frozen linear segmentation model,D_cross,0.303303,0.277095,0.329511,95% t interval,12,Dice (fraction),Figure 3,pool-brats-cross-anatomix
+HCP -> BraTS 2023 (L2SAL),Curia-B,InfoNCE-24,frozen projection and frozen linear segmentation model,D_cross,0.660423,0.637348,0.683498,95% t interval,12,Dice (fraction),Figure 3,pool-brats-cross-cur-nce
+HCP -> BraTS 2023 (L2SAL),Curia-B,PCA-24,frozen projection and frozen linear segmentation model,D_cross,0.330598,0.307667,0.353529,95% t interval,12,Dice (fraction),Figure 3; Section 4.2,pool-brats-cross-cur-pca
+HCP -> BraTS 2023 (L2SAL),Curia-B,rCCA-24,frozen projection and frozen linear segmentation model,D_cross,0.697588,0.669965,0.725212,95% t interval,12,Dice (fraction),Appendix C.2.4; Figure 3; Section 4.2,pool-brats-cross-cur-rcca
+HCP -> BraTS 2023 (L2SAL),DINOv3-L,InfoNCE-24,frozen projection and frozen linear segmentation model,D_cross,0.720915,0.694057,0.747773,95% t interval,12,Dice (fraction),Figure 3,pool-brats-cross-dino-nce
+HCP -> BraTS 2023 (L2SAL),DINOv3-L,PCA-24,frozen projection and frozen linear segmentation model,D_cross,0.361833,0.338153,0.385514,95% t interval,12,Dice (fraction),Figure 3; Section 4.2,pool-brats-cross-dino-pca
+HCP -> BraTS 2023 (L2SAL),DINOv3-L,rCCA-24,frozen projection and frozen linear segmentation model,D_cross,0.681738,0.649246,0.714231,95% t interval,12,Dice (fraction),Figure 3; Section 4.2,pool-brats-cross-dino-rcca
+HCP -> BraTS 2023 (L2SAL),,MIND-SSC,frozen projection and frozen linear segmentation model,D_cross,0.129660,0.123620,0.135700,95% t interval,12,Dice (fraction),Figure 3,pool-brats-cross-mind
+HCP -> BraTS 2023 (L2SAL),,SegVol-24,frozen projection and frozen linear segmentation model,D_cross,0.167463,0.157434,0.177492,95% t interval,12,Dice (fraction),Figure 3,pool-brats-cross-segvol24
+HCP -> BraTS 2023 (L2SAL),,UAE-24,frozen projection and frozen linear segmentation model,D_cross,0.418162,0.389326,0.446998,95% t interval,12,Dice (fraction),Appendix C.2.4; Figure 3; Section 4.2,pool-brats-cross-uae24
+HCP -> BraTS 2023 (L2SAL),,VISTA3D-24,frozen projection and frozen linear segmentation model,D_cross,0.138245,0.129585,0.146905,95% t interval,12,Dice (fraction),Figure 3,pool-brats-cross-vista3d
+Cam-CAN -> HCP,Curia-B,rCCA-24,frozen projection and frozen linear segmentation model,D_cross,0.632623,0.627620,0.637627,95% t interval,12,Dice (fraction),Section 4.2,pool-cc2hcp-cross-cur-rcca
+Cam-CAN -> HCP,DINOv3-L,rCCA-24,frozen projection and frozen linear segmentation model,D_cross,0.596702,0.579005,0.614398,95% t interval,12,Dice (fraction),Section 4.2,pool-cc2hcp-cross-dino-rcca
+HCP -> HCP,,Anatomix + MIND-SSC,frozen projection and frozen linear segmentation model,D_cross,0.271172,0.264281,0.278064,95% t interval,12,Dice (fraction),Figure 3,pool-hcp-cross-anamind
+HCP -> HCP,,Anatomix,frozen projection and frozen linear segmentation model,D_cross,0.232175,0.224916,0.239434,95% t interval,12,Dice (fraction),Figure 3,pool-hcp-cross-anatomix
+HCP -> HCP,Curia-B,InfoNCE-24,frozen projection and frozen linear segmentation model,D_cross,0.660272,0.649968,0.670576,95% t interval,12,Dice (fraction),Figure 3; Section 4.4,pool-hcp-cross-cur-nce
+HCP -> HCP,Curia-B,PCA-24,frozen projection and frozen linear segmentation model,D_cross,0.212179,0.208061,0.216298,95% t interval,12,Dice (fraction),Figure 3; Section 4.2,pool-hcp-cross-cur-pca
+HCP -> HCP,Curia-B,rCCA-24,frozen projection and frozen linear segmentation model,D_cross,0.686356,0.679602,0.693109,95% t interval,12,Dice (fraction),Appendix C.2.4; Figure 3; Section 4.2; Section 4.4,pool-hcp-cross-cur-rcca
+HCP -> HCP,DINOv3-L,InfoNCE-24,frozen projection and frozen linear segmentation model,D_cross,0.712681,0.707134,0.718228,95% t interval,12,Dice (fraction),Figure 3; Section 4.4,pool-hcp-cross-dino-nce
+HCP -> HCP,DINOv3-L,PCA-24,frozen projection and frozen linear segmentation model,D_cross,0.314505,0.308567,0.320443,95% t interval,12,Dice (fraction),Figure 3; Section 4.2,pool-hcp-cross-dino-pca
+HCP -> HCP,DINOv3-L,rCCA-24,frozen projection and frozen linear segmentation model,D_cross,0.672827,0.666026,0.679628,95% t interval,12,Dice (fraction),Figure 3; Section 4.2; Section 4.4,pool-hcp-cross-dino-rcca
+HCP -> HCP,,MIND-SSC,frozen projection and frozen linear segmentation model,D_cross,0.033212,0.032335,0.034089,95% t interval,12,Dice (fraction),Figure 3,pool-hcp-cross-mind
+HCP -> HCP,,SegVol-24,frozen projection and frozen linear segmentation model,D_cross,0.066072,0.063474,0.068671,95% t interval,12,Dice (fraction),Figure 3,pool-hcp-cross-segvol24
+HCP -> HCP,,UAE-24,frozen projection and frozen linear segmentation model,D_cross,0.378680,0.368806,0.388554,95% t interval,12,Dice (fraction),Appendix C.2.4; Figure 3; Section 4.2,pool-hcp-cross-uae24
+HCP -> HCP,,VISTA3D-24,frozen projection and frozen linear segmentation model,D_cross,0.048220,0.046835,0.049606,95% t interval,12,Dice (fraction),Figure 3,pool-hcp-cross-vista3d
+HCP -> HCP,,Anatomix + MIND-SSC,frozen projection and frozen linear segmentation model,D_same,0.491048,0.479772,0.502324,95% t interval,12,Dice (fraction),Figure 4,pool-hcp-same-anamind
+HCP -> HCP,,Anatomix,frozen projection and frozen linear segmentation model,D_same,0.446249,0.437626,0.454872,95% t interval,12,Dice (fraction),Figure 4,pool-hcp-same-anatomix
+HCP -> HCP,Curia-B,InfoNCE-24,frozen projection and frozen linear segmentation model,D_same,0.661753,0.651277,0.672228,95% t interval,12,Dice (fraction),Figure 4,pool-hcp-same-cur-nce
+HCP -> HCP,Curia-B,PCA-24,frozen projection and frozen linear segmentation model,D_same,0.746248,0.740579,0.751916,95% t interval,12,Dice (fraction),Figure 4; Section 4.2,pool-hcp-same-cur-pca
+HCP -> HCP,Curia-B,rCCA-24,frozen projection and frozen linear segmentation model,D_same,0.691820,0.685097,0.698543,95% t interval,12,Dice (fraction),Figure 4; Section 4.2,pool-hcp-same-cur-rcca
+HCP -> HCP,DINOv3-L,InfoNCE-24,frozen projection and frozen linear segmentation model,D_same,0.717432,0.711648,0.723215,95% t interval,12,Dice (fraction),Figure 4,pool-hcp-same-dino-nce
+HCP -> HCP,DINOv3-L,PCA-24,frozen projection and frozen linear segmentation model,D_same,0.716176,0.708606,0.723747,95% t interval,12,Dice (fraction),Figure 4; Section 4.2,pool-hcp-same-dino-pca
+HCP -> HCP,DINOv3-L,rCCA-24,frozen projection and frozen linear segmentation model,D_same,0.677478,0.670709,0.684247,95% t interval,12,Dice (fraction),Figure 4; Section 4.2,pool-hcp-same-dino-rcca
+HCP -> HCP,,MIND-SSC,frozen projection and frozen linear segmentation model,D_same,0.034817,0.033959,0.035674,95% t interval,12,Dice (fraction),Figure 4,pool-hcp-same-mind
+HCP -> HCP,,SegVol-24,frozen projection and frozen linear segmentation model,D_same,0.458204,0.441959,0.474449,95% t interval,12,Dice (fraction),Figure 4,pool-hcp-same-segvol24
+HCP -> HCP,,UAE-24,frozen projection and frozen linear segmentation model,D_same,0.455690,0.445631,0.465749,95% t interval,12,Dice (fraction),Figure 4,pool-hcp-same-uae24
+HCP -> HCP,,VISTA3D-24,frozen projection and frozen linear segmentation model,D_same,0.235827,0.227455,0.244200,95% t interval,12,Dice (fraction),Figure 4,pool-hcp-same-vista3d
+HCP -> Cam-CAN,Curia-B,PCA-24,frozen projection and frozen linear segmentation model,D_cross,0.205875,0.198144,0.213606,95% t interval,12,Dice (fraction),Section 4.2,pool-hcp2cc-cross-cur-pca
+HCP -> Cam-CAN,Curia-B,rCCA-24,frozen projection and frozen linear segmentation model,D_cross,0.635971,0.616016,0.655925,95% t interval,12,Dice (fraction),Section 4.2,pool-hcp2cc-cross-cur-rcca
+HCP -> Cam-CAN,DINOv3-L,PCA-24,frozen projection and frozen linear segmentation model,D_cross,0.281269,0.265790,0.296747,95% t interval,12,Dice (fraction),Section 4.2,pool-hcp2cc-cross-dino-pca
+HCP -> Cam-CAN,DINOv3-L,rCCA-24,frozen projection and frozen linear segmentation model,D_cross,0.605032,0.572097,0.637967,95% t interval,12,Dice (fraction),Section 4.2,pool-hcp2cc-cross-dino-rcca
+AbdomenMRCT -> AMOS22 (MR-tested subjects),,SegVol-24,MR -> MR; subjects outside SegVol's released AMOS collection,foreground Dice,0.494494,0.430631,0.558357,95% t interval,13,Dice (fraction),Appendix B.6,lin-amos-allmr-x-a2a-segvolout-segvol24
+AbdomenMRCT -> AMOS22 (MR-tested subjects),,SegVol-24,CT -> MR; subjects outside SegVol's released AMOS collection,foreground Dice,0.197053,0.145838,0.248269,95% t interval,13,Dice (fraction),Appendix B.6,lin-amos-allmr-x-b2a-segvolout-segvol24
+AbdomenMRCT -> AMOS22 (CT-tested subjects),,SegVol-24,MR -> CT; subjects outside SegVol's released AMOS collection,foreground Dice,0.319300,0.308090,0.330510,95% t interval,82,Dice (fraction),Appendix B.6,lin-amos-allct-x-a2b-segvolout-segvol24
+AbdomenMRCT -> AMOS22 (CT-tested subjects),,SegVol-24,CT -> CT; subjects outside SegVol's released AMOS collection,foreground Dice,0.568554,0.534955,0.602153,95% t interval,82,Dice (fraction),Appendix B.6,lin-amos-allct-x-b2b-segvolout-segvol24

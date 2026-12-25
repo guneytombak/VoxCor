@@ -1,0 +1,32 @@
+# Further encoders, SAM 3 and V-JEPA 2.1 (Figure C.12): rCCA-24, G medmean, untransformed target; the other encoders of the figure are in the main configuration.
+__output_dir__: "./outputs/landmark/encoders/afids_hcp"
+
+__otherwise__:
+    dataset:
+        name: "afids_hcp"
+        split: "test"
+    categories: [G]
+    levels: [untransformed]
+    statistics: [medmean]
+    unit: "subject_pair_block"
+    strata: "__none__"
+    bootstrap:
+        draws: 10000
+        seed: 20260917
+    device: "cuda"
+
+sam3_rcca24:
+    descriptor:
+        name: "voxcor"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "sam3"
+        projection: "./outputs/fitting/afids_hcp/sam3_rcca24/projection.pt"
+
+vjepa21_rcca24:
+    descriptor:
+        name: "voxcor"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "vjepa21"
+        projection: "./outputs/fitting/afids_hcp/vjepa21_rcca24/projection.pt"

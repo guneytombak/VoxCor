@@ -1,0 +1,11 @@
+# BraTS 2023, the twelve L2SAL subjects: 272 x 256 x 256 voxels at 0.7 mm. T1w is the
+# pre-contrast scan (t1n), T2w is t2w.
+# labels: the manually corrected L2SAL labels; synthseg: the SynthSeg labels of the same volume.
+root: "data/brats2023_l2sal"
+split: "splits/brats2023_l2sal.csv"
+volume: "volumes/{case_id}_{modality}.nii.gz"
+labels: "labels/{case_id}.nii.gz"
+synthseg: "synthseg/{case_id}.nii.gz"
+modalities: ["T1w", "T2w"]
+axcodes: "ALS"             # array axes increase toward anterior, left, superior
+spacing: 0.7

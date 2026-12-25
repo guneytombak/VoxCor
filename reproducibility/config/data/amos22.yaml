@@ -1,0 +1,9 @@
+# AMOS22: resampled to 2 mm and cropped to 192 x 160 x 192 voxels. MR volumes bias-corrected.
+root: "data/amos22"
+split: "splits/amos22.csv"
+volume: "volumes/{case_id}.nii.gz"
+labels: "labels/{case_id}.nii.gz"
+landmarks: "../landmarks/amos22_landmarks.csv"
+modalities: ["MR", "CT"]
+axcodes: "RAS"             # array axes increase toward right, anterior, superior
+spacing: 2.0

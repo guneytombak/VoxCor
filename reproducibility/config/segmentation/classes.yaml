@@ -1,0 +1,52 @@
+# Classes of the linear layers, in the order of their index, with the label value of each class in every label map.
+# Label values that are not listed are background.
+
+abdomen:                   # AbdomenMRCT (Learn2Reg labels) and AMOS22 (its 15-organ labels)
+  - {name: background, abdomenmrct: 0, amos22: 0}
+  - {name: liver, abdomenmrct: 1, amos22: 6}
+  - {name: spleen, abdomenmrct: 2, amos22: 1}
+  - {name: right kidney, abdomenmrct: 3, amos22: 2}
+  - {name: left kidney, abdomenmrct: 4, amos22: 3}
+
+# The 32 SynthSeg structures of HCP and Cam-CAN. On BraTS 2023 (L2SAL subset) a prediction is mapped to the L2SAL
+# class that holds most voxels of the structure. The ventral diencephalon has no majority class: its voxels are left
+# out of every score, and a voxel predicted as ventral diencephalon counts as wrong.
+brain:
+  - {name: background, synthseg: 0, l2sal: background}
+  - {name: left cerebral white matter, synthseg: 2, l2sal: white matter}
+  - {name: left cerebral cortex, synthseg: 3, l2sal: cortical gray matter}
+  - {name: left lateral ventricle, synthseg: 4, l2sal: ventricles}
+  - {name: left inferior lateral ventricle, synthseg: 5, l2sal: ventricles}
+  - {name: left cerebellum white matter, synthseg: 7, l2sal: cerebellum}
+  - {name: left cerebellum cortex, synthseg: 8, l2sal: cerebellum}
+  - {name: left thalamus, synthseg: 10, l2sal: deep gray matter}
+  - {name: left caudate, synthseg: 11, l2sal: deep gray matter}
+  - {name: left putamen, synthseg: 12, l2sal: deep gray matter}
+  - {name: left pallidum, synthseg: 13, l2sal: white matter}
+  - {name: third ventricle, synthseg: 14, l2sal: ventricles}
+  - {name: fourth ventricle, synthseg: 15, l2sal: ventricles}
+  - {name: brainstem, synthseg: 16, l2sal: brain stem}
+  - {name: left hippocampus, synthseg: 17, l2sal: cortical gray matter}
+  - {name: left amygdala, synthseg: 18, l2sal: cortical gray matter}
+  - {name: cerebrospinal fluid, synthseg: 24, l2sal: background}
+  - {name: left accumbens area, synthseg: 26, l2sal: deep gray matter}
+  - {name: left ventral diencephalon, synthseg: 28, l2sal: __none__}
+  - {name: right cerebral white matter, synthseg: 41, l2sal: white matter}
+  - {name: right cerebral cortex, synthseg: 42, l2sal: cortical gray matter}
+  - {name: right lateral ventricle, synthseg: 43, l2sal: ventricles}
+  - {name: right inferior lateral ventricle, synthseg: 44, l2sal: ventricles}
+  - {name: right cerebellum white matter, synthseg: 46, l2sal: cerebellum}
+  - {name: right cerebellum cortex, synthseg: 47, l2sal: cerebellum}
+  - {name: right thalamus, synthseg: 49, l2sal: deep gray matter}
+  - {name: right caudate, synthseg: 50, l2sal: deep gray matter}
+  - {name: right putamen, synthseg: 51, l2sal: deep gray matter}
+  - {name: right pallidum, synthseg: 52, l2sal: white matter}
+  - {name: right hippocampus, synthseg: 53, l2sal: cortical gray matter}
+  - {name: right amygdala, synthseg: 54, l2sal: cortical gray matter}
+  - {name: right accumbens area, synthseg: 58, l2sal: deep gray matter}
+  - {name: right ventral diencephalon, synthseg: 60, l2sal: __none__}
+
+l2sal:                     # the L2SAL label values 0 to 7; the lesion is not scored
+  classes: [background, cortical gray matter, deep gray matter, white matter, lesion, ventricles, cerebellum,
+            brain stem]
+  excluded: lesion

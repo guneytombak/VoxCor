@@ -1,0 +1,87 @@
+cohort,encoder,method,setting,metric,value,ci_low,ci_high,interval,n,unit,shown_in,selection_id
+AFIDs-HCP,DINOv3-L,rCCA-24,landmark localization; DM; original images,medmean,2.396132,2.302278,2.560728,95% bootstrap,10,mm,Figure C.13,blank-afidsh-dm-dino-rr
+AFIDs-HCP,DINOv3-L,rCCA-24,landmark localization; DS; original images,medmean,4.544456,4.243190,5.106874,95% bootstrap,10,mm,Figure C.13,blank-afidsh-ds-dino-rr
+AFIDs-HCP,DINOv3-L,rCCA-24,landmark localization; G; original images,medmean,4.622351,4.382995,5.218088,95% bootstrap,10,mm,Appendix C.5.2; Figure C.13; Section 4.4,blank-afidsh-g-dino-rr
+AFIDs-HCP,DINOv3-L,rCCA-24,landmark localization; SC; original images,medmean,0.786255,0.762485,0.805294,95% bootstrap,10,mm,Figure C.13,blank-afidsh-sc-dino-rr
+AFIDs-HCP,DINOv3-L,rCCA-24,landmark localization; DM; blank images (query and target),medmean,3.779920,3.747900,3.818939,95% bootstrap,10,mm,Figure C.13,blank-afidsh-dm-dino-rb
+AFIDs-HCP,DINOv3-L,rCCA-24,landmark localization; DS; blank images (query and target),medmean,4.955260,4.450627,5.499769,95% bootstrap,10,mm,Figure C.13,blank-afidsh-ds-dino-rb
+AFIDs-HCP,DINOv3-L,rCCA-24,landmark localization; G; blank images (query and target),medmean,6.021301,5.647055,6.459928,95% bootstrap,10,mm,Appendix C.5.2; Figure C.13; Section 4.4,blank-afidsh-g-dino-rb
+AFIDs-HCP,DINOv3-L,rCCA-24,landmark localization; SC; blank images (query and target),medmean,1.835105,1.751731,1.905011,95% bootstrap,10,mm,Figure C.13,blank-afidsh-sc-dino-rb
+AFIDs-HCP,,identity reference,landmark localization; DM,medmean,0.000000,,,,10,mm,Figure C.13,blank-afidsh-dm-identity
+AFIDs-HCP,,identity reference,landmark localization; DS,medmean,4.652693,,,,10,mm,Figure C.13,blank-afidsh-ds-identity
+AFIDs-HCP,,identity reference,landmark localization; G,medmean,4.652693,,,,10,mm,Appendix C.5.2; Figure C.13; Section 4.4,blank-afidsh-g-identity
+AFIDs-HCP,,identity reference,landmark localization; SC,medmean,0.000000,,,,10,mm,Figure C.13,blank-afidsh-sc-identity
+AFIDs-HCP,Curia-B,rCCA-24,landmark localization; DM; original images,medmean,1.528015,1.493055,1.570747,95% bootstrap,10,mm,Figure C.13,blank-afidsh-dm-cur-rr
+AFIDs-HCP,Curia-B,rCCA-24,landmark localization; DS; original images,medmean,4.054066,3.648640,4.457762,95% bootstrap,10,mm,Figure C.13,blank-afidsh-ds-cur-rr
+AFIDs-HCP,Curia-B,rCCA-24,landmark localization; G; original images,medmean,4.172857,3.794225,4.580549,95% bootstrap,10,mm,Appendix C.5.2; Figure C.13; Section 4.4,blank-afidsh-g-cur-rr
+AFIDs-HCP,Curia-B,rCCA-24,landmark localization; SC; original images,medmean,0.758663,0.739739,0.785672,95% bootstrap,10,mm,Figure C.13,blank-afidsh-sc-cur-rr
+AFIDs-HCP,Curia-B,rCCA-24,landmark localization; DM; blank images (query and target),medmean,1.835905,1.751835,1.907065,95% bootstrap,10,mm,Figure C.13,blank-afidsh-dm-cur-rb
+AFIDs-HCP,Curia-B,rCCA-24,landmark localization; DS; blank images (query and target),medmean,4.955260,4.450627,5.499769,95% bootstrap,10,mm,Figure C.13,blank-afidsh-ds-cur-rb
+AFIDs-HCP,Curia-B,rCCA-24,landmark localization; G; blank images (query and target),medmean,4.955260,4.450565,5.498794,95% bootstrap,10,mm,Appendix C.5.2; Figure C.13; Section 4.4,blank-afidsh-g-cur-rb
+AFIDs-HCP,Curia-B,rCCA-24,landmark localization; SC; blank images (query and target),medmean,1.835105,1.751731,1.905011,95% bootstrap,10,mm,Figure C.13,blank-afidsh-sc-cur-rb
+AbdomenMRCT,DINOv3-L,rCCA-24,landmark localization; DM; original images,medmean,22.921267,18.871235,29.257932,95% bootstrap,8,mm,Figure C.13,blank-abd-dm-dino-rr
+AbdomenMRCT,DINOv3-L,rCCA-24,landmark localization; DS; original images,medmean,30.275544,28.293391,32.560722,95% bootstrap,8,mm,Figure C.13,blank-abd-ds-dino-rr
+AbdomenMRCT,DINOv3-L,rCCA-24,landmark localization; G; original images,medmean,30.260045,27.543640,33.215506,95% bootstrap,8,mm,Appendix C.5.2; Figure C.13; Section 4.4,blank-abd-g-dino-rr
+AbdomenMRCT,DINOv3-L,rCCA-24,landmark localization; SC; original images,medmean,2.190106,2.128936,2.257340,95% bootstrap,8,mm,Figure C.13,blank-abd-sc-dino-rr
+AbdomenMRCT,DINOv3-L,rCCA-24,landmark localization; DM; blank images (query and target),medmean,38.574966,32.820612,46.370339,95% bootstrap,8,mm,Figure C.13,blank-abd-dm-dino-rb
+AbdomenMRCT,DINOv3-L,rCCA-24,landmark localization; DS; blank images (query and target),medmean,39.507893,36.216624,43.769892,95% bootstrap,8,mm,Figure C.13,blank-abd-ds-dino-rb
+AbdomenMRCT,DINOv3-L,rCCA-24,landmark localization; G; blank images (query and target),medmean,43.629187,40.612160,46.701786,95% bootstrap,8,mm,Appendix C.5.2; Figure C.13; Section 4.4,blank-abd-g-dino-rb
+AbdomenMRCT,DINOv3-L,rCCA-24,landmark localization; SC; blank images (query and target),medmean,3.967356,3.693070,4.219822,95% bootstrap,8,mm,Figure C.13,blank-abd-sc-dino-rb
+AbdomenMRCT,,identity reference,landmark localization; DM,medmean,32.567921,,,,8,mm,Figure C.13,blank-abd-dm-identity
+AbdomenMRCT,,identity reference,landmark localization; DS,medmean,39.159486,,,,8,mm,Figure C.13,blank-abd-ds-identity
+AbdomenMRCT,,identity reference,landmark localization; G,medmean,42.093855,,,,8,mm,Figure C.13,blank-abd-g-identity
+AbdomenMRCT,,identity reference,landmark localization; SC,medmean,0.000000,,,,8,mm,Figure C.13,blank-abd-sc-identity
+AbdomenMRCT,Curia-B,rCCA-24,landmark localization; DM; original images,medmean,19.057786,15.721647,22.772771,95% bootstrap,8,mm,Figure C.13,blank-abd-dm-cur-rr
+AbdomenMRCT,Curia-B,rCCA-24,landmark localization; DS; original images,medmean,21.914537,20.137653,24.224542,95% bootstrap,8,mm,Figure C.13,blank-abd-ds-cur-rr
+AbdomenMRCT,Curia-B,rCCA-24,landmark localization; G; original images,medmean,23.572986,21.532524,25.881637,95% bootstrap,8,mm,Appendix C.5.2; Figure C.13; Section 4.4,blank-abd-g-cur-rr
+AbdomenMRCT,Curia-B,rCCA-24,landmark localization; SC; original images,medmean,2.125403,2.083543,2.202490,95% bootstrap,8,mm,Figure C.13,blank-abd-sc-cur-rr
+AbdomenMRCT,Curia-B,rCCA-24,landmark localization; DM; blank images (query and target),medmean,38.994447,35.202988,42.722863,95% bootstrap,8,mm,Figure C.13,blank-abd-dm-cur-rb
+AbdomenMRCT,Curia-B,rCCA-24,landmark localization; DS; blank images (query and target),medmean,39.507893,36.216624,43.769892,95% bootstrap,8,mm,Figure C.13,blank-abd-ds-cur-rb
+AbdomenMRCT,Curia-B,rCCA-24,landmark localization; G; blank images (query and target),medmean,43.713541,41.602136,47.803887,95% bootstrap,8,mm,Appendix C.5.2; Figure C.13; Section 4.4,blank-abd-g-cur-rb
+AbdomenMRCT,Curia-B,rCCA-24,landmark localization; SC; blank images (query and target),medmean,3.967356,3.693070,4.219822,95% bootstrap,8,mm,Figure C.13,blank-abd-sc-cur-rb
+HCP,DINOv3-L,rCCA-24,linear segmentation; T1w -> T1w; original input,foreground Dice,0.676216,0.669705,0.682728,95% t interval,12,Dice (fraction),Figure C.13,blank-seg-hcp-dino-a2a-rr
+HCP,DINOv3-L,rCCA-24,linear segmentation; T1w -> T2w; original input,foreground Dice,0.672955,0.665946,0.679964,95% t interval,12,Dice (fraction),Figure C.13,blank-seg-hcp-dino-a2b-rr
+HCP,DINOv3-L,rCCA-24,linear segmentation; T2w -> T1w; original input,foreground Dice,0.672699,0.665663,0.679735,95% t interval,12,Dice (fraction),Figure C.13,blank-seg-hcp-dino-b2a-rr
+HCP,DINOv3-L,rCCA-24,linear segmentation; T2w -> T2w; original input,foreground Dice,0.678740,0.671609,0.685872,95% t interval,12,Dice (fraction),Figure C.13,blank-seg-hcp-dino-b2b-rr
+HCP,DINOv3-L,rCCA-24,"linear segmentation; T1w -> T1w; blank input, unchanged linear segmentation model",foreground Dice,0.001496,0.001036,0.001956,95% t interval,12,Dice (fraction),Figure C.13,blank-seg-hcp-dino-a2a-rbfixed
+HCP,DINOv3-L,rCCA-24,"linear segmentation; T1w -> T2w; blank input, unchanged linear segmentation model",foreground Dice,0.002147,0.001485,0.002809,95% t interval,12,Dice (fraction),Figure C.13,blank-seg-hcp-dino-a2b-rbfixed
+HCP,DINOv3-L,rCCA-24,"linear segmentation; T2w -> T1w; blank input, unchanged linear segmentation model",foreground Dice,0.001917,0.001464,0.002369,95% t interval,12,Dice (fraction),Figure C.13,blank-seg-hcp-dino-b2a-rbfixed
+HCP,DINOv3-L,rCCA-24,"linear segmentation; T2w -> T2w; blank input, unchanged linear segmentation model",foreground Dice,0.002627,0.002047,0.003207,95% t interval,12,Dice (fraction),Figure C.13,blank-seg-hcp-dino-b2b-rbfixed
+HCP,Curia-B,rCCA-24,linear segmentation; T1w -> T1w; original input,foreground Dice,0.695535,0.688507,0.702563,95% t interval,12,Dice (fraction),Figure C.13,blank-seg-hcp-cur-a2a-rr
+HCP,Curia-B,rCCA-24,linear segmentation; T1w -> T2w; original input,foreground Dice,0.685530,0.677830,0.693231,95% t interval,12,Dice (fraction),Figure C.13,blank-seg-hcp-cur-a2b-rr
+HCP,Curia-B,rCCA-24,linear segmentation; T2w -> T1w; original input,foreground Dice,0.687181,0.680947,0.693414,95% t interval,12,Dice (fraction),Figure C.13,blank-seg-hcp-cur-b2a-rr
+HCP,Curia-B,rCCA-24,linear segmentation; T2w -> T2w; original input,foreground Dice,0.688105,0.681406,0.694804,95% t interval,12,Dice (fraction),Figure C.13,blank-seg-hcp-cur-b2b-rr
+HCP,Curia-B,rCCA-24,"linear segmentation; T1w -> T1w; blank input, unchanged linear segmentation model",foreground Dice,0.000000,0.000000,0.000000,95% t interval,12,Dice (fraction),Figure C.13,blank-seg-hcp-cur-a2a-rbfixed
+HCP,Curia-B,rCCA-24,"linear segmentation; T1w -> T2w; blank input, unchanged linear segmentation model",foreground Dice,0.000000,0.000000,0.000000,95% t interval,12,Dice (fraction),Figure C.13,blank-seg-hcp-cur-a2b-rbfixed
+HCP,Curia-B,rCCA-24,"linear segmentation; T2w -> T1w; blank input, unchanged linear segmentation model",foreground Dice,0.000000,0.000000,0.000000,95% t interval,12,Dice (fraction),Figure C.13,blank-seg-hcp-cur-b2a-rbfixed
+HCP,Curia-B,rCCA-24,"linear segmentation; T2w -> T2w; blank input, unchanged linear segmentation model",foreground Dice,0.000000,0.000000,0.000000,95% t interval,12,Dice (fraction),Figure C.13,blank-seg-hcp-cur-b2b-rbfixed
+AbdomenMRCT,DINOv3-L,rCCA-24,linear segmentation; MR -> MR; original input,foreground Dice,0.574363,0.497866,0.650861,95% t interval,8,Dice (fraction),Figure C.13,blank-seg-abd-dino-a2a-rr
+AbdomenMRCT,DINOv3-L,rCCA-24,linear segmentation; MR -> CT; original input,foreground Dice,0.636496,0.569579,0.703412,95% t interval,8,Dice (fraction),Figure C.13,blank-seg-abd-dino-a2b-rr
+AbdomenMRCT,DINOv3-L,rCCA-24,linear segmentation; CT -> MR; original input,foreground Dice,0.605093,0.482732,0.727453,95% t interval,8,Dice (fraction),Figure C.13,blank-seg-abd-dino-b2a-rr
+AbdomenMRCT,DINOv3-L,rCCA-24,linear segmentation; CT -> CT; original input,foreground Dice,0.579475,0.483857,0.675093,95% t interval,8,Dice (fraction),Figure C.13,blank-seg-abd-dino-b2b-rr
+AbdomenMRCT,DINOv3-L,rCCA-24,"linear segmentation; MR -> MR; blank input, unchanged linear segmentation model",foreground Dice,0.000000,0.000000,0.000000,95% t interval,8,Dice (fraction),Figure C.13,blank-seg-abd-dino-a2a-rbfixed
+AbdomenMRCT,DINOv3-L,rCCA-24,"linear segmentation; MR -> CT; blank input, unchanged linear segmentation model",foreground Dice,0.000000,0.000000,0.000000,95% t interval,8,Dice (fraction),Figure C.13,blank-seg-abd-dino-a2b-rbfixed
+AbdomenMRCT,DINOv3-L,rCCA-24,"linear segmentation; CT -> MR; blank input, unchanged linear segmentation model",foreground Dice,0.007845,-0.010452,0.026143,95% t interval,8,Dice (fraction),Figure C.13,blank-seg-abd-dino-b2a-rbfixed
+AbdomenMRCT,DINOv3-L,rCCA-24,"linear segmentation; CT -> CT; blank input, unchanged linear segmentation model",foreground Dice,0.000000,0.000000,0.000000,95% t interval,8,Dice (fraction),Figure C.13,blank-seg-abd-dino-b2b-rbfixed
+AbdomenMRCT,Curia-B,rCCA-24,linear segmentation; MR -> MR; original input,foreground Dice,0.683846,0.637362,0.730330,95% t interval,8,Dice (fraction),Figure C.13,blank-seg-abd-cur-a2a-rr
+AbdomenMRCT,Curia-B,rCCA-24,linear segmentation; MR -> CT; original input,foreground Dice,0.781871,0.745717,0.818025,95% t interval,8,Dice (fraction),Figure C.13,blank-seg-abd-cur-a2b-rr
+AbdomenMRCT,Curia-B,rCCA-24,linear segmentation; CT -> MR; original input,foreground Dice,0.722614,0.682866,0.762362,95% t interval,8,Dice (fraction),Figure C.13,blank-seg-abd-cur-b2a-rr
+AbdomenMRCT,Curia-B,rCCA-24,linear segmentation; CT -> CT; original input,foreground Dice,0.786116,0.753258,0.818973,95% t interval,8,Dice (fraction),Figure C.13,blank-seg-abd-cur-b2b-rr
+AbdomenMRCT,Curia-B,rCCA-24,"linear segmentation; MR -> MR; blank input, unchanged linear segmentation model",foreground Dice,0.000000,0.000000,0.000000,95% t interval,8,Dice (fraction),Figure C.13,blank-seg-abd-cur-a2a-rbfixed
+AbdomenMRCT,Curia-B,rCCA-24,"linear segmentation; MR -> CT; blank input, unchanged linear segmentation model",foreground Dice,0.000000,0.000000,0.000000,95% t interval,8,Dice (fraction),Figure C.13,blank-seg-abd-cur-a2b-rbfixed
+AbdomenMRCT,Curia-B,rCCA-24,"linear segmentation; CT -> MR; blank input, unchanged linear segmentation model",foreground Dice,0.000000,0.000000,0.000000,95% t interval,8,Dice (fraction),Figure C.13,blank-seg-abd-cur-b2a-rbfixed
+AbdomenMRCT,Curia-B,rCCA-24,"linear segmentation; CT -> CT; blank input, unchanged linear segmentation model",foreground Dice,0.000000,0.000000,0.000000,95% t interval,8,Dice (fraction),Figure C.13,blank-seg-abd-cur-b2b-rbfixed
+AbdomenMRCT,DINOv3-L,rCCA-24,"linear segmentation; CT -> MR; blank input, unchanged linear segmentation model","foreground Dice, largest with blank input over every direction and both encoders",0.007845,-0.010452,0.026143,95% t interval,8,Dice (fraction),Appendix C.5.2; Section 4.4,blank-seg-rbfixed-max
+AbdomenMRCT,DINOv3-L,rCCA-24,linear segmentation; MR -> MR; original input,"foreground Dice, smallest with original input over every direction and both encoders",0.574363,0.497866,0.650861,95% t interval,8,Dice (fraction),Appendix C.5.2; Section 4.4,blank-seg-rr-min
+AbdomenMRCT,Curia-B,rCCA-24,landmark localization; blank images (query and target); G,"medmean, centroid over the tied voxels",43.455393,,,,8,mm,Figure C.13,blank-abd-g-cur-rb-tiecentroid
+AbdomenMRCT,Curia-B,rCCA-24,landmark localization; blank images (query and target); G,"medmean, maximum over the tied voxels",45.942706,,,,8,mm,Figure C.13,blank-abd-g-cur-rb-tiemax
+AbdomenMRCT,Curia-B,rCCA-24,landmark localization; blank images (query and target); G,"medmean, minimum over the tied voxels",41.094559,,,,8,mm,Appendix C.5.2; Figure C.13,blank-abd-g-cur-rb-tiemin
+AbdomenMRCT,DINOv3-L,rCCA-24,landmark localization; blank images (query and target); G,"medmean, centroid over the tied voxels",43.418952,,,,8,mm,Figure C.13,blank-abd-g-dino-rb-tiecentroid
+AbdomenMRCT,DINOv3-L,rCCA-24,landmark localization; blank images (query and target); G,"medmean, maximum over the tied voxels",45.632852,,,,8,mm,Figure C.13,blank-abd-g-dino-rb-tiemax
+AbdomenMRCT,DINOv3-L,rCCA-24,landmark localization; blank images (query and target); G,"medmean, minimum over the tied voxels",41.152542,,,,8,mm,Appendix C.5.2; Figure C.13,blank-abd-g-dino-rb-tiemin
+AFIDs-HCP,Curia-B,rCCA-24,landmark localization; blank images (query and target); G,"medmean, centroid over the tied voxels",4.832440,,,,10,mm,Figure C.13,blank-afidsh-g-cur-rb-tiecentroid
+AFIDs-HCP,Curia-B,rCCA-24,landmark localization; blank images (query and target); G,"medmean, maximum over the tied voxels",6.183393,,,,10,mm,Figure C.13,blank-afidsh-g-cur-rb-tiemax
+AFIDs-HCP,Curia-B,rCCA-24,landmark localization; blank images (query and target); G,"medmean, minimum over the tied voxels",3.645443,,,,10,mm,Figure C.13,blank-afidsh-g-cur-rb-tiemin
+AFIDs-HCP,DINOv3-L,rCCA-24,landmark localization; blank images (query and target); G,"medmean, centroid over the tied voxels",5.891549,,,,10,mm,Figure C.13,blank-afidsh-g-dino-rb-tiecentroid
+AFIDs-HCP,DINOv3-L,rCCA-24,landmark localization; blank images (query and target); G,"medmean, maximum over the tied voxels",7.163656,,,,10,mm,Figure C.13,blank-afidsh-g-dino-rb-tiemax
+AFIDs-HCP,DINOv3-L,rCCA-24,landmark localization; blank images (query and target); G,"medmean, minimum over the tied voxels",4.723224,,,,10,mm,Figure C.13,blank-afidsh-g-dino-rb-tiemin

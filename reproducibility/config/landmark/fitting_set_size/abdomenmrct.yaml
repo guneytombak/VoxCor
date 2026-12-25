@@ -1,0 +1,160 @@
+# Fitting-set size (Figure C.11): rCCA-24 fitted on subsets of 2, 4 and 6 fitting pairs (A-D and their unions; 8 pairs is the main rCCA-24 entry). The mean over the four subsets of one size is the arithmetic mean of their medmeans.
+__output_dir__: "./outputs/landmark/fitting_set_size/abdomenmrct"
+
+__otherwise__:
+    dataset:
+        name: "abdomenmrct"
+        split: "test"
+    categories: [DM, G]
+    levels: [untransformed]
+    statistics: [medmean]
+    unit: "query_subject"
+    strata: "__none__"
+    bootstrap:
+        draws: 10000
+        seed: 20260917
+    device: "cuda"
+
+curia_rcca24_pairs2_s1:
+    descriptor:
+        name: "voxcor"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/abdomenmrct/curia_rcca24_pairs2_s1/projection.pt"
+
+curia_rcca24_pairs2_s2:
+    descriptor:
+        name: "voxcor"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/abdomenmrct/curia_rcca24_pairs2_s2/projection.pt"
+
+curia_rcca24_pairs2_s3:
+    descriptor:
+        name: "voxcor"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/abdomenmrct/curia_rcca24_pairs2_s3/projection.pt"
+
+curia_rcca24_pairs2_s4:
+    descriptor:
+        name: "voxcor"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/abdomenmrct/curia_rcca24_pairs2_s4/projection.pt"
+
+curia_rcca24_pairs4_s1:
+    descriptor:
+        name: "voxcor"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/abdomenmrct/curia_rcca24_pairs4_s1/projection.pt"
+
+curia_rcca24_pairs4_s2:
+    descriptor:
+        name: "voxcor"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/abdomenmrct/curia_rcca24_pairs4_s2/projection.pt"
+
+curia_rcca24_pairs4_s3:
+    descriptor:
+        name: "voxcor"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/abdomenmrct/curia_rcca24_pairs4_s3/projection.pt"
+
+curia_rcca24_pairs4_s4:
+    descriptor:
+        name: "voxcor"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/abdomenmrct/curia_rcca24_pairs4_s4/projection.pt"
+
+curia_rcca24_pairs6_s1:
+    descriptor:
+        name: "voxcor"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/abdomenmrct/curia_rcca24_pairs6_s1/projection.pt"
+
+curia_rcca24_pairs6_s2:
+    descriptor:
+        name: "voxcor"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/abdomenmrct/curia_rcca24_pairs6_s2/projection.pt"
+
+curia_rcca24_pairs6_s3:
+    descriptor:
+        name: "voxcor"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/abdomenmrct/curia_rcca24_pairs6_s3/projection.pt"
+
+curia_rcca24_pairs6_s4:
+    descriptor:
+        name: "voxcor"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/abdomenmrct/curia_rcca24_pairs6_s4/projection.pt"
+
+dinov3_rcca24_pairs2_s1:
+    descriptor:
+        name: "voxcor"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/abdomenmrct/dinov3_rcca24_pairs2_s1/projection.pt"
+
+dinov3_rcca24_pairs2_s2:
+    descriptor:
+        name: "voxcor"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/abdomenmrct/dinov3_rcca24_pairs2_s2/projection.pt"
+
+dinov3_rcca24_pairs2_s3:
+    descriptor:
+        name: "voxcor"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/abdomenmrct/dinov3_rcca24_pairs2_s3/projection.pt"
+
+dinov3_rcca24_pairs2_s4:
+    descriptor:
+        name: "voxcor"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/abdomenmrct/dinov3_rcca24_pairs2_s4/projection.pt"
+
+dinov3_rcca24_pairs4_s1:
+    descriptor:
+        name: "voxcor"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/abdomenmrct/dinov3_rcca24_pairs4_s1/projection.pt"
+
+dinov3_rcca24_pairs4_s2:
+    descriptor:
+        name: "voxcor"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/abdomenmrct/dinov3_rcca24_pairs4_s2/projection.pt"
+
+dinov3_rcca24_pairs4_s3:
+    descriptor:
+        name: "voxcor"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/abdomenmrct/dinov3_rcca24_pairs4_s3/projection.pt"
+
+dinov3_rcca24_pairs4_s4:
+    descriptor:
+        name: "voxcor"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/abdomenmrct/dinov3_rcca24_pairs4_s4/projection.pt"
+
+dinov3_rcca24_pairs6_s1:
+    descriptor:
+        name: "voxcor"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/abdomenmrct/dinov3_rcca24_pairs6_s1/projection.pt"
+
+dinov3_rcca24_pairs6_s2:
+    descriptor:
+        name: "voxcor"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/abdomenmrct/dinov3_rcca24_pairs6_s2/projection.pt"
+
+dinov3_rcca24_pairs6_s3:
+    descriptor:
+        name: "voxcor"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/abdomenmrct/dinov3_rcca24_pairs6_s3/projection.pt"
+
+dinov3_rcca24_pairs6_s4:
+    descriptor:
+        name: "voxcor"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/abdomenmrct/dinov3_rcca24_pairs6_s4/projection.pt"

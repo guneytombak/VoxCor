@@ -1,0 +1,16 @@
+# The same registration (abdomenmrct_fitting_correspondences.yaml) on the eight labeled AbdomenMRCT pairs, which are
+# not used for projection fitting: the same-subject reference of Appendix C.4.1. Both directions, MR fixed and CT fixed
+# (a second registration, not the inverse of the first), scored by scripts/registration/correspondence_reference.py.
+__output_dir__: "./outputs/registration/abdomenmrct/labeled"
+cohort: abdomenmrct
+roles: [test]
+directions: [[MR, CT], [CT, MR]]
+device: "cuda"
+# The landmark scoring of the same-subject reference (DM pairs, both orders pooled), summarized as the AbdomenMRCT
+# landmark results (config/landmark/abdomenmrct.yaml).
+landmarks:
+  dataset: {name: abdomenmrct, split: test}
+  categories: [DM]
+  statistics: [medmean]
+  unit: query_subject
+  bootstrap: {draws: 10000, seed: 20260917}

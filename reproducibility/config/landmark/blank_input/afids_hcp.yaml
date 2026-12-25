@@ -1,0 +1,55 @@
+# Blank-input control (Figure C.13): rCCA-24 on the original images and on blank images (query and target), with the statistics over tied voxels, and the identity reference.
+__output_dir__: "./outputs/landmark/blank_input/afids_hcp"
+
+__otherwise__:
+    dataset:
+        name: "afids_hcp"
+        split: "test"
+    categories: [SC, DS, DM, G]
+    levels: [untransformed]
+    statistics: [medmean]
+    unit: "subject_pair_block"
+    strata: "__none__"
+    bootstrap:
+        draws: 10000
+        seed: 20260917
+    device: "cuda"
+
+curia_rcca24:
+    descriptor:
+        name: "voxcor"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/afids_hcp/curia_rcca24/projection.pt"
+
+curia_rcca24_blank:
+    blank: true
+    ties: true
+    descriptor:
+        name: "voxcor"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/afids_hcp/curia_rcca24/projection.pt"
+
+dinov3_rcca24:
+    descriptor:
+        name: "voxcor"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/afids_hcp/dinov3_rcca24/projection.pt"
+
+dinov3_rcca24_blank:
+    blank: true
+    ties: true
+    descriptor:
+        name: "voxcor"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/afids_hcp/dinov3_rcca24/projection.pt"
+
+identity:
+    descriptor: "__none__"

@@ -1,0 +1,68 @@
+# Cam-CAN: 12 fitting subjects (role fit) for the linear evaluation, and 6 (role fit_transfer) for the transfer to AFIDs-HCP stripped: the projections fitted on aligned T1w-T2w pairs (T1w fixed, T2w moving).
+__output_dir__: "./outputs/fitting/camcan"
+
+__otherwise__:
+    dataset: "camcan"
+    role: "fit"
+    family: "brain"
+    axcodes: "ALS"
+    scale: 4
+    displacements: "__none__"
+    dim: 24                # projection dimension
+    shrink: 0.1            # covariance shrinkage (gamma)
+    mask: "foreground"     # MIND-SSC foreground mask of each volume
+    seed: 42
+    device: "cuda"
+
+curia_rcca24:
+    encoder: "curia-b"
+
+dinov3_rcca24:
+    encoder: "dinov3-l"
+
+curia_rcca24_transfer:
+    role: "fit_transfer"
+    encoder: "curia-b"
+
+dinov3_rcca24_transfer:
+    role: "fit_transfer"
+    encoder: "dinov3-l"
+
+# The fitted compared descriptors (reproducibility/src/model).
+curia_pca24:
+    descriptor: {name: "pca24", encoder: "curia-b"}
+
+dinov3_pca24:
+    descriptor: {name: "pca24", encoder: "dinov3-l"}
+
+curia_infonce24:
+    descriptor: {name: "infonce24", encoder: "curia-b"}
+
+dinov3_infonce24:
+    descriptor: {name: "infonce24", encoder: "dinov3-l"}
+
+segvol24:
+    descriptor: {name: "segvol24"}
+
+vista3d24:
+    descriptor: {name: "vista3d24"}
+
+uae24:
+    descriptor: {name: "uae24"}
+
+# The same descriptors fitted on the 6 transfer subjects (role fit_transfer), for the transfer to AFIDs-HCP stripped.
+curia_pca24_transfer:
+    role: "fit_transfer"
+    descriptor: {name: "pca24", encoder: "curia-b"}
+
+dinov3_pca24_transfer:
+    role: "fit_transfer"
+    descriptor: {name: "pca24", encoder: "dinov3-l"}
+
+curia_infonce24_transfer:
+    role: "fit_transfer"
+    descriptor: {name: "infonce24", encoder: "curia-b"}
+
+dinov3_infonce24_transfer:
+    role: "fit_transfer"
+    descriptor: {name: "infonce24", encoder: "dinov3-l"}

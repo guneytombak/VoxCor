@@ -1,0 +1,189 @@
+__output_dir__: "./outputs/landmark/afids_hcp_stripped"
+
+__otherwise__:
+    dataset:
+        name: "afids_hcp_stripped"
+        split: "test"
+    categories: [SC, DS, DM, G]
+    levels: [untransformed, moderate, strong]
+    statistics: [medmean, mean]
+    unit: "subject_pair_block"
+    strata: "__none__"
+    bootstrap:
+        draws: 10000
+        seed: 20260917
+    device: "cuda"
+
+curia_rcca24:
+    descriptor:
+        name: "voxcor"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/afids_hcp_stripped/curia_rcca24/projection.pt"
+
+dinov3_rcca24:
+    descriptor:
+        name: "voxcor"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/afids_hcp_stripped/dinov3_rcca24/projection.pt"
+
+curia_pca24:
+    descriptor:
+        name: "pca24"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "curia-b"
+        scale: 4
+        projection: "./outputs/fitting/afids_hcp_stripped/curia_pca24/projection.pt"
+
+dinov3_pca24:
+    descriptor:
+        name: "pca24"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "dinov3-l"
+        scale: 4
+        projection: "./outputs/fitting/afids_hcp_stripped/dinov3_pca24/projection.pt"
+
+curia_infonce24:
+    descriptor:
+        name: "infonce24"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "curia-b"
+        scale: 4
+        projection: "./outputs/fitting/afids_hcp_stripped/curia_infonce24/projection.pt"
+
+dinov3_infonce24:
+    descriptor:
+        name: "infonce24"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "dinov3-l"
+        scale: 4
+        projection: "./outputs/fitting/afids_hcp_stripped/dinov3_infonce24/projection.pt"
+
+# Projections fitted on six Cam-CAN subjects, applied unchanged to the same test volumes (untransformed target).
+curia_rcca24_transfer:
+    categories: [DS, DM, G]
+    levels: [untransformed]
+    descriptor:
+        name: "voxcor"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/camcan/curia_rcca24_transfer/projection.pt"
+
+dinov3_rcca24_transfer:
+    categories: [DS, DM, G]
+    levels: [untransformed]
+    descriptor:
+        name: "voxcor"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/camcan/dinov3_rcca24_transfer/projection.pt"
+
+curia_pca24_transfer:
+    categories: [DS, DM, G]
+    levels: [untransformed]
+    descriptor:
+        name: "pca24"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "curia-b"
+        scale: 4
+        projection: "./outputs/fitting/camcan/curia_pca24_transfer/projection.pt"
+
+dinov3_pca24_transfer:
+    categories: [DS, DM, G]
+    levels: [untransformed]
+    descriptor:
+        name: "pca24"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "dinov3-l"
+        scale: 4
+        projection: "./outputs/fitting/camcan/dinov3_pca24_transfer/projection.pt"
+
+curia_infonce24_transfer:
+    categories: [DS, DM, G]
+    levels: [untransformed]
+    descriptor:
+        name: "infonce24"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "curia-b"
+        scale: 4
+        projection: "./outputs/fitting/camcan/curia_infonce24_transfer/projection.pt"
+
+dinov3_infonce24_transfer:
+    categories: [DS, DM, G]
+    levels: [untransformed]
+    descriptor:
+        name: "infonce24"
+        family: "brain"
+        axcodes: "ALS"
+        encoder: "dinov3-l"
+        scale: 4
+        projection: "./outputs/fitting/camcan/dinov3_infonce24_transfer/projection.pt"
+
+mindssc:
+    descriptor:
+        name: "mindssc"
+        family: "brain"
+        axcodes: "ALS"
+
+anatomix:
+    descriptor:
+        name: "anatomix"
+        family: "brain"
+        axcodes: "ALS"
+
+anatomix_mindssc:
+    descriptor:
+        name: "anatomix_mindssc"
+        family: "brain"
+        axcodes: "ALS"
+
+uae24:
+    descriptor:
+        name: "uae24"
+        family: "brain"
+        axcodes: "ALS"
+        projection: "./outputs/fitting/afids_hcp_stripped/uae24/projection.pt"
+
+segvol24:
+    descriptor:
+        name: "segvol24"
+        family: "brain"
+        axcodes: "ALS"
+        projection: "./outputs/fitting/afids_hcp_stripped/segvol24/projection.pt"
+
+vista3d24:
+    descriptor:
+        name: "vista3d24"
+        family: "brain"
+        axcodes: "ALS"
+        projection: "./outputs/fitting/afids_hcp_stripped/vista3d24/projection.pt"
+
+identity:
+    descriptor: "__none__"
+
+__paired__:
+    - [curia_rcca24_transfer, curia_rcca24]
+    - [dinov3_rcca24_transfer, dinov3_rcca24]
+    - [curia_infonce24_transfer, curia_infonce24]
+    - [dinov3_infonce24_transfer, dinov3_infonce24]
+    - [curia_rcca24, curia_pca24]
+    - [curia_rcca24, curia_infonce24]
+    - [dinov3_rcca24, dinov3_infonce24]
+    - [curia_rcca24, dinov3_rcca24]
+    - [curia_rcca24, identity]
+    - [dinov3_rcca24, identity]
+
+__change__:
+    - {a: curia_rcca24, b: dinov3_rcca24, categories: [G]}

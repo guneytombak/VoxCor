@@ -1,0 +1,54 @@
+# The compute measurements of Table 1 and Table C.5 (scripts/compute/benchmark.py): rCCA-24 with Curia-B and DINOv3-L,
+# fitted on the 8 AbdomenMRCT fitting pairs and on the 12 HCP fitting subjects, and applied to two held-out subjects
+# per cohort, both modalities, the same volumes for both encoders. Run on one GPU with nothing else on it; the times
+# depend on the hardware and the load of the node.
+__output_dir__: "./outputs/compute"
+
+repeats: 3                 # timed fits per configuration and transform passes over the volumes
+sampler_interval_s: 1.0    # device memory poll
+cache_warmup: true         # every fitting input read once, untimed, before the stages (warm-cache times)
+profile: true              # one more fit per configuration with the stage split, never added to the timed fits
+
+# The correspondence generation for the abdominal fits (counted once for both encoders): the registration of the
+# 8 fitting pairs. The script's per-pair table gives the summed registration time of the pairs.
+correspondences:
+    script: "scripts/registration/fitting_correspondences.py"
+    config: "config/registration/abdomenmrct_fitting_correspondences.yaml"   # run into its own folder per repetition
+    # reference: <folder of stored fields>   # optional: every field compared bitwise with it inside the timed process
+
+# Optional per fit: reference: <a stored projection.pt>, compared bitwise after the fit (untimed).
+fits:
+    curia_abdomenmrct: {config: "config/fitting/abdomenmrct.yaml", experiment: "curia_rcca24"}
+    dinov3_abdomenmrct: {config: "config/fitting/abdomenmrct.yaml", experiment: "dinov3_rcca24"}
+    curia_hcp: {config: "config/fitting/hcp.yaml", experiment: "curia_rcca24"}
+    dinov3_hcp: {config: "config/fitting/hcp.yaml", experiment: "dinov3_rcca24"}
+
+# Optional per transform: save_descriptors: <folder> (the first pass's descriptors, written after the timer) and
+# reference: <folder of stored descriptors <case_id>.npy>, compared bitwise after all passes (untimed).
+transforms:
+    curia_abdomenmrct:
+        dataset: "abdomenmrct"
+        family: "abdomen"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/abdomenmrct/curia_rcca24/projection.pt"
+        volumes: [{case_id: "img0002_tcia_MR", modality: "MR"}, {case_id: "img0002_tcia_CT", modality: "CT"},
+                  {case_id: "img0004_tcia_MR", modality: "MR"}, {case_id: "img0004_tcia_CT", modality: "CT"}]
+    dinov3_abdomenmrct:
+        dataset: "abdomenmrct"
+        family: "abdomen"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/abdomenmrct/dinov3_rcca24/projection.pt"
+        volumes: [{case_id: "img0002_tcia_MR", modality: "MR"}, {case_id: "img0002_tcia_CT", modality: "CT"},
+                  {case_id: "img0004_tcia_MR", modality: "MR"}, {case_id: "img0004_tcia_CT", modality: "CT"}]
+    curia_hcp:
+        dataset: "hcp"
+        family: "brain"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/hcp/curia_rcca24/projection.pt"
+        volumes: {role: "test", count: 2}      # HCP subject ids are not distributed: two test subjects, T1w and T2w
+    dinov3_hcp:
+        dataset: "hcp"
+        family: "brain"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/hcp/dinov3_rcca24/projection.pt"
+        volumes: {role: "test", count: 2}

@@ -1,0 +1,28 @@
+# Uncompressed triplanar encoder features (Table C.4): 2,304 channels (Curia-B) and 3,072 (DINOv3-L), no fit; untransformed target, memory-aware path.
+__output_dir__: "./outputs/landmark/raw/abdomenmrct"
+
+__otherwise__:
+    dataset:
+        name: "abdomenmrct"
+        split: "test"
+    categories: [SC, DS, DM, G]
+    levels: [untransformed]
+    statistics: [medmean]
+    unit: "query_subject"
+    strata: "__none__"
+    bootstrap:
+        draws: 10000
+        seed: 20260917
+    device: "cuda"
+
+curia_raw:
+    keep_features: false
+    descriptor:
+        name: "raw"
+        encoder: "curia-b"
+
+dinov3_raw:
+    keep_features: false
+    descriptor:
+        name: "raw"
+        encoder: "dinov3-l"

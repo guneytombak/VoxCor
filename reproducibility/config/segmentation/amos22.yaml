@@ -1,0 +1,64 @@
+# AMOS22: layers trained on 6 and validated on 2 labeled AbdomenMRCT pairs, tested on 27 MR and 282 CT cases.
+__output_dir__: "./outputs/segmentation/amos22"
+
+__otherwise__:
+    training: "config/segmentation/training.yaml"
+    classes: abdomen
+    modalities: [MR, CT]
+    seed: 0
+    device: "cuda"
+    train:
+        cohort: abdomenmrct
+        labels: abdomenmrct
+        folds: ["amos22"]
+    # labels: the label column of classes.yaml; pooled: how D_same and D_cross are formed
+    test:
+        amos22: {labels: amos22, pooled: by_modality}
+
+# One experiment per descriptor; the entries under `descriptor` are the arguments of src.model.get_descriptor.
+
+curia_rcca24:
+    descriptor: {name: voxcor, encoder: curia-b, projection: "./outputs/fitting/abdomenmrct/curia_rcca24/projection.pt"}
+
+dinov3_rcca24:
+    descriptor: {name: voxcor, encoder: dinov3-l,
+                 projection: "./outputs/fitting/abdomenmrct/dinov3_rcca24/projection.pt"}
+
+curia_pca24:
+    descriptor: {name: pca24, encoder: curia-b, scale: 6,
+                 projection: "./outputs/fitting/abdomenmrct/curia_pca24/projection.pt"}
+
+dinov3_pca24:
+    descriptor: {name: pca24, encoder: dinov3-l, scale: 6,
+                 projection: "./outputs/fitting/abdomenmrct/dinov3_pca24/projection.pt"}
+
+curia_infonce24:
+    descriptor: {name: infonce24, encoder: curia-b, scale: 6,
+                 projection: "./outputs/fitting/abdomenmrct/curia_infonce24/projection.pt"}
+
+dinov3_infonce24:
+    descriptor: {name: infonce24, encoder: dinov3-l, scale: 6,
+                 projection: "./outputs/fitting/abdomenmrct/dinov3_infonce24/projection.pt"}
+
+mindssc:
+    descriptor: {name: mindssc}
+
+anatomix:
+    descriptor: {name: anatomix}
+
+anatomix_mindssc:
+    descriptor: {name: anatomix_mindssc}
+
+uae24:
+    descriptor: {name: uae24, projection: "./outputs/fitting/abdomenmrct/uae24/projection.pt"}
+
+segvol24:
+    descriptor: {name: segvol24, projection: "./outputs/fitting/abdomenmrct/segvol24/projection.pt"}
+
+vista3d24:
+    descriptor: {name: vista3d24, projection: "./outputs/fitting/abdomenmrct/vista3d24/projection.pt"}
+
+# Paired differences, the first experiment minus the second
+__paired__:
+    - [curia_rcca24, curia_pca24]
+    - [dinov3_rcca24, dinov3_pca24]

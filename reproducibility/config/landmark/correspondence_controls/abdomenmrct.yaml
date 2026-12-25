@@ -1,0 +1,118 @@
+# Fitting-correspondence controls (Figure C.8): rCCA-24 fitted with other correspondences; dinov3_rcca24 is the reported fit.
+__output_dir__: "./outputs/landmark/correspondence_controls/abdomenmrct"
+
+__otherwise__:
+    dataset:
+        name: "abdomenmrct"
+        split: "test"
+    categories: [DS, DM, G]
+    levels: [untransformed]
+    statistics: [medmean]
+    unit: "query_subject"
+    strata: "__none__"
+    bootstrap:
+        draws: 10000
+        seed: 20260917
+    device: "cuda"
+
+curia_rcca24_array_positions:
+    descriptor:
+        name: "voxcor"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/abdomenmrct/curia_rcca24_array_positions/projection.pt"
+
+curia_rcca24_translation:
+    descriptor:
+        name: "voxcor"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/abdomenmrct/curia_rcca24_translation/projection.pt"
+
+curia_rcca24_noise025a:
+    descriptor:
+        name: "voxcor"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/abdomenmrct/curia_rcca24_noise025a/projection.pt"
+
+curia_rcca24_noise025b:
+    descriptor:
+        name: "voxcor"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/abdomenmrct/curia_rcca24_noise025b/projection.pt"
+
+curia_rcca24_noise050a:
+    descriptor:
+        name: "voxcor"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/abdomenmrct/curia_rcca24_noise050a/projection.pt"
+
+curia_rcca24_noise050b:
+    descriptor:
+        name: "voxcor"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/abdomenmrct/curia_rcca24_noise050b/projection.pt"
+
+curia_rcca24_noise100a:
+    descriptor:
+        name: "voxcor"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/abdomenmrct/curia_rcca24_noise100a/projection.pt"
+
+curia_rcca24_noise100b:
+    descriptor:
+        name: "voxcor"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/abdomenmrct/curia_rcca24_noise100b/projection.pt"
+
+dinov3_rcca24_array_positions:
+    descriptor:
+        name: "voxcor"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/abdomenmrct/dinov3_rcca24_array_positions/projection.pt"
+
+dinov3_rcca24_translation:
+    descriptor:
+        name: "voxcor"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/abdomenmrct/dinov3_rcca24_translation/projection.pt"
+
+dinov3_rcca24_noise025a:
+    descriptor:
+        name: "voxcor"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/abdomenmrct/dinov3_rcca24_noise025a/projection.pt"
+
+dinov3_rcca24_noise025b:
+    descriptor:
+        name: "voxcor"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/abdomenmrct/dinov3_rcca24_noise025b/projection.pt"
+
+dinov3_rcca24_noise050a:
+    descriptor:
+        name: "voxcor"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/abdomenmrct/dinov3_rcca24_noise050a/projection.pt"
+
+dinov3_rcca24_noise050b:
+    descriptor:
+        name: "voxcor"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/abdomenmrct/dinov3_rcca24_noise050b/projection.pt"
+
+dinov3_rcca24_noise100a:
+    descriptor:
+        name: "voxcor"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/abdomenmrct/dinov3_rcca24_noise100a/projection.pt"
+
+dinov3_rcca24_noise100b:
+    descriptor:
+        name: "voxcor"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/abdomenmrct/dinov3_rcca24_noise100b/projection.pt"
+
+dinov3_rcca24:
+    descriptor:
+        name: "voxcor"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/abdomenmrct/dinov3_rcca24/projection.pt"

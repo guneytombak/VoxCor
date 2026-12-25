@@ -1,0 +1,206 @@
+# AFIDs-HCP: 6 fitting subjects: the projections fitted on aligned T1w-T2w pairs (T1w fixed, T2w moving).
+__output_dir__: "./outputs/fitting/afids_hcp"
+
+__otherwise__:
+    dataset: "afids_hcp"
+    role: "fit"
+    family: "brain"
+    axcodes: "ALS"
+    scale: 4
+    displacements: "__none__"
+    dim: 24                # projection dimension
+    shrink: 0.1            # covariance shrinkage (gamma)
+    mask: "foreground"     # MIND-SSC foreground mask of each volume
+    seed: 42
+    device: "cuda"
+
+curia_rcca24:
+    encoder: "curia-b"
+    moments: true          # also writes moments.pt, read by the family and width entries below
+
+dinov3_rcca24:
+    encoder: "dinov3-l"
+    moments: true          # also writes moments.pt, read by the family and width entries below
+
+# The encoder comparison (Appendix C): rCCA-24 with the further encoders, on the same fitting set and settings.
+dinov3s_rcca24:
+    encoder: "dinov3-s"
+
+dinov3b_rcca24:
+    encoder: "dinov3-b"
+
+dinov3hplus_rcca24:
+    encoder: "dinov3-h+"
+
+dinov2_rcca24:
+    encoder: "dinov2-l"
+
+meddinov3_rcca24:
+    encoder: "meddinov3"
+
+medsam2_rcca24:
+    encoder: "medsam2"
+
+sam3_rcca24:
+    encoder: "sam3"
+    scale: "__none__"      # fixed 1008 x 1008 input: a 72^3 grid of cells, no super-sampling (encoders/sam3)
+
+vjepa21_rcca24:
+    encoder: "vjepa21"
+
+# The fitted compared descriptors (reproducibility/src/model).
+curia_pca24:
+    descriptor: {name: "pca24", encoder: "curia-b"}
+
+dinov3_pca24:
+    descriptor: {name: "pca24", encoder: "dinov3-l"}
+
+curia_infonce24:
+    descriptor: {name: "infonce24", encoder: "curia-b"}
+
+dinov3_infonce24:
+    descriptor: {name: "infonce24", encoder: "dinov3-l"}
+
+segvol24:
+    descriptor: {name: "segvol24"}
+
+vista3d24:
+    descriptor: {name: "vista3d24"}
+
+uae24:
+    descriptor: {name: "uae24"}
+
+# The spectral family (Appendix A.4, Fig. C.9): solved from the moments of the rCCA-24 fit of the same
+# encoder (src/model/family.py), no further pass over the data. The shrinkage grid sets gamma of rCCA;
+# a plane entry fits only the plane whose slices cross that array axis.
+
+curia_pls24:                 # PLS-SVD
+    from_moments: "curia_rcca24"
+    member: "PLS"
+
+curia_plsc24:                 # PLS correlation
+    from_moments: "curia_rcca24"
+    member: "PLSC"
+
+curia_cca24:                 # near-CCA, gamma 1e-3
+    from_moments: "curia_rcca24"
+    member: "CCA"
+
+curia_pcacca24:                 # PCA-truncated CCA
+    from_moments: "curia_rcca24"
+    member: "PCA-CCA"
+
+curia_procrustes24:                 # PCA + Procrustes
+    from_moments: "curia_rcca24"
+    member: "Procrustes"
+
+curia_rcca24_gamma_3e-3:
+    from_moments: "curia_rcca24"
+    shrink: 0.003
+
+curia_rcca24_gamma_1e-2:
+    from_moments: "curia_rcca24"
+    shrink: 0.01
+
+curia_rcca24_gamma_3e-2:
+    from_moments: "curia_rcca24"
+    shrink: 0.03
+
+curia_rcca24_gamma_3e-1:
+    from_moments: "curia_rcca24"
+    shrink: 0.3
+
+curia_rcca24_axial:       # slices across array axis 2 (ALS)
+    from_moments: "curia_rcca24"
+    plane: 2
+
+curia_rcca24_coronal:       # slices across array axis 0 (ALS)
+    from_moments: "curia_rcca24"
+    plane: 0
+
+curia_rcca24_sagittal:       # slices across array axis 1 (ALS)
+    from_moments: "curia_rcca24"
+    plane: 1
+
+dinov3_pls24:                 # PLS-SVD
+    from_moments: "dinov3_rcca24"
+    member: "PLS"
+
+dinov3_plsc24:                 # PLS correlation
+    from_moments: "dinov3_rcca24"
+    member: "PLSC"
+
+dinov3_cca24:                 # near-CCA, gamma 1e-3
+    from_moments: "dinov3_rcca24"
+    member: "CCA"
+
+dinov3_pcacca24:                 # PCA-truncated CCA
+    from_moments: "dinov3_rcca24"
+    member: "PCA-CCA"
+
+dinov3_procrustes24:                 # PCA + Procrustes
+    from_moments: "dinov3_rcca24"
+    member: "Procrustes"
+
+dinov3_rcca24_gamma_3e-3:
+    from_moments: "dinov3_rcca24"
+    shrink: 0.003
+
+dinov3_rcca24_gamma_1e-2:
+    from_moments: "dinov3_rcca24"
+    shrink: 0.01
+
+dinov3_rcca24_gamma_3e-2:
+    from_moments: "dinov3_rcca24"
+    shrink: 0.03
+
+dinov3_rcca24_gamma_3e-1:
+    from_moments: "dinov3_rcca24"
+    shrink: 0.3
+
+dinov3_rcca24_axial:       # slices across array axis 2 (ALS)
+    from_moments: "dinov3_rcca24"
+    plane: 2
+
+dinov3_rcca24_coronal:       # slices across array axis 0 (ALS)
+    from_moments: "dinov3_rcca24"
+    plane: 0
+
+dinov3_rcca24_sagittal:       # slices across array axis 1 (ALS)
+    from_moments: "dinov3_rcca24"
+    plane: 1
+
+
+# The output widths (Fig. C.10): rCCA with d = 8, 16, 48 and 72 from the same moments.
+
+curia_rcca_d8:
+    from_moments: "curia_rcca24"
+    dim: 8
+
+curia_rcca_d16:
+    from_moments: "curia_rcca24"
+    dim: 16
+
+curia_rcca_d48:
+    from_moments: "curia_rcca24"
+    dim: 48
+
+curia_rcca_d72:
+    from_moments: "curia_rcca24"
+    dim: 72
+
+dinov3_rcca_d8:
+    from_moments: "dinov3_rcca24"
+    dim: 8
+
+dinov3_rcca_d16:
+    from_moments: "dinov3_rcca24"
+    dim: 16
+
+dinov3_rcca_d48:
+    from_moments: "dinov3_rcca24"
+    dim: 48
+
+dinov3_rcca_d72:
+    from_moments: "dinov3_rcca24"
+    dim: 72

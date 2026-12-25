@@ -1,0 +1,9 @@
+# AFIDs-HCP: volumes at 0.7 mm as released, not skull-stripped.
+# landmarks: written by scripts/data/landmark_table.py from the released landmark files
+root: "data/afids_hcp"
+split: "splits/afids_hcp.csv"
+volume: "volumes/{case_id}_{modality}.nii.gz"
+landmarks: "data/afids_hcp/landmarks.csv"
+modalities: ["T1w", "T2w"]
+axcodes: "ALS"             # array axes increase toward anterior, left, superior
+spacing: 0.7

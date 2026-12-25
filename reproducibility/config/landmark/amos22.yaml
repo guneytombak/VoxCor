@@ -1,0 +1,106 @@
+__output_dir__: "./outputs/landmark/amos22"
+
+__otherwise__:
+    dataset:
+        name: "amos22"
+        split: "landmark_test"    # the 20 volumes with manual landmarks
+    categories: [G]
+    levels: [untransformed]
+    statistics: [medmean]
+    unit: "query_subject"
+    strata: [MR, CT]
+    bootstrap:
+        draws: 10000
+        seed: 20260917
+    device: "cuda"
+
+curia_rcca24:
+    descriptor:
+        name: "voxcor"
+        encoder: "curia-b"
+        projection: "./outputs/fitting/abdomenmrct/curia_rcca24/projection.pt"
+
+dinov3_rcca24:
+    descriptor:
+        name: "voxcor"
+        encoder: "dinov3-l"
+        projection: "./outputs/fitting/abdomenmrct/dinov3_rcca24/projection.pt"
+
+curia_pca24:
+    descriptor:
+        name: "pca24"
+        encoder: "curia-b"
+        scale: 6
+        projection: "./outputs/fitting/abdomenmrct/curia_pca24/projection.pt"
+
+dinov3_pca24:
+    descriptor:
+        name: "pca24"
+        encoder: "dinov3-l"
+        scale: 6
+        projection: "./outputs/fitting/abdomenmrct/dinov3_pca24/projection.pt"
+
+curia_infonce24:
+    descriptor:
+        name: "infonce24"
+        encoder: "curia-b"
+        scale: 6
+        projection: "./outputs/fitting/abdomenmrct/curia_infonce24/projection.pt"
+
+dinov3_infonce24:
+    descriptor:
+        name: "infonce24"
+        encoder: "dinov3-l"
+        scale: 6
+        projection: "./outputs/fitting/abdomenmrct/dinov3_infonce24/projection.pt"
+
+mindssc:
+    descriptor:
+        name: "mindssc"
+
+anatomix:
+    descriptor:
+        name: "anatomix"
+
+anatomix_mindssc:
+    descriptor:
+        name: "anatomix_mindssc"
+
+uae24:
+    descriptor:
+        name: "uae24"
+        projection: "./outputs/fitting/abdomenmrct/uae24/projection.pt"
+
+segvol24:
+    descriptor:
+        name: "segvol24"
+        projection: "./outputs/fitting/abdomenmrct/segvol24/projection.pt"
+
+vista3d24:
+    descriptor:
+        name: "vista3d24"
+        projection: "./outputs/fitting/abdomenmrct/vista3d24/projection.pt"
+
+identity:
+    descriptor: "__none__"
+
+__paired__:
+    - [curia_rcca24, curia_pca24]
+    - [dinov3_rcca24, dinov3_pca24]
+    - [curia_rcca24, curia_infonce24]
+    - [dinov3_rcca24, dinov3_infonce24]
+    - [curia_rcca24, dinov3_rcca24]
+    - [curia_rcca24, identity]
+    - [dinov3_rcca24, identity]
+    - [curia_rcca24, mindssc]
+    - [dinov3_rcca24, mindssc]
+    - [curia_rcca24, anatomix]
+    - [dinov3_rcca24, anatomix]
+    - [curia_rcca24, anatomix_mindssc]
+    - [dinov3_rcca24, anatomix_mindssc]
+    - [curia_rcca24, segvol24]
+    - [dinov3_rcca24, segvol24]
+    - [curia_rcca24, uae24]
+    - [dinov3_rcca24, uae24]
+    - [curia_rcca24, vista3d24]
+    - [dinov3_rcca24, vista3d24]

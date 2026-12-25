@@ -1,0 +1,374 @@
+# AbdomenMRCT: the projections fitted on the 8 fitting subjects (MR fixed, CT moving).
+# The MR-CT correspondences come from the registration of Appendix A.6 (GICA with MIND-SSC); see the README.
+__output_dir__: "./outputs/fitting/abdomenmrct"
+
+__otherwise__:
+    dataset: "abdomenmrct"
+    role: "fit"
+    family: "abdomen"
+    axcodes: "RAS"
+    scale: 6
+    displacements: "./outputs/registration/abdomenmrct/fit"
+    dim: 24                # projection dimension
+    shrink: 0.1            # covariance shrinkage (gamma)
+    mask: "foreground"     # MIND-SSC foreground mask of each volume
+    seed: 42
+    device: "cuda"
+
+curia_rcca24:
+    encoder: "curia-b"
+    moments: true          # also writes moments.pt, read by the family and width entries below
+
+dinov3_rcca24:
+    encoder: "dinov3-l"
+    moments: true          # also writes moments.pt, read by the family and width entries below
+
+# The encoder comparison (Appendix C): rCCA-24 with the further encoders, on the same fitting set and settings.
+dinov3s_rcca24:
+    encoder: "dinov3-s"
+
+dinov3b_rcca24:
+    encoder: "dinov3-b"
+
+dinov3hplus_rcca24:
+    encoder: "dinov3-h+"
+
+dinov2_rcca24:
+    encoder: "dinov2-l"
+    scale: 5.3             # 14-pixel patches: the cell is 14 / 5.3 = 2.64 voxels, as 16 / 6 = 2.67
+
+meddinov3_rcca24:
+    encoder: "meddinov3"
+
+medsam2_rcca24:
+    encoder: "medsam2"
+
+sam3_rcca24:
+    encoder: "sam3"
+    scale: "__none__"      # fixed 1008 x 1008 input: a 72^3 grid of cells, no super-sampling (encoders/sam3)
+
+vjepa21_rcca24:
+    encoder: "vjepa21"
+
+# The fitted compared descriptors (reproducibility/src/model).
+curia_pca24:
+    descriptor: {name: "pca24", encoder: "curia-b"}
+
+dinov3_pca24:
+    descriptor: {name: "pca24", encoder: "dinov3-l"}
+
+curia_infonce24:
+    descriptor: {name: "infonce24", encoder: "curia-b"}
+
+dinov3_infonce24:
+    descriptor: {name: "infonce24", encoder: "dinov3-l"}
+
+segvol24:
+    descriptor: {name: "segvol24"}
+
+vista3d24:
+    descriptor: {name: "vista3d24"}
+
+uae24:
+    descriptor: {name: "uae24"}
+
+# The spectral family (Appendix A.4, Fig. C.9): solved from the moments of the rCCA-24 fit of the same
+# encoder (src/model/family.py), no further pass over the data. The shrinkage grid sets gamma of rCCA;
+# a plane entry fits only the plane whose slices cross that array axis.
+
+curia_pls24:                 # PLS-SVD
+    from_moments: "curia_rcca24"
+    member: "PLS"
+
+curia_plsc24:                 # PLS correlation
+    from_moments: "curia_rcca24"
+    member: "PLSC"
+
+curia_cca24:                 # near-CCA, gamma 1e-3
+    from_moments: "curia_rcca24"
+    member: "CCA"
+
+curia_pcacca24:                 # PCA-truncated CCA
+    from_moments: "curia_rcca24"
+    member: "PCA-CCA"
+
+curia_procrustes24:                 # PCA + Procrustes
+    from_moments: "curia_rcca24"
+    member: "Procrustes"
+
+curia_rcca24_gamma_3e-3:
+    from_moments: "curia_rcca24"
+    shrink: 0.003
+
+curia_rcca24_gamma_1e-2:
+    from_moments: "curia_rcca24"
+    shrink: 0.01
+
+curia_rcca24_gamma_3e-2:
+    from_moments: "curia_rcca24"
+    shrink: 0.03
+
+curia_rcca24_gamma_3e-1:
+    from_moments: "curia_rcca24"
+    shrink: 0.3
+
+curia_rcca24_axial:       # slices across array axis 2 (RAS)
+    from_moments: "curia_rcca24"
+    plane: 2
+
+curia_rcca24_coronal:       # slices across array axis 1 (RAS)
+    from_moments: "curia_rcca24"
+    plane: 1
+
+curia_rcca24_sagittal:       # slices across array axis 0 (RAS)
+    from_moments: "curia_rcca24"
+    plane: 0
+
+dinov3_pls24:                 # PLS-SVD
+    from_moments: "dinov3_rcca24"
+    member: "PLS"
+
+dinov3_plsc24:                 # PLS correlation
+    from_moments: "dinov3_rcca24"
+    member: "PLSC"
+
+dinov3_cca24:                 # near-CCA, gamma 1e-3
+    from_moments: "dinov3_rcca24"
+    member: "CCA"
+
+dinov3_pcacca24:                 # PCA-truncated CCA
+    from_moments: "dinov3_rcca24"
+    member: "PCA-CCA"
+
+dinov3_procrustes24:                 # PCA + Procrustes
+    from_moments: "dinov3_rcca24"
+    member: "Procrustes"
+
+dinov3_rcca24_gamma_3e-3:
+    from_moments: "dinov3_rcca24"
+    shrink: 0.003
+
+dinov3_rcca24_gamma_1e-2:
+    from_moments: "dinov3_rcca24"
+    shrink: 0.01
+
+dinov3_rcca24_gamma_3e-2:
+    from_moments: "dinov3_rcca24"
+    shrink: 0.03
+
+dinov3_rcca24_gamma_3e-1:
+    from_moments: "dinov3_rcca24"
+    shrink: 0.3
+
+dinov3_rcca24_axial:       # slices across array axis 2 (RAS)
+    from_moments: "dinov3_rcca24"
+    plane: 2
+
+dinov3_rcca24_coronal:       # slices across array axis 1 (RAS)
+    from_moments: "dinov3_rcca24"
+    plane: 1
+
+dinov3_rcca24_sagittal:       # slices across array axis 0 (RAS)
+    from_moments: "dinov3_rcca24"
+    plane: 0
+
+
+# The output widths (Fig. C.10): rCCA with d = 8, 16, 48 and 72 from the same moments.
+
+curia_rcca_d8:
+    from_moments: "curia_rcca24"
+    dim: 8
+
+curia_rcca_d16:
+    from_moments: "curia_rcca24"
+    dim: 16
+
+curia_rcca_d48:
+    from_moments: "curia_rcca24"
+    dim: 48
+
+curia_rcca_d72:
+    from_moments: "curia_rcca24"
+    dim: 72
+
+dinov3_rcca_d8:
+    from_moments: "dinov3_rcca24"
+    dim: 8
+
+dinov3_rcca_d16:
+    from_moments: "dinov3_rcca24"
+    dim: 16
+
+dinov3_rcca_d48:
+    from_moments: "dinov3_rcca24"
+    dim: 48
+
+dinov3_rcca_d72:
+    from_moments: "dinov3_rcca24"
+    dim: 72
+
+# The fitting-set size (Fig. C.11): rCCA-24 on 2, 4 and 6 of the 8 fitting subjects, the fixed subsets A-D of two
+# subjects each and their unions, for both encoders (the full set is <enc>_rcca24).
+
+curia_rcca24_pairs2_s1:
+    encoder: "curia-b"
+    subjects: ["img0011", "img0015"]
+
+curia_rcca24_pairs2_s2:
+    encoder: "curia-b"
+    subjects: ["img0005", "img0013"]
+
+curia_rcca24_pairs2_s3:
+    encoder: "curia-b"
+    subjects: ["img0003", "img0007"]
+
+curia_rcca24_pairs2_s4:
+    encoder: "curia-b"
+    subjects: ["img0001", "img0009"]
+
+curia_rcca24_pairs4_s1:
+    encoder: "curia-b"
+    subjects: ["img0005", "img0011", "img0013", "img0015"]
+
+curia_rcca24_pairs4_s2:
+    encoder: "curia-b"
+    subjects: ["img0003", "img0007", "img0011", "img0015"]
+
+curia_rcca24_pairs4_s3:
+    encoder: "curia-b"
+    subjects: ["img0001", "img0005", "img0009", "img0013"]
+
+curia_rcca24_pairs4_s4:
+    encoder: "curia-b"
+    subjects: ["img0001", "img0003", "img0007", "img0009"]
+
+curia_rcca24_pairs6_s1:
+    encoder: "curia-b"
+    subjects: ["img0003", "img0005", "img0007", "img0011", "img0013", "img0015"]
+
+curia_rcca24_pairs6_s2:
+    encoder: "curia-b"
+    subjects: ["img0001", "img0005", "img0009", "img0011", "img0013", "img0015"]
+
+curia_rcca24_pairs6_s3:
+    encoder: "curia-b"
+    subjects: ["img0001", "img0003", "img0007", "img0009", "img0011", "img0015"]
+
+curia_rcca24_pairs6_s4:
+    encoder: "curia-b"
+    subjects: ["img0001", "img0003", "img0005", "img0007", "img0009", "img0013"]
+
+dinov3_rcca24_pairs2_s1:
+    encoder: "dinov3-l"
+    subjects: ["img0011", "img0015"]
+
+dinov3_rcca24_pairs2_s2:
+    encoder: "dinov3-l"
+    subjects: ["img0005", "img0013"]
+
+dinov3_rcca24_pairs2_s3:
+    encoder: "dinov3-l"
+    subjects: ["img0003", "img0007"]
+
+dinov3_rcca24_pairs2_s4:
+    encoder: "dinov3-l"
+    subjects: ["img0001", "img0009"]
+
+dinov3_rcca24_pairs4_s1:
+    encoder: "dinov3-l"
+    subjects: ["img0005", "img0011", "img0013", "img0015"]
+
+dinov3_rcca24_pairs4_s2:
+    encoder: "dinov3-l"
+    subjects: ["img0003", "img0007", "img0011", "img0015"]
+
+dinov3_rcca24_pairs4_s3:
+    encoder: "dinov3-l"
+    subjects: ["img0001", "img0005", "img0009", "img0013"]
+
+dinov3_rcca24_pairs4_s4:
+    encoder: "dinov3-l"
+    subjects: ["img0001", "img0003", "img0007", "img0009"]
+
+dinov3_rcca24_pairs6_s1:
+    encoder: "dinov3-l"
+    subjects: ["img0003", "img0005", "img0007", "img0011", "img0013", "img0015"]
+
+dinov3_rcca24_pairs6_s2:
+    encoder: "dinov3-l"
+    subjects: ["img0001", "img0005", "img0009", "img0011", "img0013", "img0015"]
+
+dinov3_rcca24_pairs6_s3:
+    encoder: "dinov3-l"
+    subjects: ["img0001", "img0003", "img0007", "img0009", "img0011", "img0015"]
+
+dinov3_rcca24_pairs6_s4:
+    encoder: "dinov3-l"
+    subjects: ["img0001", "img0003", "img0005", "img0007", "img0009", "img0013"]
+
+# The fitting-correspondence controls (Fig. C.8): rCCA-24 fitted on the same 8 subjects with other correspondences,
+# written by config/registration/abdomenmrct_correspondence_controls.yaml (same layout as the full fields).
+
+curia_rcca24_array_positions:     # pairs at the same array position (no registration)
+    encoder: "curia-b"
+    displacements: "./outputs/registration/abdomenmrct/fit_array_positions"
+
+curia_rcca24_translation:  # translation-only registration
+    encoder: "curia-b"
+    displacements: "./outputs/registration/abdomenmrct/fit_translation"
+
+curia_rcca24_noise025a:    # full registration with added field noise, alpha 0.25, realization a
+    encoder: "curia-b"
+    displacements: "./outputs/registration/abdomenmrct/fit_noise025a"
+
+curia_rcca24_noise025b:    # alpha 0.25, realization b
+    encoder: "curia-b"
+    displacements: "./outputs/registration/abdomenmrct/fit_noise025b"
+
+curia_rcca24_noise050a:    # alpha 0.5, realization a
+    encoder: "curia-b"
+    displacements: "./outputs/registration/abdomenmrct/fit_noise050a"
+
+curia_rcca24_noise050b:    # alpha 0.5, realization b
+    encoder: "curia-b"
+    displacements: "./outputs/registration/abdomenmrct/fit_noise050b"
+
+curia_rcca24_noise100a:    # alpha 1, realization a
+    encoder: "curia-b"
+    displacements: "./outputs/registration/abdomenmrct/fit_noise100a"
+
+curia_rcca24_noise100b:    # alpha 1, realization b
+    encoder: "curia-b"
+    displacements: "./outputs/registration/abdomenmrct/fit_noise100b"
+
+dinov3_rcca24_array_positions:    # pairs at the same array position (no registration)
+    encoder: "dinov3-l"
+    displacements: "./outputs/registration/abdomenmrct/fit_array_positions"
+
+dinov3_rcca24_translation: # translation-only registration
+    encoder: "dinov3-l"
+    displacements: "./outputs/registration/abdomenmrct/fit_translation"
+
+dinov3_rcca24_noise025a:   # full registration with added field noise, alpha 0.25, realization a
+    encoder: "dinov3-l"
+    displacements: "./outputs/registration/abdomenmrct/fit_noise025a"
+
+dinov3_rcca24_noise025b:   # alpha 0.25, realization b
+    encoder: "dinov3-l"
+    displacements: "./outputs/registration/abdomenmrct/fit_noise025b"
+
+dinov3_rcca24_noise050a:   # alpha 0.5, realization a
+    encoder: "dinov3-l"
+    displacements: "./outputs/registration/abdomenmrct/fit_noise050a"
+
+dinov3_rcca24_noise050b:   # alpha 0.5, realization b
+    encoder: "dinov3-l"
+    displacements: "./outputs/registration/abdomenmrct/fit_noise050b"
+
+dinov3_rcca24_noise100a:   # alpha 1, realization a
+    encoder: "dinov3-l"
+    displacements: "./outputs/registration/abdomenmrct/fit_noise100a"
+
+dinov3_rcca24_noise100b:   # alpha 1, realization b
+    encoder: "dinov3-l"
+    displacements: "./outputs/registration/abdomenmrct/fit_noise100b"

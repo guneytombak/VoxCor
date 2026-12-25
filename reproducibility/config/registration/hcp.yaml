@@ -1,0 +1,182 @@
+# GMR and GICA on hcp: T2w fixed, T1w moving. Every experiment is one descriptor; `descriptor` holds the
+# arguments of src.model.get_descriptor and `unit_length` marks the 24-channel descriptors, which ConvexAdam scales
+# to unit length with lambda applied as 0.1 lambda.
+# `selected`: the settings selected on the search pairs by highest mean Dice (Appendix B), for GICA (`gica`, BandSlice
+# followed by ConvexAdam) and ConvexAdam alone (`ca`), one selection on the six
+# search pairs for the twelve test pairs.
+# `configuration` is the index in configurations_hcp.yaml; `result` is "bandslice" (the BandSlice result alone),
+# "discrete" (the discrete result) or "adam" (after `adam_iterations` Adam iterations and `smoothing_passes`
+# smoothing passes, Table B.3).
+# The default configuration of search_space.yaml is evaluated beside it.
+# `__paired__`: the reported paired differences, experiment a minus b, for GMR (per stage) and GICA (per kind and
+# setting), with the metrics compared.
+__output_dir__: ./outputs/registration/hcp
+__otherwise__:
+  cohort: hcp
+  fixed: T2w
+  moving: T1w
+  spacing_mm: 0.7
+  same_person: false
+  configurations: config/registration/configurations_hcp.yaml
+  search_space: config/registration/search_space.yaml
+  device: cuda
+  labels: synthseg
+curia_rcca24:
+  descriptor: {name: voxcor, encoder: curia-b, family: brain, axcodes: ALS, projection: ./outputs/fitting/hcp/curia_rcca24/projection.pt}
+  unit_length: true
+  selected:
+    gica:
+      test: {configuration: 42, lambda_weight: 0.4, grid_sp: 5, disp_hw: 5, grid_sp_adam: 2, gauss_sigma: 0.7, result: adam,
+        adam_iterations: 100, smoothing_passes: 0}
+    ca:
+      test: {configuration: 42, lambda_weight: 0.4, grid_sp: 5, disp_hw: 5, grid_sp_adam: 2, gauss_sigma: 0.7, result: adam,
+        adam_iterations: 60, smoothing_passes: 0}
+dinov3_rcca24:
+  descriptor: {name: voxcor, encoder: dinov3-l, family: brain, axcodes: ALS, projection: ./outputs/fitting/hcp/dinov3_rcca24/projection.pt}
+  unit_length: true
+  selected:
+    gica:
+      test: {configuration: 42, lambda_weight: 0.4, grid_sp: 5, disp_hw: 5, grid_sp_adam: 2, gauss_sigma: 0.7, result: adam,
+        adam_iterations: 100, smoothing_passes: 0}
+    ca:
+      test: {configuration: 73, lambda_weight: 0.4, grid_sp: 2, disp_hw: 2, grid_sp_adam: 1, gauss_sigma: 1.3, result: adam,
+        adam_iterations: 120, smoothing_passes: 0}
+curia_pca24:
+  descriptor: {name: pca24, encoder: curia-b, scale: 4, family: brain, axcodes: ALS, projection: ./outputs/fitting/hcp/curia_pca24/projection.pt}
+  unit_length: true
+  selected:
+    gica:
+      test: {configuration: 9, lambda_weight: 0.4, grid_sp: 5, disp_hw: 2, grid_sp_adam: 3, gauss_sigma: 1.9, result: discrete}
+    ca:
+      test: {configuration: 55, lambda_weight: 1.0, grid_sp: 5, disp_hw: 4, grid_sp_adam: 4, gauss_sigma: 2.8, result: discrete}
+dinov3_pca24:
+  descriptor: {name: pca24, encoder: dinov3-l, scale: 4, family: brain, axcodes: ALS, projection: ./outputs/fitting/hcp/dinov3_pca24/projection.pt}
+  unit_length: true
+  selected:
+    gica:
+      test: {configuration: 81, lambda_weight: 1.6, grid_sp: 4, disp_hw: 7, grid_sp_adam: 2, gauss_sigma: 2.8, result: adam,
+        adam_iterations: 60, smoothing_passes: 1}
+    ca:
+      test: {configuration: 12, lambda_weight: 1.6, grid_sp: 4, disp_hw: 5, grid_sp_adam: 1, gauss_sigma: 2.8, result: adam,
+        adam_iterations: 120, smoothing_passes: 1}
+curia_infonce24:
+  descriptor: {name: infonce24, encoder: curia-b, scale: 4, family: brain, axcodes: ALS, projection: ./outputs/fitting/hcp/curia_infonce24/projection.pt}
+  unit_length: true
+  selected:
+    gica:
+      test: {configuration: 57, lambda_weight: 0.4, grid_sp: 5, disp_hw: 4, grid_sp_adam: 3, gauss_sigma: 1.6, result: adam,
+        adam_iterations: 120, smoothing_passes: 0}
+    ca:
+      test: {configuration: 57, lambda_weight: 0.4, grid_sp: 5, disp_hw: 4, grid_sp_adam: 3, gauss_sigma: 1.6, result: adam,
+        adam_iterations: 120, smoothing_passes: 0}
+dinov3_infonce24:
+  descriptor: {name: infonce24, encoder: dinov3-l, scale: 4, family: brain, axcodes: ALS, projection: ./outputs/fitting/hcp/dinov3_infonce24/projection.pt}
+  unit_length: true
+  selected:
+    gica:
+      test: {configuration: 90, lambda_weight: 0.4, grid_sp: 4, disp_hw: 7, grid_sp_adam: 1, gauss_sigma: 1.3, result: adam,
+        adam_iterations: 120, smoothing_passes: 0}
+    ca:
+      test: {configuration: 73, lambda_weight: 0.4, grid_sp: 2, disp_hw: 2, grid_sp_adam: 1, gauss_sigma: 1.3, result: adam,
+        adam_iterations: 120, smoothing_passes: 0}
+uae24:
+  descriptor: {name: uae24, family: brain, axcodes: ALS, projection: ./outputs/fitting/hcp/uae24/projection.pt}
+  unit_length: true
+  selected:
+    gica:
+      test: {configuration: 35, lambda_weight: 1.6, grid_sp: 5, disp_hw: 2, grid_sp_adam: 2, gauss_sigma: 0.7, result: adam,
+        adam_iterations: 80, smoothing_passes: 3}
+    ca:
+      test: {configuration: 83, lambda_weight: 1.6, grid_sp: 3, disp_hw: 2, grid_sp_adam: 2, gauss_sigma: 0.7, result: adam,
+        adam_iterations: 60, smoothing_passes: 3}
+segvol24:
+  descriptor: {name: segvol24, family: brain, axcodes: ALS, projection: ./outputs/fitting/hcp/segvol24/projection.pt}
+  unit_length: true
+  selected:
+    gica:
+      test: {configuration: 1, lambda_weight: 1.6, grid_sp: 5, disp_hw: 3, grid_sp_adam: 4, gauss_sigma: 2.2, result: bandslice}
+    ca:
+      test: {configuration: 6, lambda_weight: 0.6, grid_sp: 2, disp_hw: 2, grid_sp_adam: 3, gauss_sigma: 2.5, result: discrete}
+vista3d24:
+  descriptor: {name: vista3d24, family: brain, axcodes: ALS, projection: ./outputs/fitting/hcp/vista3d24/projection.pt}
+  unit_length: true
+  selected:
+    gica:
+      test: {configuration: 61, lambda_weight: 1.6, grid_sp: 4, disp_hw: 2, grid_sp_adam: 3, gauss_sigma: 2.8, result: adam,
+        adam_iterations: 60, smoothing_passes: 3}
+    ca:
+      test: {configuration: 61, lambda_weight: 1.6, grid_sp: 4, disp_hw: 2, grid_sp_adam: 3, gauss_sigma: 2.8, result: adam,
+        adam_iterations: 60, smoothing_passes: 3}
+mindssc:
+  descriptor: {name: mindssc, family: brain, axcodes: ALS}
+  unit_length: false
+  selected:
+    gica:
+      test: {configuration: 96, lambda_weight: 0.6, grid_sp: 3, disp_hw: 7, grid_sp_adam: 1, gauss_sigma: 2.5, convex_mind_r: 3,
+        convex_mind_d: 3, adam_mind_r: 1, adam_mind_d: 2, result: adam, adam_iterations: 120, smoothing_passes: 1}
+    ca:
+      test: {configuration: 96, lambda_weight: 0.6, grid_sp: 3, disp_hw: 7, grid_sp_adam: 1, gauss_sigma: 2.5, convex_mind_r: 3,
+        convex_mind_d: 3, adam_mind_r: 1, adam_mind_d: 2, result: adam, adam_iterations: 120, smoothing_passes: 2}
+anatomix:
+  descriptor: {name: anatomix, family: brain, axcodes: ALS}
+  unit_length: false
+  selected:
+    gica:
+      test: {configuration: 86, lambda_weight: 0.4, grid_sp: 4, disp_hw: 4, grid_sp_adam: 2, gauss_sigma: 2.2, result: adam,
+        adam_iterations: 120, smoothing_passes: 0}
+    ca:
+      test: {configuration: 86, lambda_weight: 0.4, grid_sp: 4, disp_hw: 4, grid_sp_adam: 2, gauss_sigma: 2.2, result: adam,
+        adam_iterations: 120, smoothing_passes: 0}
+anatomix_mindssc:
+  descriptor: {name: anatomix_mindssc, family: brain, axcodes: ALS}
+  unit_length: false
+  selected:
+    gica:
+      test: {configuration: 21, lambda_weight: 0.4, grid_sp: 4, disp_hw: 5, grid_sp_adam: 1, gauss_sigma: 1.9, result: adam,
+        adam_iterations: 120, smoothing_passes: 1}
+    ca:
+      test: {configuration: 21, lambda_weight: 0.4, grid_sp: 4, disp_hw: 5, grid_sp_adam: 1, gauss_sigma: 1.9, result: adam,
+        adam_iterations: 120, smoothing_passes: 1}
+__paired__:
+  gmr:
+  - a: curia_rcca24
+    b: curia_pca24
+    groups: [[affine], [spline]]
+    metrics: [dice, hd95_mm, sdlogj]
+  - a: curia_rcca24
+    b: curia_infonce24
+    groups: [[affine], [spline]]
+    metrics: [dice, hd95_mm, sdlogj]
+  - a: dinov3_rcca24
+    b: dinov3_pca24
+    groups: [[affine], [spline]]
+    metrics: [dice, hd95_mm, sdlogj]
+  - a: dinov3_rcca24
+    b: dinov3_infonce24
+    groups: [[affine], [spline]]
+    metrics: [dice, hd95_mm, sdlogj]
+  - a: curia_rcca24
+    b: uae24
+    groups: [[affine]]
+    metrics: [dice]
+  - a: dinov3_rcca24
+    b: uae24
+    groups: [[affine]]
+    metrics: [dice]
+  gica:
+  - a: curia_rcca24
+    b: curia_pca24
+    groups: [[ca, default], [gica, default], [ca, searched]]
+    metrics: [dice, hd95_mm, sdlogj]
+  - a: curia_rcca24
+    b: curia_infonce24
+    groups: [[ca, default], [gica, default], [ca, searched]]
+    metrics: [dice, hd95_mm, sdlogj]
+  - a: dinov3_rcca24
+    b: dinov3_pca24
+    groups: [[ca, default], [gica, default], [ca, searched]]
+    metrics: [dice, hd95_mm, sdlogj]
+  - a: dinov3_rcca24
+    b: dinov3_infonce24
+    groups: [[ca, default], [gica, default], [ca, searched]]
+    metrics: [dice, hd95_mm, sdlogj]

@@ -1,0 +1,24 @@
+# Blank-input control of the linear segmentation (Appendix C.5.2, Figure C.13 B and D): the trained layers of rCCA-24
+# are applied, with their weights and feature standardization unchanged, to spatially constant test volumes.
+__output_dir__: "./outputs/segmentation/blank_input"
+
+# config, experiment: where the layers were trained (that experiment must be finished); test: the cohort of the control
+abdomenmrct_curia_rcca24:
+    config: "config/segmentation/abdomenmrct.yaml"
+    experiment: curia_rcca24
+    test: abdomenmrct
+
+abdomenmrct_dinov3_rcca24:
+    config: "config/segmentation/abdomenmrct.yaml"
+    experiment: dinov3_rcca24
+    test: abdomenmrct
+
+hcp_curia_rcca24:
+    config: "config/segmentation/hcp.yaml"
+    experiment: curia_rcca24
+    test: hcp
+
+hcp_dinov3_rcca24:
+    config: "config/segmentation/hcp.yaml"
+    experiment: dinov3_rcca24
+    test: hcp
