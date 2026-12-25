@@ -239,4 +239,4 @@ The code is licensed under the MIT License (see [LICENSE](LICENSE)). The landmar
 
 ## Acknowledgements
 
-We acknowledge The LOOP Zurich – Medical Research Center, Zurich, Switzerland, the Georg and Berta Schwyzer-Winiker Foundation, and Innovationspool USZ for financial support for this project.
+We acknowledge The LOOP Zurich – Medical Research Center, Zurich, Switzerland, the Georg and Bertha Schwyzer-Winiker Foundation, and Innovationspool USZ for financial support for this project.
